@@ -1,6 +1,231 @@
 window.awakeplusData = {
-  "generated_at": "2026-12-07 20:51:16",
+  "generated_at": "2026-12-08 19:36:18",
   "todaytop15": [
+    {
+      "date": "2026-12-08",
+      "time": "15:20",
+      "rank": "15",
+      "stock": "HD현대",
+      "theme": "조선/에너지",
+      "change_pct": "8.7",
+      "market_cap": "12.3조",
+      "trading_value": "1,192억",
+      "stars": "0",
+      "special_signal": "52주 최대 거래량",
+      "reason": "미국 LNG선 수주 기대감에 따른 조선주 강세 / 주주가치 제고와 자회사 성장 기대에 따른 후속 강세",
+      "source": "todaytop15",
+      "collected_at": "2026-12-08 19:36:00"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "15:20",
+      "rank": "14",
+      "stock": "LG화학",
+      "theme": "배터리/2차전지",
+      "change_pct": "9.8",
+      "market_cap": "17.4조",
+      "trading_value": "787억",
+      "stars": "0",
+      "special_signal": "",
+      "reason": "심혈관질환 치료제 '콩코르'의 국내 독점 판매 시작으로 인한 신약 사업 확대 기대감. / 대산 2호 재편안 연내 제출 목표 발표로 인한 사업 구조 개선 전망.",
+      "source": "todaytop15",
+      "collected_at": "2026-12-08 19:36:00"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "15:20",
+      "rank": "13",
+      "stock": "에코프로비엠",
+      "theme": "배터리/2차전지",
+      "change_pct": "11.6",
+      "market_cap": "10.5조",
+      "trading_value": "673억",
+      "stars": "0",
+      "special_signal": "",
+      "reason": "이차전지 관련주에 대한 저가 매수세 유입으로 인한 기대감. / 하이니켈계 NCA 및 NCM 양극활물질의 전기차 적용 확대 전망.",
+      "source": "todaytop15",
+      "collected_at": "2026-12-08 19:36:00"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "15:20",
+      "rank": "12",
+      "stock": "삼성에스디에스",
+      "theme": "데이터센터#가상자산/STO",
+      "change_pct": "4.8",
+      "market_cap": "21.2조",
+      "trading_value": "4,851억",
+      "stars": "0",
+      "special_signal": "",
+      "reason": "AI 데이터센터 가동률 상승과 관련된 기대감. / IT 서비스와 물류의 동반 성장 가능성에 대한 긍정적 전망.",
+      "source": "todaytop15",
+      "collected_at": "2026-12-08 19:36:00"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "15:20",
+      "rank": "11",
+      "stock": "빅웨이브로보틱스",
+      "theme": "로봇",
+      "change_pct": "29.9",
+      "market_cap": "2,529억",
+      "trading_value": "493억",
+      "stars": "0",
+      "special_signal": "",
+      "reason": "군 물류시장 진출에 따른 사업 확장 기대감. / 레인보우로보틱스와의 북미 시장 공략을 위한 협업 강화 전망.",
+      "source": "todaytop15",
+      "collected_at": "2026-12-08 19:36:00"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "15:20",
+      "rank": "10",
+      "stock": "솔트룩스",
+      "theme": "소프트웨어",
+      "change_pct": "28.1",
+      "market_cap": "2,091억",
+      "trading_value": "842억",
+      "stars": "0",
+      "special_signal": "",
+      "reason": "AI 챗봇(챗GPT 등) 테마 상승세에 따른 투자자 관심 증가. / '루시아 4.0' 기반 에이전틱 AI 시장 공략 기대감.",
+      "source": "todaytop15",
+      "collected_at": "2026-12-08 19:36:00"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "15:20",
+      "rank": "9",
+      "stock": "POSCO홀딩스",
+      "theme": "지주사#배터리/2차전지#철강금속",
+      "change_pct": "8.3",
+      "market_cap": "22.9조",
+      "trading_value": "1,917억",
+      "stars": "0",
+      "special_signal": "",
+      "reason": "철강주 수익성 회복 기대감에 따른 투자자 관심 증대. / 외국인과 기관의 동시 순매수로 인한 긍정적 수급 흐름.",
+      "source": "todaytop15",
+      "collected_at": "2026-12-08 19:36:00"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "15:20",
+      "rank": "8",
+      "stock": "이글루",
+      "theme": "보안",
+      "change_pct": "29.3",
+      "market_cap": "1,377억",
+      "trading_value": "1,123억",
+      "stars": "0",
+      "special_signal": "역사적 신고가, 52주 최대 거래량",
+      "reason": "보안주 매수세 유입으로 인한 시장 관심 집중. / SIEM 솔루션 1위의 경쟁력 부각에 따른 기대감.",
+      "source": "todaytop15",
+      "collected_at": "2026-12-08 19:36:00"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "15:20",
+      "rank": "7",
+      "stock": "에이엘로봇",
+      "theme": "로봇",
+      "change_pct": "20.7",
+      "market_cap": "2,063억",
+      "trading_value": "2,736억",
+      "stars": "1",
+      "special_signal": "역사적 신고가",
+      "reason": "일본 SE사에 관절형 토크센서 양산품 공급 시작으로 인한 성장 기대감. / 기술특례상장 청신호와 센서·제어 내재화 역량 'A' 등급 획득에 따른 기술력 강화 전망.",
+      "source": "todaytop15",
+      "collected_at": "2026-12-08 19:36:00"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "15:20",
+      "rank": "6",
+      "stock": "LG에너지솔루션",
+      "theme": "배터리/2차전지",
+      "change_pct": "8.1",
+      "market_cap": "76.4조",
+      "trading_value": "1,511억",
+      "stars": "1",
+      "special_signal": "",
+      "reason": "사이버 공격으로 중단되었던 생산시설이 복구되며 정상화 기대감. / 글로벌 생산 네트워크의 빠른 회복을 통한 사업 안정성 강화 기대감.",
+      "source": "todaytop15",
+      "collected_at": "2026-12-08 19:36:00"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "15:20",
+      "rank": "5",
+      "stock": "삼성SDI",
+      "theme": "배터리/2차전지",
+      "change_pct": "7.1",
+      "market_cap": "38.1조",
+      "trading_value": "3,346억",
+      "stars": "2",
+      "special_signal": "",
+      "reason": "전고체 배터리 관련 테마 상승세에 따른 기대감. / 2차전지 분야에서의 기술적 우위와 시장 확장 전망.",
+      "source": "todaytop15",
+      "collected_at": "2026-12-08 19:36:00"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "15:20",
+      "rank": "4",
+      "stock": "이수스페셜티케미컬",
+      "theme": "배터리/2차전지",
+      "change_pct": "19.7",
+      "market_cap": "2.6조",
+      "trading_value": "1,368억",
+      "stars": "2",
+      "special_signal": "",
+      "reason": "전고체 배터리용 황화리튬 플랜트 준공 및 상업화 기대감. / 2차전지 테마 상승세에 따른 투자 심리 강화.",
+      "source": "todaytop15",
+      "collected_at": "2026-12-08 19:36:00"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "15:20",
+      "rank": "3",
+      "stock": "카페24",
+      "theme": "가상자산/STO#소프트웨어#광고/이커머스",
+      "change_pct": "29.8",
+      "market_cap": "5,343억",
+      "trading_value": "1,513억",
+      "stars": "3",
+      "special_signal": "52주 최대 거래량",
+      "reason": "전자결제/전자화폐 테마 상승세에 따른 기대감. / D2C 스토어 구축 솔루션과 구글, 틱톡과의 파트너십 강화에 의한 플랫폼 고도화 전망.",
+      "source": "todaytop15",
+      "collected_at": "2026-12-08 19:36:00"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "15:20",
+      "rank": "2",
+      "stock": "에스피소프트",
+      "theme": "보안#소프트웨어",
+      "change_pct": "29.9",
+      "market_cap": "2,396억",
+      "trading_value": "3,388억",
+      "stars": "3",
+      "special_signal": "52주 신고가, 52주 최대 거래량",
+      "reason": "AI 챗봇(챗GPT 등) 테마 상승세에 따른 기대감. / 클라우드 기반 IT 솔루션 사업의 지속적인 성장 가능성.",
+      "source": "todaytop15",
+      "collected_at": "2026-12-08 19:36:00"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "15:20",
+      "rank": "1",
+      "stock": "SK하이닉스",
+      "theme": "반도체/소부장",
+      "change_pct": "2.4",
+      "market_cap": "893.4조",
+      "trading_value": "4.9조",
+      "stars": "3",
+      "special_signal": "",
+      "reason": "엔비디아 의존도 감소를 위한 HBM 고객 다변화 추진에 대한 기대감. / AI 메모리 수요 증가에 따른 고부가 제품 개발 역량 집중 전망.",
+      "source": "todaytop15",
+      "collected_at": "2026-12-08 19:36:00"
+    },
     {
       "date": "2026-12-07",
       "time": "15:20",
@@ -22054,6 +22279,198 @@ window.awakeplusData = {
   ],
   "newhigh": [
     {
+      "date": "2026-12-08",
+      "time": "",
+      "stock": "한국정보인증",
+      "category": "보안",
+      "newhigh_type": "52주 / 52주 최대거래",
+      "change_pct": "+0.6",
+      "trading_value": "3,540억",
+      "market_cap": "",
+      "current_price": "",
+      "investment_point": "",
+      "recent_results": "",
+      "source": "sin+allnewhigh",
+      "detail_url": "https://www.awakeplus.co.kr/board/sin/655",
+      "collected_at": "2026-12-08 19:36:00"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "",
+      "stock": "파이오링크",
+      "category": "로봇",
+      "newhigh_type": "52주 신고가 돌파 이어감",
+      "change_pct": "+16.2",
+      "trading_value": "4.7조",
+      "market_cap": "1,237억",
+      "current_price": "19,340원",
+      "investment_point": "AI 팩토리 보안 협력 강화 및 관련 솔루션 개발 기대감. / 일본 시장 매출 증가 및 글로벌 확장 가속화 전망.",
+      "recent_results": "2026.3Q 188억/ 26억/ 16억 / 2026.2Q 158억/ -1억/ 12억 / 2026.1Q 128억/ -15억/ -13억 / 2025.4Q 242억/ 64억/ 60억",
+      "source": "sin+allnewhigh",
+      "detail_url": "https://www.awakeplus.co.kr/board/sin/655",
+      "collected_at": "2026-12-08 19:36:00"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "",
+      "stock": "이글루",
+      "category": "보안",
+      "newhigh_type": "역사적 / 52주 최대거래",
+      "change_pct": "+30.0",
+      "trading_value": "11.5조",
+      "market_cap": "1,383억",
+      "current_price": "12,580원",
+      "investment_point": "보안주 매수세 유입으로 인한 투자자 관심 증가. / SIEM 시장 점유율 1위 경쟁력 부각.",
+      "recent_results": "2026.3Q 471억/ 17억/ 9억 / 2026.2Q 459억/ 0억/ 16억 / 2026.1Q 389억/ -32억/ -26억 / 2025.4Q 672억/ 148억/ 20억",
+      "source": "sin+allnewhigh",
+      "detail_url": "https://www.awakeplus.co.kr/board/sin/655",
+      "collected_at": "2026-12-08 19:36:00"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "",
+      "stock": "윈스테크넷",
+      "category": "로봇",
+      "newhigh_type": "52주 신고가 돌파 이어감",
+      "change_pct": "+9.1",
+      "trading_value": "7.4조",
+      "market_cap": "2,291억",
+      "current_price": "18,660원",
+      "investment_point": "AI 보안 솔루션 'SNIPER AIVAX'의 출시와 관련된 긍정적 전망으로 인해 정보보안 테마 상승세 주목. / 최근 3분기 영업이익 증가와 함께 키오스크 업종의 보안 수요 증가로 인한 수혜 기대감.",
+      "recent_results": "2026.3Q 227억/ 43억/ 35억 / 2026.2Q 206억/ 32억/ 45억 / 2026.1Q 175억/ 17억/ 23억 / 2025.4Q 402억/ 105억/ 79억",
+      "source": "sin+allnewhigh",
+      "detail_url": "https://www.awakeplus.co.kr/board/sin/655",
+      "collected_at": "2026-12-08 19:36:00"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "",
+      "stock": "에이플러스에셋",
+      "category": "로봇",
+      "newhigh_type": "역사적 신고가 돌파 이어감",
+      "change_pct": "+7.3",
+      "trading_value": "1,890억",
+      "market_cap": "3,549억",
+      "current_price": "15,700원",
+      "investment_point": "3분기 순이익이 전년 대비 62% 증가하며 실적 호조세 지속 전망. / AI 기반 보장분석 시스템 도입으로 데이터 중심의 고도화된 의사결정 체계 확립 기대.",
+      "recent_results": "2026.3Q 1,949억/ 150억/ 66억 / 2026.2Q 1,990억/ 101억/ 91억 / 2026.1Q 1,866억/ 159억/ 131억 / 2025.4Q 1,807억/ 68억/ 69억",
+      "source": "sin+allnewhigh",
+      "detail_url": "https://www.awakeplus.co.kr/board/sin/655",
+      "collected_at": "2026-12-08 19:36:00"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "",
+      "stock": "에이엘로봇",
+      "category": "로봇",
+      "newhigh_type": "역사적",
+      "change_pct": "+22.0",
+      "trading_value": "27.8조",
+      "market_cap": "2,086억",
+      "current_price": "17,290원",
+      "investment_point": "일본 SE사에 관절형 토크센서 양산품 공급 시작에 따른 기대감. / 고정밀 구현 지능형 보정 알고리즘 기술로 글로벌 시장에서의 경쟁력 강화 전망.",
+      "recent_results": "2026.3Q 42억/ -6억/ -5억 / 2026.2Q 45억/ -3억/ -3억 / 2025.4Q 49억/ -4억/ -207억 / 2025.3Q 38억/ -4억/ -5억",
+      "source": "sin+allnewhigh",
+      "detail_url": "https://www.awakeplus.co.kr/board/sin/655",
+      "collected_at": "2026-12-08 19:36:00"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "",
+      "stock": "에어부산",
+      "category": "로봇",
+      "newhigh_type": "52주 신고가 신규 돌파",
+      "change_pct": "-0.9",
+      "trading_value": "667억",
+      "market_cap": "3,478억",
+      "current_price": "2,135원",
+      "investment_point": "에어부산이 부산∼광저우 정기편 첫 운항에서 중국인 관광객 증가로 인한 긍정적 반응. / 진에어·에어서울·에어부산의 합병 승인으로 인한 통합 LCC 출범 기대감.",
+      "recent_results": "2026.4Q 2,715억/ 30억/ -80억(E) / 2026.3Q 2,478억/ 47억/ 730억 / 2026.2Q 2,353억/ -355억/ -618억 / 2026.1Q 2,577억/ 304억/ -161억 / 2025.4Q 2,354억/ -50억/ -316억",
+      "source": "sin+allnewhigh",
+      "detail_url": "https://www.awakeplus.co.kr/board/sin/655",
+      "collected_at": "2026-12-08 19:36:00"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "",
+      "stock": "에스피소프트",
+      "category": "보안",
+      "newhigh_type": "52주 / 52주 최대거래",
+      "change_pct": "+29.9",
+      "trading_value": "33.9조",
+      "market_cap": "2,396억",
+      "current_price": "9,980원",
+      "investment_point": "AI 챗봇(챗GPT 등) 테마 상승세에 따른 기대감. / AI 클라우드 및 보안 솔루션 사업의 성장 전망.",
+      "recent_results": "2026.3Q 129억/ 6억/ 6억 / 2026.2Q 131억/ 9억/ 6억 / 2026.1Q 129억/ 8억/ 9억 / 2025.4Q 141억/ 9억/ 13억",
+      "source": "sin+allnewhigh",
+      "detail_url": "https://www.awakeplus.co.kr/board/sin/655",
+      "collected_at": "2026-12-08 19:36:00"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "",
+      "stock": "안랩",
+      "category": "보안",
+      "newhigh_type": "역사적",
+      "change_pct": "+3.3",
+      "trading_value": "1,347억",
+      "market_cap": "",
+      "current_price": "",
+      "investment_point": "",
+      "recent_results": "",
+      "source": "sin+allnewhigh",
+      "detail_url": "https://www.awakeplus.co.kr/board/sin/655",
+      "collected_at": "2026-12-08 19:36:00"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "",
+      "stock": "슈프리마",
+      "category": "보안",
+      "newhigh_type": "역사적",
+      "change_pct": "+7.3",
+      "trading_value": "85억",
+      "market_cap": "",
+      "current_price": "",
+      "investment_point": "",
+      "recent_results": "",
+      "source": "sin+allnewhigh",
+      "detail_url": "https://www.awakeplus.co.kr/board/sin/655",
+      "collected_at": "2026-12-08 19:36:00"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "",
+      "stock": "IPARK현대산업개발",
+      "category": "로봇",
+      "newhigh_type": "52주 신고가 신규 돌파",
+      "change_pct": "+0.8",
+      "trading_value": "2,852억",
+      "market_cap": "1.7조",
+      "current_price": "25,600원",
+      "investment_point": "강변강서의 재개발 입찰 참여와 용산정비창~한강변을 잇는 '아이파크 주거벨트' 확장 계획 발표로 인한 기대감. / 최근 아이파크 브랜드의 전면 리뉴얼과 새로운 조경 디자인 '사유의 정원' 공개에 따른 브랜드 가치 상승 기대감.",
+      "recent_results": "2026.4Q 12,182억/ 1,757억/ 1,322억(E) / 2026.3Q 10,821억/ 1,658억/ 1,113억 / 2026.2Q 9,146억/ 1,227억/ 837억 / 2026.1Q 6,739억/ 801억/ 493억 / 2025.4Q 10,250억/ 413억/ 114억",
+      "source": "sin+allnewhigh",
+      "detail_url": "https://www.awakeplus.co.kr/board/sin/655",
+      "collected_at": "2026-12-08 19:36:00"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "",
+      "stock": "AK홀딩스",
+      "category": "로봇",
+      "newhigh_type": "52주 신고가 신규 돌파",
+      "change_pct": "+10.6",
+      "trading_value": "988억",
+      "market_cap": "1,200억",
+      "current_price": "9,060원",
+      "investment_point": "페인트 테마의 상승세에 따른 주가 상승 기대감. / 지주사 동반 강세와 관련된 시장 호재.",
+      "recent_results": "2026.3Q 10,522억/ 619억/ 1,756억 / 2026.2Q 10,255억/ -9억/ -48억 / 2026.1Q 9,377억/ 672억/ 1,210억 / 2025.4Q 8,806억/ 99억/ -561억",
+      "source": "sin+allnewhigh",
+      "detail_url": "https://www.awakeplus.co.kr/board/sin/655",
+      "collected_at": "2026-12-08 19:36:00"
+    },
+    {
       "date": "2026-12-07",
       "time": "",
       "stock": "한국정보인증",
@@ -22067,7 +22484,7 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 357억/ 92억/ 61억 / 2026.2Q 369억/ 85억/ 60억 / 2026.1Q 356억/ 91억/ 72억 / 2025.4Q 386억/ 58억/ 44억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/654",
-      "collected_at": "2026-12-07 20:50:56"
+      "collected_at": "2026-12-08 19:36:00"
     },
     {
       "date": "2026-12-07",
@@ -22083,7 +22500,7 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 109억/ 26억/ 21억 / 2026.2Q 105억/ 16억/ 12억 / 2026.1Q 110억/ 25억/ 23억 / 2025.4Q 92억/ 16억/ 7억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/654",
-      "collected_at": "2026-12-07 20:50:56"
+      "collected_at": "2026-12-08 19:36:00"
     },
     {
       "date": "2026-12-07",
@@ -22099,7 +22516,7 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 188억/ 26억/ 16억 / 2026.2Q 158억/ -1억/ 12억 / 2026.1Q 128억/ -15억/ -13억 / 2025.4Q 242억/ 64억/ 60억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/654",
-      "collected_at": "2026-12-07 20:50:56"
+      "collected_at": "2026-12-08 19:36:00"
     },
     {
       "date": "2026-12-07",
@@ -22115,7 +22532,7 @@ window.awakeplusData = {
       "recent_results": "2026.4Q 4,102억/ 12억/ 127억(E) / 2026.3Q 4,131억/ 78억/ 312억 / 2026.2Q 3,603억/ -731억/ -675억 / 2026.1Q 4,230억/ 576억/ 217억 / 2025.4Q 3,528억/ -126억/ -122억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/654",
-      "collected_at": "2026-12-07 20:50:56"
+      "collected_at": "2026-12-08 19:36:00"
     },
     {
       "date": "2026-12-07",
@@ -22131,7 +22548,7 @@ window.awakeplusData = {
       "recent_results": "2026.4Q 197억/ 41억/ 37억(E) / 2026.3Q 138억/ 38억/ 31억 / 2026.2Q 132억/ 26억/ 27억 / 2026.1Q 117억/ 17억/ 20억 / 2025.4Q 172억/ 48억/ 43억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/654",
-      "collected_at": "2026-12-07 20:50:56"
+      "collected_at": "2026-12-08 19:36:00"
     },
     {
       "date": "2026-12-07",
@@ -22147,7 +22564,7 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/654",
-      "collected_at": "2026-12-07 20:50:56"
+      "collected_at": "2026-12-08 19:36:00"
     },
     {
       "date": "2026-12-07",
@@ -22163,7 +22580,7 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 471억/ 17억/ 9억 / 2026.2Q 459억/ 0억/ 16억 / 2026.1Q 389억/ -32억/ -26억 / 2025.4Q 672억/ 148억/ 20억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/654",
-      "collected_at": "2026-12-07 20:50:56"
+      "collected_at": "2026-12-08 19:36:00"
     },
     {
       "date": "2026-12-07",
@@ -22179,7 +22596,7 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 227억/ 43억/ 35억 / 2026.2Q 206억/ 32억/ 45억 / 2026.1Q 175억/ 17억/ 23억 / 2025.4Q 402억/ 105억/ 79억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/654",
-      "collected_at": "2026-12-07 20:50:56"
+      "collected_at": "2026-12-08 19:36:00"
     },
     {
       "date": "2026-12-07",
@@ -22195,7 +22612,7 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 104억/ -15억/ -23억 / 2026.2Q 121억/ 4억/ 6억 / 2026.1Q 97억/ 2억/ 5억 / 2025.4Q 212억/ 69억/ 70억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/654",
-      "collected_at": "2026-12-07 20:50:56"
+      "collected_at": "2026-12-08 19:36:00"
     },
     {
       "date": "2026-12-07",
@@ -22211,7 +22628,7 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 129억/ 6억/ 6억 / 2026.2Q 131억/ 9억/ 6억 / 2026.1Q 129억/ 8억/ 9억 / 2025.4Q 141억/ 9억/ 13억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/654",
-      "collected_at": "2026-12-07 20:50:56"
+      "collected_at": "2026-12-08 19:36:00"
     },
     {
       "date": "2026-12-07",
@@ -22227,7 +22644,7 @@ window.awakeplusData = {
       "recent_results": "2026.4Q 7,628억/ 539억/ 387억(E) / 2026.3Q 7,167억/ 654억/ 495억 / 2026.2Q 7,231억/ 644억/ 468억 / 2026.1Q 6,737억/ 207억/ 215억 / 2025.4Q 7,839억/ 558억/ 362억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/654",
-      "collected_at": "2026-12-07 20:50:56"
+      "collected_at": "2026-12-08 19:36:00"
     },
     {
       "date": "2026-12-07",
@@ -22243,7 +22660,7 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/654",
-      "collected_at": "2026-12-07 20:50:56"
+      "collected_at": "2026-12-08 19:36:00"
     },
     {
       "date": "2026-12-07",
@@ -22259,7 +22676,7 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/654",
-      "collected_at": "2026-12-07 20:50:56"
+      "collected_at": "2026-12-08 19:36:00"
     },
     {
       "date": "2026-12-07",
@@ -22275,7 +22692,7 @@ window.awakeplusData = {
       "recent_results": "2026.4Q 594억/ 42억/ (E) / 2026.3Q 467억/ 47억/ 1억 / 2026.2Q 504억/ 72억/ 119억 / 2026.1Q 485억/ 21억/ 25억 / 2025.4Q 566억/ 57억/ 42억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/654",
-      "collected_at": "2026-12-07 20:50:56"
+      "collected_at": "2026-12-08 19:36:00"
     },
     {
       "date": "2026-12-07",
@@ -22291,7 +22708,7 @@ window.awakeplusData = {
       "recent_results": "2026.4Q 434억/ 121억/ (E) / 2026.3Q 328억/ 57억/ -126억 / 2026.2Q 403억/ 102억/ 189억 / 2026.1Q 311억/ 54억/ 100억 / 2025.4Q 456억/ 130억/ 129억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/654",
-      "collected_at": "2026-12-07 20:50:56"
+      "collected_at": "2026-12-08 19:36:00"
     },
     {
       "date": "2026-12-07",
@@ -22307,7 +22724,7 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 73억/ 6억/ 0억 / 2026.2Q 77억/ 6억/ 39억 / 2026.1Q 66억/ 5억/ 12억 / 2025.4Q 115억/ 23억/ 15억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/654",
-      "collected_at": "2026-12-07 20:50:56"
+      "collected_at": "2026-12-08 19:36:00"
     },
     {
       "date": "2026-12-07",
@@ -22323,7 +22740,7 @@ window.awakeplusData = {
       "recent_results": "2026.4Q 32,649억/ 4,329억/ 3,287억(E) / 2026.3Q 29,105억/ 5,006억/ 2,167억 / 2026.2Q 26,093억/ 2,731억/ 1,825억 / 2026.1Q 22,674억/ 1,882억/ 1,633억 / 2025.4Q 27,572억/ 2,774억/ 1,920억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/654",
-      "collected_at": "2026-12-07 20:50:56"
+      "collected_at": "2026-12-08 19:36:00"
     },
     {
       "date": "2026-12-07",
@@ -22339,7 +22756,7 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 134억/ 25억/ -1억 / 2026.2Q 99억/ 27억/ 25억 / 2026.1Q 80억/ 26억/ 29억 / 2025.4Q 40억/ -27억/ -14억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/654",
-      "collected_at": "2026-12-07 20:50:56"
+      "collected_at": "2026-12-08 19:36:00"
     },
     {
       "date": "2026-12-07",
@@ -22355,7 +22772,7 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/654",
-      "collected_at": "2026-12-07 20:50:56"
+      "collected_at": "2026-12-08 19:36:00"
     },
     {
       "date": "2026-12-07",
@@ -22371,7 +22788,7 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/654",
-      "collected_at": "2026-12-07 20:50:56"
+      "collected_at": "2026-12-08 19:36:00"
     },
     {
       "date": "2026-12-04",
@@ -22387,7 +22804,7 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 357억/ 92억/ 61억 / 2026.2Q 369억/ 85억/ 60억 / 2026.1Q 356억/ 91억/ 72억 / 2025.4Q 386억/ 58억/ 44억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/653",
-      "collected_at": "2026-12-07 20:50:56"
+      "collected_at": "2026-12-08 19:36:00"
     },
     {
       "date": "2026-12-04",
@@ -22403,7 +22820,7 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 135억/ 12억/ 14억 / 2026.2Q 131억/ 10억/ 11억 / 2026.1Q 90억/ -20억/ -19억 / 2025.4Q 171억/ 59억/ 63억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/653",
-      "collected_at": "2026-12-07 20:50:56"
+      "collected_at": "2026-12-08 19:36:00"
     },
     {
       "date": "2026-12-04",
@@ -22419,7 +22836,7 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 236억/ 16억/ 11억 / 2026.2Q 237억/ 16억/ 12억 / 2026.1Q 222억/ 17억/ 15억 / 2025.4Q 203억/ 11억/ 10억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/653",
-      "collected_at": "2026-12-07 20:50:56"
+      "collected_at": "2026-12-08 19:36:00"
     },
     {
       "date": "2026-12-04",
@@ -22435,7 +22852,7 @@ window.awakeplusData = {
       "recent_results": "2026.4Q 192억/ 40억/ 36억(E) / 2026.3Q 138억/ 38억/ 31억 / 2026.2Q 132억/ 26억/ 27억 / 2026.1Q 117억/ 17억/ 20억 / 2025.4Q 172억/ 48억/ 43억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/653",
-      "collected_at": "2026-12-07 20:50:56"
+      "collected_at": "2026-12-08 19:36:00"
     },
     {
       "date": "2026-12-04",
@@ -22451,7 +22868,7 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 471억/ 17억/ 9억 / 2026.2Q 459억/ 0억/ 16억 / 2026.1Q 389억/ -32억/ -26억 / 2025.4Q 672억/ 148억/ 20억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/653",
-      "collected_at": "2026-12-07 20:50:56"
+      "collected_at": "2026-12-08 19:36:00"
     },
     {
       "date": "2026-12-04",
@@ -22467,7 +22884,7 @@ window.awakeplusData = {
       "recent_results": "2026.4Q 570억/ 121억/ 109억(E) / 2026.3Q 505억/ 151억/ 184억 / 2026.2Q 315억/ 41억/ 76억 / 2026.1Q 98억/ -20억/ 9억 / 2025.4Q 451억/ 107억/ 130억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/653",
-      "collected_at": "2026-12-07 20:50:56"
+      "collected_at": "2026-12-08 19:36:00"
     },
     {
       "date": "2026-12-04",
@@ -22483,7 +22900,7 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 104억/ -15억/ -23억 / 2026.2Q 121억/ 4억/ 6억 / 2026.1Q 97억/ 2억/ 5억 / 2025.4Q 212억/ 69억/ 70억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/653",
-      "collected_at": "2026-12-07 20:50:56"
+      "collected_at": "2026-12-08 19:36:00"
     },
     {
       "date": "2026-12-04",
@@ -22499,7 +22916,7 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/653",
-      "collected_at": "2026-12-07 20:50:56"
+      "collected_at": "2026-12-08 19:36:00"
     },
     {
       "date": "2026-12-04",
@@ -22515,7 +22932,7 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 39억/ 1억/ -47억 / 2026.2Q 17억/ -19억/ -128억 / 2026.1Q 6억/ -30억/ -11억 / 2025.4Q 24억/ -8억/ 22억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/653",
-      "collected_at": "2026-12-07 20:50:56"
+      "collected_at": "2026-12-08 19:36:00"
     },
     {
       "date": "2026-12-04",
@@ -22531,7 +22948,7 @@ window.awakeplusData = {
       "recent_results": "2026.4Q 33,006억/ 4,377억/ 3,323억(E) / 2026.3Q 29,105억/ 5,006억/ 2,167억 / 2026.2Q 26,093억/ 2,731억/ 1,825억 / 2026.1Q 22,674억/ 1,882억/ 1,633억 / 2025.4Q 27,572억/ 2,774억/ 1,920억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/653",
-      "collected_at": "2026-12-07 20:50:56"
+      "collected_at": "2026-12-08 19:36:00"
     },
     {
       "date": "2026-12-04",
@@ -22547,7 +22964,7 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/653",
-      "collected_at": "2026-12-07 20:50:56"
+      "collected_at": "2026-12-08 19:36:00"
     },
     {
       "date": "2026-12-03",
@@ -39593,24 +40010,6 @@ window.awakeplusData = {
   "posts": [
     {
       "source": "sin",
-      "date": "2026-11-19",
-      "time": "",
-      "title": "52주 신고가 돌파종목(2026년 11월 19일) - AWAKEPLUS",
-      "url": "https://www.awakeplus.co.kr/board/sin/645",
-      "row_count": "7",
-      "collected_at": "2026-11-25 18:00:14"
-    },
-    {
-      "source": "allnewhigh",
-      "date": "2026-11-19",
-      "time": "",
-      "title": "52주 신고가 돌파종목(2026년 11월 19일) - AWAKEPLUS",
-      "url": "https://www.awakeplus.co.kr/board/allnewhigh/645",
-      "row_count": "7",
-      "collected_at": "2026-11-25 18:00:14"
-    },
-    {
-      "source": "sin",
       "date": "2026-11-24",
       "time": "",
       "title": "52주 신고가 돌파종목(2026년 11월 24일) - AWAKEPLUS",
@@ -39742,7 +40141,7 @@ window.awakeplusData = {
       "title": "52주 신고가 돌파종목(2026년 12월 04일) - AWAKEPLUS",
       "url": "https://www.awakeplus.co.kr/board/sin/653",
       "row_count": "11",
-      "collected_at": "2026-12-07 20:50:56"
+      "collected_at": "2026-12-08 19:36:00"
     },
     {
       "source": "allnewhigh",
@@ -39751,7 +40150,7 @@ window.awakeplusData = {
       "title": "52주 신고가 돌파종목(2026년 12월 04일) - AWAKEPLUS",
       "url": "https://www.awakeplus.co.kr/board/allnewhigh/653",
       "row_count": "11",
-      "collected_at": "2026-12-07 20:50:56"
+      "collected_at": "2026-12-08 19:36:00"
     },
     {
       "source": "sin",
@@ -39760,7 +40159,7 @@ window.awakeplusData = {
       "title": "52주 신고가 돌파종목(2026년 12월 07일) - AWAKEPLUS",
       "url": "https://www.awakeplus.co.kr/board/sin/654",
       "row_count": "20",
-      "collected_at": "2026-12-07 20:50:56"
+      "collected_at": "2026-12-08 19:36:00"
     },
     {
       "source": "allnewhigh",
@@ -39769,13 +40168,31 @@ window.awakeplusData = {
       "title": "52주 신고가 돌파종목(2026년 12월 07일) - AWAKEPLUS",
       "url": "https://www.awakeplus.co.kr/board/allnewhigh/654",
       "row_count": "20",
-      "collected_at": "2026-12-07 20:50:56"
+      "collected_at": "2026-12-08 19:36:00"
+    },
+    {
+      "source": "sin",
+      "date": "2026-12-08",
+      "time": "",
+      "title": "52주 신고가 돌파종목(2026년 12월 08일) - AWAKEPLUS",
+      "url": "https://www.awakeplus.co.kr/board/sin/655",
+      "row_count": "12",
+      "collected_at": "2026-12-08 19:36:00"
+    },
+    {
+      "source": "allnewhigh",
+      "date": "2026-12-08",
+      "time": "",
+      "title": "52주 신고가 돌파종목(2026년 12월 08일) - AWAKEPLUS",
+      "url": "https://www.awakeplus.co.kr/board/allnewhigh/655",
+      "row_count": "12",
+      "collected_at": "2026-12-08 19:36:00"
     }
   ],
   "leader_scores": [
     {
       "stock": "SK하이닉스",
-      "score": 176,
+      "score": 179,
       "sources": [
         "TOP15",
         "sin+allnewhigh"
@@ -39857,7 +40274,7 @@ window.awakeplusData = {
     },
     {
       "stock": "안랩",
-      "score": 79,
+      "score": 82,
       "sources": [
         "TOP15",
         "sin+allnewhigh"
@@ -39887,7 +40304,7 @@ window.awakeplusData = {
     },
     {
       "stock": "삼성SDI",
-      "score": 68,
+      "score": 71,
       "sources": [
         "TOP15"
       ],
@@ -40190,7 +40607,7 @@ window.awakeplusData = {
     }
   ],
   "market_snapshot": {
-    "generated_at": "2026-12-07 20:51:18",
+    "generated_at": "2026-12-08 19:36:20",
     "source": "Yahoo Finance chart API",
     "items": [
       {
@@ -40198,10 +40615,10 @@ window.awakeplusData = {
         "name": "KOSPI",
         "symbol": "^KS11",
         "kind": "index",
-        "value": 5241.55,
-        "change": -276.72,
-        "change_pct": -5.01,
-        "asof": "2026-12-07 00:00",
+        "value": 5223.94,
+        "change": -17.61,
+        "change_pct": -0.34,
+        "asof": "2026-12-08 00:00",
         "history": [
           {
             "date": "12-08",
@@ -42146,6 +42563,14 @@ window.awakeplusData = {
             "low": 5226.87,
             "close": 5241.55,
             "value": 5241.55
+          },
+          {
+            "date": "12-07",
+            "open": 5341.38,
+            "high": 5341.44,
+            "low": 5128.12,
+            "close": 5223.94,
+            "value": 5223.94
           }
         ]
       },
@@ -42154,10 +42579,10 @@ window.awakeplusData = {
         "name": "KOSDAQ",
         "symbol": "^KQ11",
         "kind": "index",
-        "value": 711.39,
-        "change": -44.74,
-        "change_pct": -5.92,
-        "asof": "2026-12-07 00:00",
+        "value": 707.27,
+        "change": -4.12,
+        "change_pct": -0.58,
+        "asof": "2026-12-08 00:00",
         "history": [
           {
             "date": "12-08",
@@ -44102,6 +44527,14 @@ window.awakeplusData = {
             "low": 708.47,
             "close": 711.39,
             "value": 711.39
+          },
+          {
+            "date": "12-07",
+            "open": 723.38,
+            "high": 728.71,
+            "low": 699.57,
+            "close": 707.27,
+            "value": 707.27
           }
         ]
       },
@@ -44110,10 +44543,10 @@ window.awakeplusData = {
         "name": "S&P500",
         "symbol": "^GSPC",
         "kind": "index",
-        "value": 7218.32,
-        "change": -78.75,
-        "change_pct": -1.08,
-        "asof": "2026-12-07 14:30",
+        "value": 7245.22,
+        "change": 22.68,
+        "change_pct": 0.31,
+        "asof": "2026-12-08 14:30",
         "history": [
           {
             "date": "12-08",
@@ -46120,8 +46553,16 @@ window.awakeplusData = {
             "open": 7259.1,
             "high": 7265.63,
             "low": 7200.67,
-            "close": 7218.32,
-            "value": 7218.32
+            "close": 7222.54,
+            "value": 7222.54
+          },
+          {
+            "date": "12-08",
+            "open": 7235.29,
+            "high": 7270.1,
+            "low": 7204.89,
+            "close": 7245.22,
+            "value": 7245.22
           }
         ]
       },
@@ -46130,10 +46571,10 @@ window.awakeplusData = {
         "name": "NASDAQ",
         "symbol": "^IXIC",
         "kind": "index",
-        "value": 23818.24,
-        "change": -368.54,
-        "change_pct": -1.52,
-        "asof": "2026-12-07 14:30",
+        "value": 23956.29,
+        "change": 130.26,
+        "change_pct": 0.55,
+        "asof": "2026-12-08 14:30",
         "history": [
           {
             "date": "12-08",
@@ -48140,8 +48581,16 @@ window.awakeplusData = {
             "open": 23920.16,
             "high": 23971.64,
             "low": 23720.29,
-            "close": 23818.24,
-            "value": 23818.24
+            "close": 23826.04,
+            "value": 23826.04
+          },
+          {
+            "date": "12-08",
+            "open": 23899.27,
+            "high": 24086.85,
+            "low": 23804.6,
+            "close": 23956.29,
+            "value": 23956.29
           }
         ]
       },
@@ -48150,10 +48599,10 @@ window.awakeplusData = {
         "name": "DOW",
         "symbol": "^DJI",
         "kind": "index",
-        "value": 50404.81,
-        "change": -355.98,
-        "change_pct": -0.7,
-        "asof": "2026-12-07 14:30",
+        "value": 50627.1,
+        "change": 206.49,
+        "change_pct": 0.41,
+        "asof": "2026-12-08 14:30",
         "history": [
           {
             "date": "12-08",
@@ -50160,8 +50609,16 @@ window.awakeplusData = {
             "open": 50808.52,
             "high": 50905.92,
             "low": 50322.21,
-            "close": 50404.81,
-            "value": 50404.81
+            "close": 50420.61,
+            "value": 50420.61
+          },
+          {
+            "date": "12-08",
+            "open": 50448.94,
+            "high": 50673.15,
+            "low": 50262.12,
+            "close": 50627.1,
+            "value": 50627.1
           }
         ]
       },
@@ -50170,10 +50627,10 @@ window.awakeplusData = {
         "name": "Nikkei225",
         "symbol": "^N225",
         "kind": "index",
-        "value": 59944.73,
-        "change": -1665.17,
-        "change_pct": -2.7,
-        "asof": "2026-12-07 00:00",
+        "value": 59623.36,
+        "change": -321.37,
+        "change_pct": -0.54,
+        "asof": "2026-12-08 00:00",
         "history": [
           {
             "date": "12-08",
@@ -52102,6 +52559,14 @@ window.awakeplusData = {
             "low": 59748.54,
             "close": 59944.73,
             "value": 59944.73
+          },
+          {
+            "date": "12-07",
+            "open": 60407.23,
+            "high": 60737.57,
+            "low": 59328.76,
+            "close": 59623.36,
+            "value": 59623.36
           }
         ]
       },
@@ -52110,10 +52575,10 @@ window.awakeplusData = {
         "name": "Shanghai",
         "symbol": "000001.SS",
         "kind": "index",
-        "value": 3618.69,
-        "change": -45.33,
-        "change_pct": -1.24,
-        "asof": "2026-12-07 01:30",
+        "value": 3600.62,
+        "change": -18.07,
+        "change_pct": -0.5,
+        "asof": "2026-12-08 01:30",
         "history": [
           {
             "date": "12-08",
@@ -54042,6 +54507,14 @@ window.awakeplusData = {
             "low": 3607.62,
             "close": 3618.69,
             "value": 3618.69
+          },
+          {
+            "date": "12-07",
+            "open": 3606.14,
+            "high": 3622.4,
+            "low": 3578.0,
+            "close": 3600.62,
+            "value": 3600.62
           }
         ]
       },
@@ -54050,10 +54523,10 @@ window.awakeplusData = {
         "name": "TAIEX",
         "symbol": "^TWII",
         "kind": "index",
-        "value": 40963.46,
-        "change": -1079.63,
-        "change_pct": -2.57,
-        "asof": "2026-12-07 01:00",
+        "value": 38886.28,
+        "change": -2077.18,
+        "change_pct": -5.07,
+        "asof": "2026-12-08 01:00",
         "history": [
           {
             "date": "12-08",
@@ -55974,6 +56447,14 @@ window.awakeplusData = {
             "low": 40937.9,
             "close": 40963.46,
             "value": 40963.46
+          },
+          {
+            "date": "12-07",
+            "open": 40456.67,
+            "high": 40456.67,
+            "low": 38886.28,
+            "close": 38886.28,
+            "value": 38886.28
           }
         ]
       },
@@ -55982,10 +56463,10 @@ window.awakeplusData = {
         "name": "USD/KRW",
         "symbol": "KRW=X",
         "kind": "fx",
-        "value": 1312.48,
-        "change": -3.91,
-        "change_pct": -0.3,
-        "asof": "2026-12-07 20:51",
+        "value": 1318.61,
+        "change": 2.7,
+        "change_pct": 0.21,
+        "asof": "2026-12-08 00:00",
         "history": [
           {
             "date": "12-08",
@@ -58053,11 +58534,19 @@ window.awakeplusData = {
           },
           {
             "date": "12-07",
-            "open": 1322.7,
-            "high": 1322.7,
-            "low": 1309.38,
-            "close": 1312.48,
-            "value": 1312.48
+            "open": 1314.67,
+            "high": 1317.24,
+            "low": 1308.5601,
+            "close": 1315.91,
+            "value": 1315.91
+          },
+          {
+            "date": "12-08",
+            "open": 1312.5601,
+            "high": 1324.47,
+            "low": 1311.58,
+            "close": 1318.61,
+            "value": 1318.61
           }
         ]
       },
@@ -58066,10 +58555,10 @@ window.awakeplusData = {
         "name": "JPY/KRW",
         "symbol": "JPYKRW=X",
         "kind": "fx",
-        "value": 8.166,
-        "change": -0.0144,
-        "change_pct": -0.18,
-        "asof": "2026-12-07 20:48",
+        "value": 8.183,
+        "change": -0.0054,
+        "change_pct": -0.07,
+        "asof": "2026-12-08 00:00",
         "history": [
           {
             "date": "12-08",
@@ -60137,11 +60626,19 @@ window.awakeplusData = {
           },
           {
             "date": "12-07",
-            "open": 8.176,
-            "high": 8.187,
-            "low": 8.137,
-            "close": 8.166,
-            "value": 8.166
+            "open": 8.1871,
+            "high": 8.1988,
+            "low": 8.1514,
+            "close": 8.1883,
+            "value": 8.1883
+          },
+          {
+            "date": "12-08",
+            "open": 8.163,
+            "high": 8.224,
+            "low": 8.161,
+            "close": 8.183,
+            "value": 8.183
           }
         ]
       },
@@ -60150,18 +60647,18 @@ window.awakeplusData = {
         "name": "CNY/KRW",
         "symbol": "CNYKRW=X",
         "kind": "fx",
-        "value": 196.929,
+        "value": 197.692,
         "change": 0.0,
         "change_pct": 0.0,
-        "asof": "2026-12-07 20:28",
+        "asof": "2026-12-08 19:33",
         "history": [
           {
-            "date": "12-07",
-            "open": 198.368,
-            "high": 198.368,
-            "low": 196.67,
-            "close": 196.929,
-            "value": 196.929
+            "date": "12-08",
+            "open": 196.944,
+            "high": 198.436,
+            "low": 196.865,
+            "close": 197.692,
+            "value": 197.692
           }
         ]
       }
@@ -60171,11 +60668,11 @@ window.awakeplusData = {
   "summary": {
     "range_start": "",
     "range_end": "",
-    "todaytop15_date": "2026-12-07",
-    "todaytop15_count": 1470,
-    "newhigh_date": "2026-12-07",
-    "newhigh_count": 1096,
-    "newhigh_raw_count": 2192,
-    "post_count": 232
+    "todaytop15_date": "2026-12-08",
+    "todaytop15_count": 1485,
+    "newhigh_date": "2026-12-08",
+    "newhigh_count": 1108,
+    "newhigh_raw_count": 2216,
+    "post_count": 234
   }
 };
