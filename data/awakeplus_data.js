@@ -1,230 +1,230 @@
 window.awakeplusData = {
-  "generated_at": "2026-12-11 00:19:55",
+  "generated_at": "2026-12-11 22:06:12",
   "todaytop15": [
     {
       "date": "2026-12-11",
-      "time": "09:10",
+      "time": "15:20",
       "rank": "15",
-      "stock": "애니플러스",
-      "theme": "웹툰",
-      "change_pct": "8.7",
-      "market_cap": "1,403억",
-      "trading_value": "10억",
+      "stock": "노타",
+      "theme": "소프트웨어",
+      "change_pct": "9.8",
+      "market_cap": "3,557억",
+      "trading_value": "303억",
       "stars": "0",
       "special_signal": "",
-      "reason": "AI 애니메이션 사업 확대와 애니맥스 흡수합병 완료에 따른 통합 애니메이션 사업 본격화 기대감. / 내년 영업이익 두 배 이상 성장 전망에 따른 긍정적 투자 심리.",
+      "reason": "대형 AI 모델의 경량화 성공과 효율적인 AI 추론 기술을 통한 사업 확장 기대감. / 중동 지역 법인 설립으로 글로벌 시장 진출 가속화 전망.",
       "source": "todaytop15",
-      "collected_at": "2026-12-11 00:19:34"
+      "collected_at": "2026-12-11 22:06:09"
     },
     {
       "date": "2026-12-11",
-      "time": "09:10",
+      "time": "15:20",
       "rank": "14",
-      "stock": "손오공",
-      "theme": "",
-      "change_pct": "12.7",
-      "market_cap": "294억",
-      "trading_value": "13억",
+      "stock": "로보티즈",
+      "theme": "로봇",
+      "change_pct": "2.7",
+      "market_cap": "4.2조",
+      "trading_value": "2,425억",
       "stars": "0",
       "special_signal": "",
-      "reason": "AI 웰니스 서비스 및 로봇 사업 본격화에 따른 성장 기대감. / 손오공아이비 흡수합병으로 재무구조 개선 기대감.",
+      "reason": "휴머노이드 로봇 ‘AI 사피엔스’의 소프트웨어 전면 개방 및 글로벌 표준화를 목표로 한 오픈 생태계 구축 기대감. / 북미 시장에서의 로봇 부품 수출 증가와 관련된 수혜 전망.",
       "source": "todaytop15",
-      "collected_at": "2026-12-11 00:19:34"
+      "collected_at": "2026-12-11 22:06:09"
     },
     {
       "date": "2026-12-11",
-      "time": "09:10",
+      "time": "15:20",
       "rank": "13",
-      "stock": "아주IB투자",
-      "theme": "우주항공#창투사",
-      "change_pct": "4.1",
-      "market_cap": "4,313억",
-      "trading_value": "62억",
+      "stock": "케이엔알시스템",
+      "theme": "로봇#원전",
+      "change_pct": "14.2",
+      "market_cap": "2,227억",
+      "trading_value": "213억",
       "stars": "0",
       "special_signal": "",
-      "reason": "스페이스X 관련주로서의 시장 기대감 강화. / 국민성장펀드 결성으로 인한 투자 확대 기대감.",
+      "reason": "국내 유일의 시뮬레이터급 시험장비 제조 역량을 바탕으로 한 국산화 및 수입대체 기대감. / 자동차, 철도, 우주항공 등 다양한 산업 분야를 아우르는 폭넓은 포트폴리오 보유에 따른 성장 전망.",
       "source": "todaytop15",
-      "collected_at": "2026-12-11 00:19:34"
+      "collected_at": "2026-12-11 22:06:09"
     },
     {
       "date": "2026-12-11",
-      "time": "09:10",
+      "time": "15:20",
       "rank": "12",
-      "stock": "한국전자인증",
-      "theme": "가상자산/STO",
-      "change_pct": "6.0",
-      "market_cap": "1,004억",
-      "trading_value": "70억",
+      "stock": "RFHIC",
+      "theme": "통신장비/6G#데이터센터",
+      "change_pct": "4.9",
+      "market_cap": "1.9조",
+      "trading_value": "1,196억",
+      "stars": "0",
+      "special_signal": "",
+      "reason": "RFHIC의 GaN 트랜지스터 매출 확대 및 방산 분야의 수주 증가에 따른 성장 기대감. / 스페이스X 및 방산 분야에서의 수혜 기대감.",
+      "source": "todaytop15",
+      "collected_at": "2026-12-11 22:06:09"
+    },
+    {
+      "date": "2026-12-11",
+      "time": "15:20",
+      "rank": "11",
+      "stock": "서연이화",
+      "theme": "자동차/부품",
+      "change_pct": "10.3",
+      "market_cap": "2,779억",
+      "trading_value": "538억",
+      "stars": "0",
+      "special_signal": "",
+      "reason": "미국 인디애나에 신규 법인 설립을 통한 북미 시장 확장 기대감. / 자동차 내외장 부품 생산 전문성에 기반한 글로벌 경쟁력 강화 전망.",
+      "source": "todaytop15",
+      "collected_at": "2026-12-11 22:06:09"
+    },
+    {
+      "date": "2026-12-11",
+      "time": "15:20",
+      "rank": "10",
+      "stock": "제주항공",
+      "theme": "항공",
+      "change_pct": "13.0",
+      "market_cap": "8,000억",
+      "trading_value": "190억",
       "stars": "0",
       "special_signal": "52주 신고가",
-      "reason": "페이코 개인정보 유출 사건으로 인한 보안 강화 필요성 부각. / AI 기반 보안 기술과 디지털 신원확인 플랫폼으로의 전환 추진 기대감.",
+      "reason": "차세대 항공기 도입 완료와 추가 도입 계획에 따른 성장 기대감. / 일본 및 중국 노선 확대에 따른 국제선 수익성 강화 전망.",
       "source": "todaytop15",
-      "collected_at": "2026-12-11 00:19:34"
+      "collected_at": "2026-12-11 22:06:09"
     },
     {
       "date": "2026-12-11",
-      "time": "09:10",
-      "rank": "11",
-      "stock": "이스트에이드",
-      "theme": "소프트웨어",
-      "change_pct": "22.8",
-      "market_cap": "166억",
-      "trading_value": "6억",
-      "stars": "0",
-      "special_signal": "",
-      "reason": "AI 스타일링 서비스 '미브'의 글로벌 구직자 취업 사진 제작 지원 확대에 따른 기대감. / AI 플랫폼 사업 확장을 통한 시장 점유율 증가 전망.",
-      "source": "todaytop15",
-      "collected_at": "2026-12-11 00:19:34"
-    },
-    {
-      "date": "2026-12-11",
-      "time": "09:10",
-      "rank": "10",
-      "stock": "현대약품",
-      "theme": "",
-      "change_pct": "4.3",
-      "market_cap": "2,730억",
-      "trading_value": "212억",
-      "stars": "0",
-      "special_signal": "",
-      "reason": "임신중지약 '미프진'의 국내 첫 품목 허가 소식에 따른 기대감. / 탈모 치료제 시장에서의 강력한 입지와 제품 라인업 확대 전망.",
-      "source": "todaytop15",
-      "collected_at": "2026-12-11 00:19:34"
-    },
-    {
-      "date": "2026-12-11",
-      "time": "09:10",
+      "time": "15:20",
       "rank": "9",
-      "stock": "엔젤로보틱스",
-      "theme": "로봇#원격의료",
-      "change_pct": "5.4",
-      "market_cap": "3,469억",
-      "trading_value": "178억",
+      "stock": "빅웨이브로보틱스",
+      "theme": "로봇",
+      "change_pct": "7.5",
+      "market_cap": "2,951억",
+      "trading_value": "2,221억",
       "stars": "0",
       "special_signal": "",
-      "reason": "AFC 기능을 탑재한 로봇 액추에이터 모듈 '팩트'의 공개와 보급 개시로 시장 경쟁력 강화 기대감. / 피지컬 AI 기술을 활용한 웨어러블 로봇 제품군의 지속적인 연구개발 및 국방 분야 확장 전망.",
+      "reason": "데이터 기반 로봇 자동화 플랫폼과 AI 솔루션을 통한 사업 확장 기대감 / 미국 법인 설립에 따른 글로벌 시장 진출 호재",
       "source": "todaytop15",
-      "collected_at": "2026-12-11 00:19:34"
+      "collected_at": "2026-12-11 22:06:09"
     },
     {
       "date": "2026-12-11",
-      "time": "09:10",
+      "time": "15:20",
       "rank": "8",
-      "stock": "명신산업",
-      "theme": "",
-      "change_pct": "5.1",
-      "market_cap": "3,683억",
-      "trading_value": "296억",
+      "stock": "NHN KCP",
+      "theme": "가상자산/STO",
+      "change_pct": "10.9",
+      "market_cap": "6,086억",
+      "trading_value": "694억",
       "stars": "0",
       "special_signal": "",
-      "reason": "테슬라 로드스터 시연으로 인한 부품 수요 증가 기대감 / 손자회사 나스닥 상장 반대 결정에 따른 중복상장 논란 해소 전망",
+      "reason": "O2O 결제 연계와 클라우드 POS 솔루션 등 혁신 서비스 제공에 따른 시장 기대감. / 최근 자기주식매입 결정으로 인한 주주가치 제고 기대감.",
       "source": "todaytop15",
-      "collected_at": "2026-12-11 00:19:34"
+      "collected_at": "2026-12-11 22:06:09"
     },
     {
       "date": "2026-12-11",
-      "time": "09:10",
+      "time": "15:20",
       "rank": "7",
-      "stock": "페니트리움바이오",
-      "theme": "",
-      "change_pct": "10.1",
-      "market_cap": "4,861억",
-      "trading_value": "52억",
+      "stock": "인텔리빅스",
+      "theme": "소프트웨어",
+      "change_pct": "30.0",
+      "market_cap": "1,165억",
+      "trading_value": "237억",
       "stars": "1",
       "special_signal": "",
-      "reason": "미국 FDA에 항암신약 임상 2a상 신청 소식에 따른 기대감. / 현대바이오사이언스에 인수되어 약물전달기술 전용실시권 확보로 인한 성장 가능성.",
+      "reason": "로봇·드론 AI 두뇌 공급 검토 및 피지컬 AI 강세에 따른 주가 상승 기대감. / AI·로봇주 강세 지속과 CES 기대감에 따른 시장 주목.",
       "source": "todaytop15",
-      "collected_at": "2026-12-11 00:19:34"
+      "collected_at": "2026-12-11 22:06:09"
     },
     {
       "date": "2026-12-11",
-      "time": "09:10",
+      "time": "15:20",
       "rank": "6",
       "stock": "화신정공",
       "theme": "로봇",
-      "change_pct": "13.0",
-      "market_cap": "1,204억",
-      "trading_value": "62억",
+      "change_pct": "19.1",
+      "market_cap": "1,269억",
+      "trading_value": "772억",
       "stars": "1",
       "special_signal": "",
-      "reason": "보스턴다이나믹스의 아틀라스 로봇 부품 공급망 확대 기대감. / 현대차그룹 로봇 부품 공급망 확장 가능성.",
+      "reason": "보스턴다이나믹스와의 계약 가능성에 대한 기대감. / 현대차그룹 공급망 확대에 따른 장기 성장 기대감.",
       "source": "todaytop15",
-      "collected_at": "2026-12-11 00:19:34"
+      "collected_at": "2026-12-11 22:06:09"
     },
     {
       "date": "2026-12-11",
-      "time": "09:10",
+      "time": "15:20",
       "rank": "5",
-      "stock": "자이언트스텝",
-      "theme": "메타버스/XR",
-      "change_pct": "19.1",
-      "market_cap": "530억",
-      "trading_value": "41억",
+      "stock": "솔트룩스",
+      "theme": "소프트웨어",
+      "change_pct": "14.4",
+      "market_cap": "2,336억",
+      "trading_value": "1,138억",
       "stars": "2",
       "special_signal": "",
-      "reason": "삼성전자 AI 안경 출시 효과로 인한 높은 기대감. / 리얼타임 콘텐츠 솔루션을 통한 기술력 강화.",
+      "reason": "CES 2027에서 대기업의 휴머노이드 기술 공개 기대감 확산. / AI 및 로봇 관련주 강세 속에서 주목받는 성장 가능성.",
       "source": "todaytop15",
-      "collected_at": "2026-12-11 00:19:34"
+      "collected_at": "2026-12-11 22:06:09"
     },
     {
       "date": "2026-12-11",
-      "time": "09:10",
+      "time": "15:20",
       "rank": "4",
-      "stock": "한국정보통신",
-      "theme": "가상자산/STO",
-      "change_pct": "8.5",
-      "market_cap": "4,572억",
-      "trading_value": "114억",
+      "stock": "하이젠알앤엠",
+      "theme": "로봇",
+      "change_pct": "19.0",
+      "market_cap": "9,297억",
+      "trading_value": "501억",
       "stars": "2",
       "special_signal": "",
-      "reason": "전자결제 테마에서 1위를 차지하며 관련주 전반의 강세에 따른 상승 기대감. / 폭넓은 가맹점 네트워크를 바탕으로 한 금융VAN 사업의 경쟁력 부각.",
+      "reason": "CES에서의 로봇주 기대감이 상승 요인. / 서보모터와 액추에이터 기술 부각에 따른 매수세 유입.",
       "source": "todaytop15",
-      "collected_at": "2026-12-11 00:19:34"
+      "collected_at": "2026-12-11 22:06:09"
     },
     {
       "date": "2026-12-11",
-      "time": "09:10",
+      "time": "15:20",
       "rank": "3",
-      "stock": "마녀공장",
-      "theme": "",
-      "change_pct": "6.3",
-      "market_cap": "2,966억",
-      "trading_value": "490억",
+      "stock": "브릴스",
+      "theme": "로봇",
+      "change_pct": "28.9",
+      "market_cap": "1,892억",
+      "trading_value": "623억",
       "stars": "3",
       "special_signal": "",
-      "reason": "글로벌 시장에서 클린뷰티 제품의 수요 증가로 인한 매출 확대 기대감. / 국내외 다수의 브랜드 보유로 인한 포트폴리오 다변화 경쟁력.",
+      "reason": "로봇 테마 동반 강세와 모듈화 플랫폼 전문기업으로서의 부각. / CES 기대감 속 AI·로봇주 강세 지속 전망.",
       "source": "todaytop15",
-      "collected_at": "2026-12-11 00:19:34"
+      "collected_at": "2026-12-11 22:06:09"
     },
     {
       "date": "2026-12-11",
-      "time": "09:10",
+      "time": "15:20",
       "rank": "2",
-      "stock": "서연이화",
-      "theme": "자동차/부품",
-      "change_pct": "18.1",
-      "market_cap": "2,976억",
-      "trading_value": "335억",
+      "stock": "한국피아이엠",
+      "theme": "로봇",
+      "change_pct": "19.5",
+      "market_cap": "5,139억",
+      "trading_value": "2,451억",
       "stars": "3",
       "special_signal": "",
-      "reason": "현대모비스 해외 범퍼사업 인수 협상 참여로 인한 사업 확장 기대감. / 인도 타밀나두에 대한 대규모 투자로 인한 글로벌 시장 진출 가속화 전망.",
+      "reason": "미국 휴머노이드 로봇 기업의 양산 공급업체로 선정된 점이 주가 상승 요인으로 작용. / 로봇 부품 시장에서의 경쟁력 강화 및 글로벌 확장을 통한 성장 기대감.",
       "source": "todaytop15",
-      "collected_at": "2026-12-11 00:19:34"
+      "collected_at": "2026-12-11 22:06:09"
     },
     {
       "date": "2026-12-11",
-      "time": "09:10",
+      "time": "15:20",
       "rank": "1",
       "stock": "엔키화이트햇",
       "theme": "",
-      "change_pct": "185.4",
-      "market_cap": "4,992억",
-      "trading_value": "1,582억",
+      "change_pct": "217.6",
+      "market_cap": "5,554억",
+      "trading_value": "1.2조",
       "stars": "3",
       "special_signal": "",
-      "reason": "엔키화이트햇이 금융보안워크숍에서 AI 위협 선제 대응을 위한 '레드티밍' 사례를 발표하며 보안 기술력을 입증한 점. / 국가 공급망 안정화 선도 사업자로 선정되며 시장 내 입지 강화 기대감.",
+      "reason": "AI 보안 기술에 대한 기대감 증대 / 공모가 3배 돌파에 따른 시장의 긍정적 반응",
       "source": "todaytop15",
-      "collected_at": "2026-12-11 00:19:34"
+      "collected_at": "2026-12-11 22:06:09"
     },
     {
       "date": "2026-12-09",
@@ -22729,6 +22729,40 @@ window.awakeplusData = {
   ],
   "newhigh": [
     {
+      "date": "2026-12-11",
+      "time": "",
+      "stock": "진에어",
+      "category": "항공",
+      "newhigh_type": "52주",
+      "change_pct": "+4.8",
+      "trading_value": "37억",
+      "market_cap": "",
+      "current_price": "",
+      "investment_point": "",
+      "recent_results": "",
+      "source": "sin+allnewhigh",
+      "detail_url": "https://www.awakeplus.co.kr/board/sin/658",
+      "collected_at": "2026-12-11 22:06:09",
+      "data_warning": ""
+    },
+    {
+      "date": "2026-12-11",
+      "time": "",
+      "stock": "제주항공",
+      "category": "항공",
+      "newhigh_type": "52주",
+      "change_pct": "+11.5",
+      "trading_value": "193억",
+      "market_cap": "7,895억",
+      "current_price": "9,790원",
+      "investment_point": "단거리 노선 전략과 차세대 항공기 도입 완료로 인한 수익성 개선 기대감. / 3분기 영업이익 흑자 전환 소식에 따른 긍정적 전망.",
+      "recent_results": "2026.4Q 5,213억/ 155억/ 116억(E) / 2026.3Q 4,977억/ 559억/ 1,959억 / 2026.2Q 4,618억/ -450억/ -435억 / 2026.1Q 5,162억/ 690억/ 167억 / 2025.4Q 4,746억/ 178억/ -136억",
+      "source": "sin+allnewhigh",
+      "detail_url": "https://www.awakeplus.co.kr/board/sin/658",
+      "collected_at": "2026-12-11 22:06:09",
+      "data_warning": "거래대금 원문 불일치: 요약 193억, 상세 1.9조"
+    },
+    {
       "date": "2026-12-10",
       "time": "",
       "stock": "지니언스",
@@ -22742,7 +22776,8 @@ window.awakeplusData = {
       "recent_results": "2026.4Q 197억/ 41억/ 37억(E) / 2026.3Q 138억/ 38억/ 31억 / 2026.2Q 132억/ 26억/ 27억 / 2026.1Q 117억/ 17억/ 20억 / 2025.4Q 172억/ 48억/ 43억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/657",
-      "collected_at": "2026-12-11 00:19:34"
+      "collected_at": "2026-12-11 00:19:34",
+      "data_warning": ""
     },
     {
       "date": "2026-12-10",
@@ -22758,7 +22793,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 218억/ 10억/ -7억 / 2026.2Q 235억/ 24억/ 29억 / 2026.1Q 233억/ 32억/ 38억 / 2025.4Q 189억/ 5억/ 14억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/657",
-      "collected_at": "2026-12-11 00:19:34"
+      "collected_at": "2026-12-11 00:19:34",
+      "data_warning": ""
     },
     {
       "date": "2026-12-10",
@@ -22774,7 +22810,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 510억/ 18억/ 5억 / 2026.2Q 473억/ 19억/ 36억 / 2026.1Q 381억/ 14억/ 18억 / 2025.4Q 879억/ 45억/ 39억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/657",
-      "collected_at": "2026-12-11 00:19:34"
+      "collected_at": "2026-12-11 00:19:34",
+      "data_warning": ""
     },
     {
       "date": "2026-12-10",
@@ -22790,7 +22827,8 @@ window.awakeplusData = {
       "recent_results": "2026.4Q 954억/ 244억/ 232억(E) / 2026.3Q 795억/ 109억/ 76억 / 2026.2Q 713억/ 54억/ 64억 / 2026.1Q 591억/ 19억/ 40억 / 2025.4Q 836억/ 209억/ 227억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/657",
-      "collected_at": "2026-12-11 00:19:34"
+      "collected_at": "2026-12-11 00:19:34",
+      "data_warning": ""
     },
     {
       "date": "2026-12-10",
@@ -22806,7 +22844,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/657",
-      "collected_at": "2026-12-11 00:19:34"
+      "collected_at": "2026-12-11 00:19:34",
+      "data_warning": ""
     },
     {
       "date": "2026-12-10",
@@ -22822,7 +22861,8 @@ window.awakeplusData = {
       "recent_results": "2026.4Q 2,097억/ 115억/ 106억(E) / 2026.3Q 1,338억/ 122억/ 114억 / 2026.2Q 1,388억/ 83억/ 52억 / 2026.1Q 1,359억/ 70억/ 112억 / 2025.4Q 1,951억/ 102억/ 192억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/657",
-      "collected_at": "2026-12-11 00:19:34"
+      "collected_at": "2026-12-11 00:19:34",
+      "data_warning": ""
     },
     {
       "date": "2026-12-10",
@@ -22838,7 +22878,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 253억/ 18억/ 33억 / 2026.2Q 263억/ 36억/ 40억 / 2026.1Q 252억/ 8억/ 8억 / 2025.4Q 304억/ 32억/ -3억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/657",
-      "collected_at": "2026-12-11 00:19:34"
+      "collected_at": "2026-12-11 00:19:34",
+      "data_warning": ""
     },
     {
       "date": "2026-12-10",
@@ -22854,7 +22895,8 @@ window.awakeplusData = {
       "recent_results": "2026.4Q 240억/ -40억/ (E) / 2026.3Q 234억/ -61억/ -85억 / 2026.2Q 210억/ -54억/ -70억 / 2026.1Q 188억/ -25억/ -27억 / 2025.4Q 214억/ -13억/ 44억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/657",
-      "collected_at": "2026-12-11 00:19:34"
+      "collected_at": "2026-12-11 00:19:34",
+      "data_warning": ""
     },
     {
       "date": "2026-12-10",
@@ -22870,7 +22912,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/657",
-      "collected_at": "2026-12-11 00:19:34"
+      "collected_at": "2026-12-11 00:19:34",
+      "data_warning": ""
     },
     {
       "date": "2026-12-09",
@@ -22886,7 +22929,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 109억/ 26억/ 21억 / 2026.2Q 105억/ 16억/ 12억 / 2026.1Q 110억/ 25억/ 23억 / 2025.4Q 92억/ 16억/ 7억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/656",
-      "collected_at": "2026-12-11 00:19:34"
+      "collected_at": "2026-12-11 00:19:34",
+      "data_warning": ""
     },
     {
       "date": "2026-12-09",
@@ -22902,7 +22946,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 2,410억/ 118억/ 156억 / 2026.2Q 2,390억/ 163억/ 466억 / 2026.1Q 2,052억/ 164억/ 192억 / 2025.4Q 1,737억/ 74억/ 205억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/656",
-      "collected_at": "2026-12-11 00:19:34"
+      "collected_at": "2026-12-11 00:19:34",
+      "data_warning": ""
     },
     {
       "date": "2026-12-09",
@@ -22918,7 +22963,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/656",
-      "collected_at": "2026-12-11 00:19:34"
+      "collected_at": "2026-12-11 00:19:34",
+      "data_warning": ""
     },
     {
       "date": "2026-12-09",
@@ -22934,7 +22980,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 51억/ 12억/ -12억 / 2026.2Q 48억/ 11억/ 39억 / 2026.1Q 40억/ 2억/ 8억 / 2025.4Q 77억/ 32억/ 24억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/656",
-      "collected_at": "2026-12-11 00:19:34"
+      "collected_at": "2026-12-11 00:19:34",
+      "data_warning": ""
     },
     {
       "date": "2026-12-09",
@@ -22950,7 +22997,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 471억/ 17억/ 9억 / 2026.2Q 459억/ 0억/ 16억 / 2026.1Q 389억/ -32억/ -26억 / 2025.4Q 672억/ 148억/ 20억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/656",
-      "collected_at": "2026-12-11 00:19:34"
+      "collected_at": "2026-12-11 00:19:34",
+      "data_warning": ""
     },
     {
       "date": "2026-12-09",
@@ -22966,7 +23014,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 42억/ -6억/ -5억 / 2026.2Q 45억/ -3억/ -3억 / 2025.4Q 49억/ -4억/ -207억 / 2025.3Q 38억/ -4억/ -5억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/656",
-      "collected_at": "2026-12-11 00:19:34"
+      "collected_at": "2026-12-11 00:19:34",
+      "data_warning": ""
     },
     {
       "date": "2026-12-09",
@@ -22982,7 +23031,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 177억/ 7억/ -19억 / 2026.2Q 174억/ 32억/ 37억 / 2026.1Q 148억/ 4억/ 19억 / 2025.4Q 163억/ 33억/ -30억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/656",
-      "collected_at": "2026-12-11 00:19:34"
+      "collected_at": "2026-12-11 00:19:34",
+      "data_warning": ""
     },
     {
       "date": "2026-12-09",
@@ -22998,7 +23048,8 @@ window.awakeplusData = {
       "recent_results": "2026.4Q 2,093억/ 115억/ 105억(E) / 2026.3Q 1,338억/ 122억/ 114억 / 2026.2Q 1,388억/ 83억/ 52억 / 2026.1Q 1,359억/ 70억/ 112억 / 2025.4Q 1,951억/ 102억/ 192억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/656",
-      "collected_at": "2026-12-11 00:19:34"
+      "collected_at": "2026-12-11 00:19:34",
+      "data_warning": ""
     },
     {
       "date": "2026-12-09",
@@ -23014,7 +23065,8 @@ window.awakeplusData = {
       "recent_results": "2026.4Q 15,429억/ 218억/ 111억(E) / 2026.3Q 11,189억/ 429억/ 299억 / 2026.2Q 11,573억/ 281억/ 322억 / 2026.1Q 18,095억/ 1,102억/ 1,021억 / 2025.4Q 14,463억/ 107억/ 29억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/656",
-      "collected_at": "2026-12-11 00:19:34"
+      "collected_at": "2026-12-11 00:19:34",
+      "data_warning": ""
     },
     {
       "date": "2026-12-09",
@@ -23030,7 +23082,8 @@ window.awakeplusData = {
       "recent_results": "2026.4Q 10,816억/ 320억/ 137억(E) / 2026.3Q 11,739억/ 899억/ 519억 / 2026.2Q 11,557억/ 647억/ 361억 / 2026.1Q 10,273억/ 358억/ 167억 / 2025.4Q 10,198억/ -105억/ -170억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/656",
-      "collected_at": "2026-12-11 00:19:34"
+      "collected_at": "2026-12-11 00:19:34",
+      "data_warning": ""
     },
     {
       "date": "2026-12-09",
@@ -23046,7 +23099,8 @@ window.awakeplusData = {
       "recent_results": "2026.4Q 8,439억/ 524억/ (E) / 2026.3Q 7,986억/ 505억/ 58억 / 2026.2Q 8,401억/ 690억/ 388억 / 2026.1Q 6,707억/ 408억/ 224억 / 2025.4Q 8,231억/ 481억/ 346억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/656",
-      "collected_at": "2026-12-11 00:19:34"
+      "collected_at": "2026-12-11 00:19:34",
+      "data_warning": ""
     },
     {
       "date": "2026-12-09",
@@ -23062,7 +23116,8 @@ window.awakeplusData = {
       "recent_results": "2026.4Q 36,852억/ 9,129억/ 9,714억(E) / 2026.3Q 41,271억/ 13,946억/ 15,352억 / 2026.2Q 34,020억/ 3,541억/ 4,114억 / 2026.1Q 27,187억/ 2,691억/ 3,536억 / 2025.4Q 27,076억/ 3,173억/ 3,639억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/656",
-      "collected_at": "2026-12-11 00:19:34"
+      "collected_at": "2026-12-11 00:19:34",
+      "data_warning": ""
     },
     {
       "date": "2026-12-08",
@@ -23078,7 +23133,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/655",
-      "collected_at": "2026-12-11 00:19:34"
+      "collected_at": "2026-12-11 00:19:34",
+      "data_warning": ""
     },
     {
       "date": "2026-12-08",
@@ -23094,7 +23150,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 188억/ 26억/ 16억 / 2026.2Q 158억/ -1억/ 12억 / 2026.1Q 128억/ -15억/ -13억 / 2025.4Q 242억/ 64억/ 60억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/655",
-      "collected_at": "2026-12-11 00:19:34"
+      "collected_at": "2026-12-11 00:19:34",
+      "data_warning": ""
     },
     {
       "date": "2026-12-08",
@@ -23110,7 +23167,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 471억/ 17억/ 9억 / 2026.2Q 459억/ 0억/ 16억 / 2026.1Q 389억/ -32억/ -26억 / 2025.4Q 672억/ 148억/ 20억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/655",
-      "collected_at": "2026-12-11 00:19:34"
+      "collected_at": "2026-12-11 00:19:34",
+      "data_warning": ""
     },
     {
       "date": "2026-12-08",
@@ -23126,7 +23184,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 227억/ 43억/ 35억 / 2026.2Q 206억/ 32억/ 45억 / 2026.1Q 175억/ 17억/ 23억 / 2025.4Q 402억/ 105억/ 79억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/655",
-      "collected_at": "2026-12-11 00:19:34"
+      "collected_at": "2026-12-11 00:19:34",
+      "data_warning": ""
     },
     {
       "date": "2026-12-08",
@@ -23142,7 +23201,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 1,949억/ 150억/ 66억 / 2026.2Q 1,990억/ 101억/ 91억 / 2026.1Q 1,866억/ 159억/ 131억 / 2025.4Q 1,807억/ 68억/ 69억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/655",
-      "collected_at": "2026-12-11 00:19:34"
+      "collected_at": "2026-12-11 00:19:34",
+      "data_warning": ""
     },
     {
       "date": "2026-12-08",
@@ -23158,7 +23218,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 42억/ -6억/ -5억 / 2026.2Q 45억/ -3억/ -3억 / 2025.4Q 49억/ -4억/ -207억 / 2025.3Q 38억/ -4억/ -5억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/655",
-      "collected_at": "2026-12-11 00:19:34"
+      "collected_at": "2026-12-11 00:19:34",
+      "data_warning": ""
     },
     {
       "date": "2026-12-08",
@@ -23174,7 +23235,8 @@ window.awakeplusData = {
       "recent_results": "2026.4Q 2,715억/ 30억/ -80억(E) / 2026.3Q 2,478억/ 47억/ 730억 / 2026.2Q 2,353억/ -355억/ -618억 / 2026.1Q 2,577억/ 304억/ -161억 / 2025.4Q 2,354억/ -50억/ -316억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/655",
-      "collected_at": "2026-12-11 00:19:34"
+      "collected_at": "2026-12-11 00:19:34",
+      "data_warning": ""
     },
     {
       "date": "2026-12-08",
@@ -23190,7 +23252,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 129억/ 6억/ 6억 / 2026.2Q 131억/ 9억/ 6억 / 2026.1Q 129억/ 8억/ 9억 / 2025.4Q 141억/ 9억/ 13억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/655",
-      "collected_at": "2026-12-11 00:19:34"
+      "collected_at": "2026-12-11 00:19:34",
+      "data_warning": ""
     },
     {
       "date": "2026-12-08",
@@ -23206,7 +23269,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/655",
-      "collected_at": "2026-12-11 00:19:34"
+      "collected_at": "2026-12-11 00:19:34",
+      "data_warning": ""
     },
     {
       "date": "2026-12-08",
@@ -23222,7 +23286,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/655",
-      "collected_at": "2026-12-11 00:19:34"
+      "collected_at": "2026-12-11 00:19:34",
+      "data_warning": ""
     },
     {
       "date": "2026-12-08",
@@ -23238,7 +23303,8 @@ window.awakeplusData = {
       "recent_results": "2026.4Q 12,182억/ 1,757억/ 1,322억(E) / 2026.3Q 10,821억/ 1,658억/ 1,113억 / 2026.2Q 9,146억/ 1,227억/ 837억 / 2026.1Q 6,739억/ 801억/ 493억 / 2025.4Q 10,250억/ 413억/ 114억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/655",
-      "collected_at": "2026-12-11 00:19:34"
+      "collected_at": "2026-12-11 00:19:34",
+      "data_warning": ""
     },
     {
       "date": "2026-12-08",
@@ -23254,7 +23320,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 10,522억/ 619억/ 1,756억 / 2026.2Q 10,255억/ -9억/ -48억 / 2026.1Q 9,377억/ 672억/ 1,210억 / 2025.4Q 8,806억/ 99억/ -561억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/655",
-      "collected_at": "2026-12-11 00:19:34"
+      "collected_at": "2026-12-11 00:19:34",
+      "data_warning": ""
     },
     {
       "date": "2026-12-07",
@@ -23270,7 +23337,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 357억/ 92억/ 61억 / 2026.2Q 369억/ 85억/ 60억 / 2026.1Q 356억/ 91억/ 72억 / 2025.4Q 386억/ 58억/ 44억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/654",
-      "collected_at": "2026-12-09 22:32:01"
+      "collected_at": "2026-12-09 22:32:01",
+      "data_warning": ""
     },
     {
       "date": "2026-12-07",
@@ -23286,7 +23354,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 109억/ 26억/ 21억 / 2026.2Q 105억/ 16억/ 12억 / 2026.1Q 110억/ 25억/ 23억 / 2025.4Q 92억/ 16억/ 7억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/654",
-      "collected_at": "2026-12-09 22:32:01"
+      "collected_at": "2026-12-09 22:32:01",
+      "data_warning": ""
     },
     {
       "date": "2026-12-07",
@@ -23302,7 +23371,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 188억/ 26억/ 16억 / 2026.2Q 158억/ -1억/ 12억 / 2026.1Q 128억/ -15억/ -13억 / 2025.4Q 242억/ 64억/ 60억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/654",
-      "collected_at": "2026-12-09 22:32:01"
+      "collected_at": "2026-12-09 22:32:01",
+      "data_warning": ""
     },
     {
       "date": "2026-12-07",
@@ -23318,7 +23388,8 @@ window.awakeplusData = {
       "recent_results": "2026.4Q 4,102억/ 12억/ 127억(E) / 2026.3Q 4,131억/ 78억/ 312억 / 2026.2Q 3,603억/ -731억/ -675억 / 2026.1Q 4,230억/ 576억/ 217억 / 2025.4Q 3,528억/ -126억/ -122억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/654",
-      "collected_at": "2026-12-09 22:32:01"
+      "collected_at": "2026-12-09 22:32:01",
+      "data_warning": ""
     },
     {
       "date": "2026-12-07",
@@ -23334,7 +23405,8 @@ window.awakeplusData = {
       "recent_results": "2026.4Q 197억/ 41억/ 37억(E) / 2026.3Q 138억/ 38억/ 31억 / 2026.2Q 132억/ 26억/ 27억 / 2026.1Q 117억/ 17억/ 20억 / 2025.4Q 172억/ 48억/ 43억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/654",
-      "collected_at": "2026-12-09 22:32:01"
+      "collected_at": "2026-12-09 22:32:01",
+      "data_warning": ""
     },
     {
       "date": "2026-12-07",
@@ -23350,7 +23422,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/654",
-      "collected_at": "2026-12-09 22:32:01"
+      "collected_at": "2026-12-09 22:32:01",
+      "data_warning": ""
     },
     {
       "date": "2026-12-07",
@@ -23366,7 +23439,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 471억/ 17억/ 9억 / 2026.2Q 459억/ 0억/ 16억 / 2026.1Q 389억/ -32억/ -26억 / 2025.4Q 672억/ 148억/ 20억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/654",
-      "collected_at": "2026-12-09 22:32:01"
+      "collected_at": "2026-12-09 22:32:01",
+      "data_warning": ""
     },
     {
       "date": "2026-12-07",
@@ -23382,7 +23456,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 227억/ 43억/ 35억 / 2026.2Q 206억/ 32억/ 45억 / 2026.1Q 175억/ 17억/ 23억 / 2025.4Q 402억/ 105억/ 79억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/654",
-      "collected_at": "2026-12-09 22:32:01"
+      "collected_at": "2026-12-09 22:32:01",
+      "data_warning": ""
     },
     {
       "date": "2026-12-07",
@@ -23398,7 +23473,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 104억/ -15억/ -23억 / 2026.2Q 121억/ 4억/ 6억 / 2026.1Q 97억/ 2억/ 5억 / 2025.4Q 212억/ 69억/ 70억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/654",
-      "collected_at": "2026-12-09 22:32:01"
+      "collected_at": "2026-12-09 22:32:01",
+      "data_warning": ""
     },
     {
       "date": "2026-12-07",
@@ -23414,7 +23490,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 129억/ 6억/ 6억 / 2026.2Q 131억/ 9억/ 6억 / 2026.1Q 129억/ 8억/ 9억 / 2025.4Q 141억/ 9억/ 13억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/654",
-      "collected_at": "2026-12-09 22:32:01"
+      "collected_at": "2026-12-09 22:32:01",
+      "data_warning": ""
     },
     {
       "date": "2026-12-07",
@@ -23430,7 +23507,8 @@ window.awakeplusData = {
       "recent_results": "2026.4Q 7,628억/ 539억/ 387억(E) / 2026.3Q 7,167억/ 654억/ 495억 / 2026.2Q 7,231억/ 644억/ 468억 / 2026.1Q 6,737억/ 207억/ 215억 / 2025.4Q 7,839억/ 558억/ 362억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/654",
-      "collected_at": "2026-12-09 22:32:01"
+      "collected_at": "2026-12-09 22:32:01",
+      "data_warning": ""
     },
     {
       "date": "2026-12-07",
@@ -23446,7 +23524,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/654",
-      "collected_at": "2026-12-09 22:32:01"
+      "collected_at": "2026-12-09 22:32:01",
+      "data_warning": ""
     },
     {
       "date": "2026-12-07",
@@ -23462,7 +23541,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/654",
-      "collected_at": "2026-12-09 22:32:01"
+      "collected_at": "2026-12-09 22:32:01",
+      "data_warning": ""
     },
     {
       "date": "2026-12-07",
@@ -23478,7 +23558,8 @@ window.awakeplusData = {
       "recent_results": "2026.4Q 594억/ 42억/ (E) / 2026.3Q 467억/ 47억/ 1억 / 2026.2Q 504억/ 72억/ 119억 / 2026.1Q 485억/ 21억/ 25억 / 2025.4Q 566억/ 57억/ 42억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/654",
-      "collected_at": "2026-12-09 22:32:01"
+      "collected_at": "2026-12-09 22:32:01",
+      "data_warning": ""
     },
     {
       "date": "2026-12-07",
@@ -23494,7 +23575,8 @@ window.awakeplusData = {
       "recent_results": "2026.4Q 434억/ 121억/ (E) / 2026.3Q 328억/ 57억/ -126억 / 2026.2Q 403억/ 102억/ 189억 / 2026.1Q 311억/ 54억/ 100억 / 2025.4Q 456억/ 130억/ 129억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/654",
-      "collected_at": "2026-12-09 22:32:01"
+      "collected_at": "2026-12-09 22:32:01",
+      "data_warning": ""
     },
     {
       "date": "2026-12-07",
@@ -23510,7 +23592,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 73억/ 6억/ 0억 / 2026.2Q 77억/ 6억/ 39억 / 2026.1Q 66억/ 5억/ 12억 / 2025.4Q 115억/ 23억/ 15억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/654",
-      "collected_at": "2026-12-09 22:32:01"
+      "collected_at": "2026-12-09 22:32:01",
+      "data_warning": ""
     },
     {
       "date": "2026-12-07",
@@ -23526,7 +23609,8 @@ window.awakeplusData = {
       "recent_results": "2026.4Q 32,649억/ 4,329억/ 3,287억(E) / 2026.3Q 29,105억/ 5,006억/ 2,167억 / 2026.2Q 26,093억/ 2,731억/ 1,825억 / 2026.1Q 22,674억/ 1,882억/ 1,633억 / 2025.4Q 27,572억/ 2,774억/ 1,920억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/654",
-      "collected_at": "2026-12-09 22:32:01"
+      "collected_at": "2026-12-09 22:32:01",
+      "data_warning": ""
     },
     {
       "date": "2026-12-07",
@@ -23542,7 +23626,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 134억/ 25억/ -1억 / 2026.2Q 99억/ 27억/ 25억 / 2026.1Q 80억/ 26억/ 29억 / 2025.4Q 40억/ -27억/ -14억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/654",
-      "collected_at": "2026-12-09 22:32:01"
+      "collected_at": "2026-12-09 22:32:01",
+      "data_warning": ""
     },
     {
       "date": "2026-12-07",
@@ -23558,7 +23643,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/654",
-      "collected_at": "2026-12-09 22:32:01"
+      "collected_at": "2026-12-09 22:32:01",
+      "data_warning": ""
     },
     {
       "date": "2026-12-07",
@@ -23574,7 +23660,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/654",
-      "collected_at": "2026-12-09 22:32:01"
+      "collected_at": "2026-12-09 22:32:01",
+      "data_warning": ""
     },
     {
       "date": "2026-12-04",
@@ -23590,7 +23677,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 357억/ 92억/ 61억 / 2026.2Q 369억/ 85억/ 60억 / 2026.1Q 356억/ 91억/ 72억 / 2025.4Q 386억/ 58억/ 44억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/653",
-      "collected_at": "2026-12-08 19:36:00"
+      "collected_at": "2026-12-08 19:36:00",
+      "data_warning": ""
     },
     {
       "date": "2026-12-04",
@@ -23606,7 +23694,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 135억/ 12억/ 14억 / 2026.2Q 131억/ 10억/ 11억 / 2026.1Q 90억/ -20억/ -19억 / 2025.4Q 171억/ 59억/ 63억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/653",
-      "collected_at": "2026-12-08 19:36:00"
+      "collected_at": "2026-12-08 19:36:00",
+      "data_warning": ""
     },
     {
       "date": "2026-12-04",
@@ -23622,7 +23711,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 236억/ 16억/ 11억 / 2026.2Q 237억/ 16억/ 12억 / 2026.1Q 222억/ 17억/ 15억 / 2025.4Q 203억/ 11억/ 10억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/653",
-      "collected_at": "2026-12-08 19:36:00"
+      "collected_at": "2026-12-08 19:36:00",
+      "data_warning": ""
     },
     {
       "date": "2026-12-04",
@@ -23638,7 +23728,8 @@ window.awakeplusData = {
       "recent_results": "2026.4Q 192억/ 40억/ 36억(E) / 2026.3Q 138억/ 38억/ 31억 / 2026.2Q 132억/ 26억/ 27억 / 2026.1Q 117억/ 17억/ 20억 / 2025.4Q 172억/ 48억/ 43억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/653",
-      "collected_at": "2026-12-08 19:36:00"
+      "collected_at": "2026-12-08 19:36:00",
+      "data_warning": ""
     },
     {
       "date": "2026-12-04",
@@ -23654,7 +23745,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 471억/ 17억/ 9억 / 2026.2Q 459억/ 0억/ 16억 / 2026.1Q 389억/ -32억/ -26억 / 2025.4Q 672억/ 148억/ 20억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/653",
-      "collected_at": "2026-12-08 19:36:00"
+      "collected_at": "2026-12-08 19:36:00",
+      "data_warning": ""
     },
     {
       "date": "2026-12-04",
@@ -23670,7 +23762,8 @@ window.awakeplusData = {
       "recent_results": "2026.4Q 570억/ 121억/ 109억(E) / 2026.3Q 505억/ 151억/ 184억 / 2026.2Q 315억/ 41억/ 76억 / 2026.1Q 98억/ -20억/ 9억 / 2025.4Q 451억/ 107억/ 130억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/653",
-      "collected_at": "2026-12-08 19:36:00"
+      "collected_at": "2026-12-08 19:36:00",
+      "data_warning": ""
     },
     {
       "date": "2026-12-04",
@@ -23686,7 +23779,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 104억/ -15억/ -23억 / 2026.2Q 121억/ 4억/ 6억 / 2026.1Q 97억/ 2억/ 5억 / 2025.4Q 212억/ 69억/ 70억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/653",
-      "collected_at": "2026-12-08 19:36:00"
+      "collected_at": "2026-12-08 19:36:00",
+      "data_warning": ""
     },
     {
       "date": "2026-12-04",
@@ -23702,7 +23796,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/653",
-      "collected_at": "2026-12-08 19:36:00"
+      "collected_at": "2026-12-08 19:36:00",
+      "data_warning": ""
     },
     {
       "date": "2026-12-04",
@@ -23718,7 +23813,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 39억/ 1억/ -47억 / 2026.2Q 17억/ -19억/ -128억 / 2026.1Q 6억/ -30억/ -11억 / 2025.4Q 24억/ -8억/ 22억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/653",
-      "collected_at": "2026-12-08 19:36:00"
+      "collected_at": "2026-12-08 19:36:00",
+      "data_warning": ""
     },
     {
       "date": "2026-12-04",
@@ -23734,7 +23830,8 @@ window.awakeplusData = {
       "recent_results": "2026.4Q 33,006억/ 4,377억/ 3,323억(E) / 2026.3Q 29,105억/ 5,006억/ 2,167억 / 2026.2Q 26,093억/ 2,731억/ 1,825억 / 2026.1Q 22,674억/ 1,882억/ 1,633억 / 2025.4Q 27,572억/ 2,774억/ 1,920억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/653",
-      "collected_at": "2026-12-08 19:36:00"
+      "collected_at": "2026-12-08 19:36:00",
+      "data_warning": ""
     },
     {
       "date": "2026-12-04",
@@ -23750,7 +23847,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/653",
-      "collected_at": "2026-12-08 19:36:00"
+      "collected_at": "2026-12-08 19:36:00",
+      "data_warning": ""
     },
     {
       "date": "2026-12-03",
@@ -23766,7 +23864,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 2,515억/ 255억/ 270억 / 2026.2Q 2,504억/ 222억/ 255억 / 2026.1Q 2,125억/ 140억/ 260억 / 2025.4Q 1,761억/ 36억/ 39억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/652",
-      "collected_at": "2026-12-07 20:50:56"
+      "collected_at": "2026-12-07 20:50:56",
+      "data_warning": ""
     },
     {
       "date": "2026-12-03",
@@ -23782,7 +23881,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 57억/ 0억/ 0억 / 2026.2Q 53억/ -2억/ -2억 / 2026.1Q 56억/ 1억/ 0억 / 2025.4Q 46억/ -2억/ 10억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/652",
-      "collected_at": "2026-12-07 20:50:56"
+      "collected_at": "2026-12-07 20:50:56",
+      "data_warning": ""
     },
     {
       "date": "2026-12-03",
@@ -23798,7 +23898,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/652",
-      "collected_at": "2026-12-07 20:50:56"
+      "collected_at": "2026-12-07 20:50:56",
+      "data_warning": ""
     },
     {
       "date": "2026-12-03",
@@ -23814,7 +23915,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/652",
-      "collected_at": "2026-12-07 20:50:56"
+      "collected_at": "2026-12-07 20:50:56",
+      "data_warning": ""
     },
     {
       "date": "2026-12-03",
@@ -23830,7 +23932,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/652",
-      "collected_at": "2026-12-07 20:50:56"
+      "collected_at": "2026-12-07 20:50:56",
+      "data_warning": ""
     },
     {
       "date": "2026-12-03",
@@ -23846,7 +23949,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 213억/ 56억/ -1억 / 2026.2Q 183억/ 47억/ 45억 / 2026.1Q 103억/ -3억/ 26억 / 2025.4Q 127억/ 8억/ 114억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/652",
-      "collected_at": "2026-12-07 20:50:56"
+      "collected_at": "2026-12-07 20:50:56",
+      "data_warning": ""
     },
     {
       "date": "2026-12-03",
@@ -23862,7 +23966,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 1,949억/ 150억/ 66억 / 2026.2Q 1,990억/ 101억/ 91억 / 2026.1Q 1,866억/ 159억/ 131억 / 2025.4Q 1,807억/ 68억/ 69억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/652",
-      "collected_at": "2026-12-07 20:50:56"
+      "collected_at": "2026-12-07 20:50:56",
+      "data_warning": ""
     },
     {
       "date": "2026-12-03",
@@ -23878,7 +23983,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 42억/ -6억/ -5억 / 2026.2Q 45억/ -3억/ -3억 / 2025.4Q 49억/ -4억/ -207억 / 2025.3Q 38억/ -4억/ -5억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/652",
-      "collected_at": "2026-12-07 20:50:56"
+      "collected_at": "2026-12-07 20:50:56",
+      "data_warning": ""
     },
     {
       "date": "2026-12-03",
@@ -23894,7 +24000,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 5,922억/ 1,047억/ 74억 / 2026.2Q 5,582억/ 576억/ 301억 / 2026.1Q 4,432억/ 10억/ 2억 / 2025.4Q 4,376억/ 37억/ -893억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/652",
-      "collected_at": "2026-12-07 20:50:56"
+      "collected_at": "2026-12-07 20:50:56",
+      "data_warning": ""
     },
     {
       "date": "2026-12-03",
@@ -23910,7 +24017,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/652",
-      "collected_at": "2026-12-07 20:50:56"
+      "collected_at": "2026-12-07 20:50:56",
+      "data_warning": ""
     },
     {
       "date": "2026-12-01",
@@ -23926,7 +24034,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/651",
-      "collected_at": "2026-12-04 16:02:36"
+      "collected_at": "2026-12-04 16:02:36",
+      "data_warning": ""
     },
     {
       "date": "2026-12-01",
@@ -23942,7 +24051,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 238억/ 14억/ 13억 / 2026.2Q 242억/ 23억/ 22억 / 2026.1Q 209억/ 13억/ 14억 / 2025.4Q 211억/ -4억/ 1억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/651",
-      "collected_at": "2026-12-04 16:02:36"
+      "collected_at": "2026-12-04 16:02:36",
+      "data_warning": ""
     },
     {
       "date": "2026-12-01",
@@ -23958,7 +24068,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/651",
-      "collected_at": "2026-12-04 16:02:36"
+      "collected_at": "2026-12-04 16:02:36",
+      "data_warning": ""
     },
     {
       "date": "2026-11-30",
@@ -23974,7 +24085,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 802억/ 119억/ 2,762억 / 2026.2Q 715억/ 168억/ -857억 / 2026.1Q 696억/ 130억/ 854억 / 2025.4Q 796억/ 124억/ 496억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/650",
-      "collected_at": "2026-12-03 09:09:33"
+      "collected_at": "2026-12-03 09:09:33",
+      "data_warning": ""
     },
     {
       "date": "2026-11-30",
@@ -23990,7 +24102,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 2,515억/ 255억/ 270억 / 2026.2Q 2,504억/ 222억/ 255억 / 2026.1Q 2,125억/ 140억/ 260억 / 2025.4Q 1,761억/ 36억/ 39억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/650",
-      "collected_at": "2026-12-03 09:09:33"
+      "collected_at": "2026-12-03 09:09:33",
+      "data_warning": ""
     },
     {
       "date": "2026-11-30",
@@ -24006,7 +24119,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 1,375억/ 76억/ 77억 / 2026.2Q 1,451억/ 99억/ 76억 / 2026.1Q 1,458억/ 103억/ 89억 / 2025.4Q 1,403억/ 79억/ 31억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/650",
-      "collected_at": "2026-12-03 09:09:33"
+      "collected_at": "2026-12-03 09:09:33",
+      "data_warning": ""
     },
     {
       "date": "2026-11-30",
@@ -24022,7 +24136,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 99억/ 10억/ 20억(E) / 2026.2Q 83억/ 4억/ 8억 / 2026.1Q 74억/ 1억/ 8억 / 2025.4Q 81억/ 2억/ 24억 / 2025.3Q 88억/ 8억/ 14억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/650",
-      "collected_at": "2026-12-03 09:09:33"
+      "collected_at": "2026-12-03 09:09:33",
+      "data_warning": ""
     },
     {
       "date": "2026-11-30",
@@ -24038,7 +24153,8 @@ window.awakeplusData = {
       "recent_results": "2026.4Q 198억/ 41억/ 37억(E) / 2026.3Q 138억/ 38억/ 31억 / 2026.2Q 132억/ 26억/ 27억 / 2026.1Q 117억/ 17억/ 20억 / 2025.4Q 172억/ 48억/ 43억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/650",
-      "collected_at": "2026-12-03 09:09:33"
+      "collected_at": "2026-12-03 09:09:33",
+      "data_warning": ""
     },
     {
       "date": "2026-11-30",
@@ -24054,7 +24170,8 @@ window.awakeplusData = {
       "recent_results": "2026.4Q 443억/ 79억/ 66억(E) / 2026.3Q 405억/ 99억/ 96억 / 2026.2Q 493억/ 135억/ 116억 / 2026.1Q 455억/ 93억/ 76억 / 2025.4Q 431억/ 59억/ 53억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/650",
-      "collected_at": "2026-12-03 09:09:33"
+      "collected_at": "2026-12-03 09:09:33",
+      "data_warning": ""
     },
     {
       "date": "2026-11-30",
@@ -24070,7 +24187,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 74억/ 5억/ 7억 / 2026.1Q -/ -78억/ -74억 / 2025.2Q -/ -76억/ -40억 / 2025.1Q -/ -76억/ -70억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/650",
-      "collected_at": "2026-12-03 09:09:33"
+      "collected_at": "2026-12-03 09:09:33",
+      "data_warning": ""
     },
     {
       "date": "2026-11-30",
@@ -24086,7 +24204,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/650",
-      "collected_at": "2026-12-03 09:09:33"
+      "collected_at": "2026-12-03 09:09:33",
+      "data_warning": ""
     },
     {
       "date": "2026-11-30",
@@ -24102,7 +24221,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 227억/ 43억/ 35억 / 2026.2Q 206억/ 32억/ 45억 / 2026.1Q 175억/ 17억/ 23억 / 2025.4Q 402억/ 105억/ 79억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/650",
-      "collected_at": "2026-12-03 09:09:33"
+      "collected_at": "2026-12-03 09:09:33",
+      "data_warning": ""
     },
     {
       "date": "2026-11-30",
@@ -24118,7 +24238,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/650",
-      "collected_at": "2026-12-03 09:09:33"
+      "collected_at": "2026-12-03 09:09:33",
+      "data_warning": ""
     },
     {
       "date": "2026-11-30",
@@ -24134,7 +24255,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 1,383억/ 186억/ 165억 / 2026.2Q 1,103억/ 126억/ 152억 / 2026.1Q 1,132억/ 112억/ 146억 / 2025.4Q 1,289억/ 138억/ 100억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/650",
-      "collected_at": "2026-12-03 09:09:33"
+      "collected_at": "2026-12-03 09:09:33",
+      "data_warning": ""
     },
     {
       "date": "2026-11-30",
@@ -24150,7 +24272,8 @@ window.awakeplusData = {
       "recent_results": "2026.4Q 246억/ 60억/ 66억(E) / 2026.3Q 130억/ 10억/ 11억 / 2026.2Q 122억/ -7억/ 2억 / 2026.1Q 94억/ -21억/ -21억 / 2025.4Q 230억/ 51억/ 55억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/650",
-      "collected_at": "2026-12-03 09:09:33"
+      "collected_at": "2026-12-03 09:09:33",
+      "data_warning": ""
     },
     {
       "date": "2026-11-27",
@@ -24166,7 +24289,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 1,375억/ 76억/ 77억 / 2026.2Q 1,451억/ 99억/ 76억 / 2026.1Q 1,458억/ 103억/ 89억 / 2025.4Q 1,403억/ 79억/ 31억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/649",
-      "collected_at": "2026-12-02 04:38:21"
+      "collected_at": "2026-12-02 04:38:21",
+      "data_warning": ""
     },
     {
       "date": "2026-11-27",
@@ -24182,7 +24306,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 98억/ 10억/ 20억(E) / 2026.2Q 83억/ 4억/ 8억 / 2026.1Q 74억/ 1억/ 8억 / 2025.4Q 81억/ 2억/ 24억 / 2025.3Q 88억/ 8억/ 14억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/649",
-      "collected_at": "2026-12-02 04:38:21"
+      "collected_at": "2026-12-02 04:38:21",
+      "data_warning": ""
     },
     {
       "date": "2026-11-27",
@@ -24198,7 +24323,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/649",
-      "collected_at": "2026-12-02 04:38:21"
+      "collected_at": "2026-12-02 04:38:21",
+      "data_warning": ""
     },
     {
       "date": "2026-11-27",
@@ -24214,7 +24340,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 74억/ 5억/ 7억 / 2026.1Q -/ -78억/ -74억 / 2025.2Q -/ -76억/ -40억 / 2025.1Q -/ -76억/ -70억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/649",
-      "collected_at": "2026-12-02 04:38:21"
+      "collected_at": "2026-12-02 04:38:21",
+      "data_warning": ""
     },
     {
       "date": "2026-11-27",
@@ -24230,7 +24357,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/649",
-      "collected_at": "2026-12-02 04:38:21"
+      "collected_at": "2026-12-02 04:38:21",
+      "data_warning": ""
     },
     {
       "date": "2026-11-27",
@@ -24246,7 +24374,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/649",
-      "collected_at": "2026-12-02 04:38:21"
+      "collected_at": "2026-12-02 04:38:21",
+      "data_warning": ""
     },
     {
       "date": "2026-11-27",
@@ -24262,7 +24391,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 5,922억/ 1,047억/ 74억 / 2026.2Q 5,582억/ 576억/ 301억 / 2026.1Q 4,432억/ 10억/ 2억 / 2025.4Q 4,376억/ 37억/ -893억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/649",
-      "collected_at": "2026-12-02 04:38:21"
+      "collected_at": "2026-12-02 04:38:21",
+      "data_warning": ""
     },
     {
       "date": "2026-11-27",
@@ -24278,7 +24408,8 @@ window.awakeplusData = {
       "recent_results": "2026.4Q 594억/ -47억/ (E) / 2026.3Q 890억/ 275억/ 239억 / 2026.2Q 690억/ 151억/ 201억 / 2026.1Q 698억/ 102억/ 71억 / 2025.4Q 539억/ -49억/ -34억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/649",
-      "collected_at": "2026-12-02 04:38:21"
+      "collected_at": "2026-12-02 04:38:21",
+      "data_warning": ""
     },
     {
       "date": "2026-11-27",
@@ -24294,7 +24425,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 1,058억/ 144억/ 92억 / 2026.1Q 695억/ 26억/ 16억 / 2025.4Q 787억/ 6억/ -32억 / 2025.3Q 1,006억/ 97억/ 81억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/649",
-      "collected_at": "2026-12-02 04:38:21"
+      "collected_at": "2026-12-02 04:38:21",
+      "data_warning": ""
     },
     {
       "date": "2026-11-26",
@@ -24310,7 +24442,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 486억/ 27억/ 21억 / 2026.2Q 424억/ -6억/ -63억 / 2026.1Q 395억/ 15억/ -29억 / 2025.4Q 115억/ -45억/ -38억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/648",
-      "collected_at": "2026-11-30 20:19:54"
+      "collected_at": "2026-11-30 20:19:54",
+      "data_warning": ""
     },
     {
       "date": "2026-11-26",
@@ -24326,7 +24459,8 @@ window.awakeplusData = {
       "recent_results": "2026.4Q 949억/ 242억/ 230억(E) / 2026.3Q 795억/ 109억/ 76억 / 2026.2Q 713억/ 54억/ 64억 / 2026.1Q 591억/ 19억/ 40억 / 2025.4Q 836억/ 209억/ 227억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/648",
-      "collected_at": "2026-11-30 20:19:54"
+      "collected_at": "2026-11-30 20:19:54",
+      "data_warning": ""
     },
     {
       "date": "2026-11-26",
@@ -24342,7 +24476,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/648",
-      "collected_at": "2026-11-30 20:19:54"
+      "collected_at": "2026-11-30 20:19:54",
+      "data_warning": ""
     },
     {
       "date": "2026-11-26",
@@ -24358,7 +24493,8 @@ window.awakeplusData = {
       "recent_results": "2026.4Q 596억/ -47억/ (E) / 2026.3Q 890억/ 275억/ 239억 / 2026.2Q 690억/ 151억/ 201억 / 2026.1Q 698억/ 102억/ 71억 / 2025.4Q 539억/ -49억/ -34억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/648",
-      "collected_at": "2026-11-30 20:19:54"
+      "collected_at": "2026-11-30 20:19:54",
+      "data_warning": ""
     },
     {
       "date": "2026-11-26",
@@ -24374,7 +24510,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 469억/ 90억/ 119억 / 2026.1Q 355억/ 58억/ 50억 / 2025.4Q 297억/ 74억/ 138억 / 2025.3Q 451억/ 83억/ 61억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/648",
-      "collected_at": "2026-11-30 20:19:54"
+      "collected_at": "2026-11-30 20:19:54",
+      "data_warning": ""
     },
     {
       "date": "2026-11-25",
@@ -24390,7 +24527,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/647",
-      "collected_at": "2026-11-27 17:30:19"
+      "collected_at": "2026-11-27 17:30:19",
+      "data_warning": ""
     },
     {
       "date": "2026-11-25",
@@ -24406,7 +24544,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/647",
-      "collected_at": "2026-11-27 17:30:19"
+      "collected_at": "2026-11-27 17:30:19",
+      "data_warning": ""
     },
     {
       "date": "2026-11-25",
@@ -24422,7 +24561,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 131억/ 10억/ 11억 / 2026.1Q 90억/ -20억/ -19억 / 2025.4Q 171억/ 59억/ 63억 / 2025.3Q 104억/ 3억/ 4억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/647",
-      "collected_at": "2026-11-27 17:30:19"
+      "collected_at": "2026-11-27 17:30:19",
+      "data_warning": ""
     },
     {
       "date": "2026-11-25",
@@ -24438,7 +24578,8 @@ window.awakeplusData = {
       "recent_results": "2026.4Q 8,523억/ 754억/ 425억(E) / 2026.3Q 8,758억/ 833억/ 445억 / 2026.2Q 7,949억/ 737억/ 500억 / 2026.1Q 6,820억/ 530억/ 438억 / 2025.4Q 6,010억/ 409억/ 879억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/647",
-      "collected_at": "2026-11-27 17:30:19"
+      "collected_at": "2026-11-27 17:30:19",
+      "data_warning": ""
     },
     {
       "date": "2026-11-25",
@@ -24454,7 +24595,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/647",
-      "collected_at": "2026-11-27 17:30:19"
+      "collected_at": "2026-11-27 17:30:19",
+      "data_warning": ""
     },
     {
       "date": "2026-11-25",
@@ -24470,7 +24612,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/647",
-      "collected_at": "2026-11-27 17:30:19"
+      "collected_at": "2026-11-27 17:30:19",
+      "data_warning": ""
     },
     {
       "date": "2026-11-25",
@@ -24486,7 +24629,8 @@ window.awakeplusData = {
       "recent_results": "2026.4Q 953억/ 243억/ 231억(E) / 2026.3Q 795억/ 109억/ 76억 / 2026.2Q 713억/ 54억/ 64억 / 2026.1Q 591억/ 19억/ 40억 / 2025.4Q 836억/ 209억/ 227억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/647",
-      "collected_at": "2026-11-27 17:30:19"
+      "collected_at": "2026-11-27 17:30:19",
+      "data_warning": ""
     },
     {
       "date": "2026-11-24",
@@ -24502,7 +24646,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 5,922억/ 1,047억/ 74억 / 2026.2Q 5,582억/ 576억/ 301억 / 2026.1Q 4,432억/ 10억/ 2억 / 2025.4Q 4,376억/ 37억/ -893억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/646",
-      "collected_at": "2026-11-26 17:46:02"
+      "collected_at": "2026-11-26 17:46:02",
+      "data_warning": ""
     },
     {
       "date": "2026-11-24",
@@ -24518,7 +24663,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 99억/ 27억/ 25억 / 2026.1Q 80억/ 26억/ 29억 / 2025.4Q 40억/ -27억/ -14억 / 2025.3Q 66억/ 24억/ 24억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/646",
-      "collected_at": "2026-11-26 17:46:02"
+      "collected_at": "2026-11-26 17:46:02",
+      "data_warning": ""
     },
     {
       "date": "2026-11-24",
@@ -24534,7 +24680,8 @@ window.awakeplusData = {
       "recent_results": "2026.4Q 1,479억/ 89억/ 60억(E) / 2026.3Q 1,496억/ 129억/ 86억 / 2026.2Q 1,480억/ 100억/ 105억 / 2026.1Q 1,156억/ 88억/ 139억 / 2025.4Q 1,148억/ 61억/ 80억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/646",
-      "collected_at": "2026-11-26 17:46:02"
+      "collected_at": "2026-11-26 17:46:02",
+      "data_warning": ""
     },
     {
       "date": "2026-11-24",
@@ -24550,7 +24697,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 218억/ 35억/ 23억 / 2026.2Q 320억/ 111억/ 89억 / 2026.1Q 183억/ 13억/ 15억 / 2025.4Q 212억/ 13억/ 8억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/646",
-      "collected_at": "2026-11-26 17:46:02"
+      "collected_at": "2026-11-26 17:46:02",
+      "data_warning": ""
     },
     {
       "date": "2026-11-19",
@@ -24566,7 +24714,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 6,599억/ 486억/ (E) / 2026.2Q 5,950억/ 381억/ 306억 / 2026.1Q 6,215억/ 464억/ 362억 / 2025.4Q 5,898억/ -8억/ 4억 / 2025.3Q 6,171억/ 445억/ 375억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/645",
-      "collected_at": "2026-11-25 18:00:14"
+      "collected_at": "2026-11-25 18:00:14",
+      "data_warning": ""
     },
     {
       "date": "2026-11-19",
@@ -24582,7 +24731,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/645",
-      "collected_at": "2026-11-25 18:00:14"
+      "collected_at": "2026-11-25 18:00:14",
+      "data_warning": ""
     },
     {
       "date": "2026-11-19",
@@ -24598,7 +24748,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/645",
-      "collected_at": "2026-11-25 18:00:14"
+      "collected_at": "2026-11-25 18:00:14",
+      "data_warning": ""
     },
     {
       "date": "2026-11-19",
@@ -24614,7 +24765,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 5,440억/ 105억/ 395억(E) / 2026.2Q 4,618억/ -450억/ -435억 / 2026.1Q 5,162억/ 690억/ 167억 / 2025.4Q 4,746억/ 178억/ -136억 / 2025.3Q 3,883억/ -550억/ -602억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/645",
-      "collected_at": "2026-11-25 18:00:14"
+      "collected_at": "2026-11-25 18:00:14",
+      "data_warning": ""
     },
     {
       "date": "2026-11-19",
@@ -24630,7 +24782,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 7,584억/ 638억/ 607억(E) / 2026.2Q 7,231억/ 644억/ 468억 / 2026.1Q 6,737억/ 207억/ 215억 / 2025.4Q 7,839억/ 558억/ 362억 / 2025.3Q 6,987억/ 621억/ 483억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/645",
-      "collected_at": "2026-11-25 18:00:14"
+      "collected_at": "2026-11-25 18:00:14",
+      "data_warning": ""
     },
     {
       "date": "2026-11-19",
@@ -24646,7 +24799,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 99억/ 27억/ 25억 / 2026.1Q 80억/ 26억/ 29억 / 2025.4Q 40억/ -27억/ -14억 / 2025.3Q 66억/ 24억/ 24억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/645",
-      "collected_at": "2026-11-25 18:00:14"
+      "collected_at": "2026-11-25 18:00:14",
+      "data_warning": ""
     },
     {
       "date": "2026-11-19",
@@ -24662,7 +24816,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/645",
-      "collected_at": "2026-11-25 18:00:14"
+      "collected_at": "2026-11-25 18:00:14",
+      "data_warning": ""
     },
     {
       "date": "2026-11-18",
@@ -24678,7 +24833,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/644",
-      "collected_at": "2026-11-24 18:56:35"
+      "collected_at": "2026-11-24 18:56:35",
+      "data_warning": ""
     },
     {
       "date": "2026-11-18",
@@ -24694,7 +24850,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 8,219억/ 781억/ 400억(E) / 2026.2Q 7,949억/ 737억/ 500억 / 2026.1Q 6,820억/ 530억/ 438억 / 2025.4Q 6,010억/ 409억/ 879억 / 2025.3Q 5,856억/ 427억/ 107억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/644",
-      "collected_at": "2026-11-24 18:56:35"
+      "collected_at": "2026-11-24 18:56:35",
+      "data_warning": ""
     },
     {
       "date": "2026-11-18",
@@ -24710,7 +24867,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 237억/ 16억/ 12억 / 2026.1Q 222억/ 17억/ 15억 / 2025.4Q 203억/ 11억/ 10억 / 2025.3Q 235억/ 26억/ 21억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/644",
-      "collected_at": "2026-11-24 18:56:35"
+      "collected_at": "2026-11-24 18:56:35",
+      "data_warning": ""
     },
     {
       "date": "2026-11-18",
@@ -24726,7 +24884,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 1,451억/ 99억/ 76억 / 2026.1Q 1,458억/ 103억/ 89억 / 2025.4Q 1,403억/ 79억/ 31억 / 2025.3Q 1,509억/ 41억/ 36억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/644",
-      "collected_at": "2026-11-24 18:56:35"
+      "collected_at": "2026-11-24 18:56:35",
+      "data_warning": ""
     },
     {
       "date": "2026-11-18",
@@ -24742,7 +24901,8 @@ window.awakeplusData = {
       "recent_results": "2026.4Q 197억/ 41억/ 37억(E) / 2026.3Q 138억/ 38억/ 31억 / 2026.2Q 132억/ 26억/ 27억 / 2026.1Q 117억/ 17억/ 20억 / 2025.4Q 172억/ 48억/ 43억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/644",
-      "collected_at": "2026-11-24 18:56:35"
+      "collected_at": "2026-11-24 18:56:35",
+      "data_warning": ""
     },
     {
       "date": "2026-11-18",
@@ -24758,7 +24918,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 99억/ 27억/ 25억 / 2026.1Q 80억/ 26억/ 29억 / 2025.4Q 40억/ -27억/ -14억 / 2025.3Q 66억/ 24억/ 24억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/644",
-      "collected_at": "2026-11-24 18:56:35"
+      "collected_at": "2026-11-24 18:56:35",
+      "data_warning": ""
     },
     {
       "date": "2026-11-17",
@@ -24774,7 +24935,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 149억/ 18억/ 16억 / 2026.1Q 124억/ 3억/ 3억 / 2025.4Q 119억/ 4억/ 3억 / 2025.3Q 118억/ 6억/ 5억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/643",
-      "collected_at": "2026-11-23 19:18:09"
+      "collected_at": "2026-11-23 19:18:09",
+      "data_warning": ""
     },
     {
       "date": "2026-11-17",
@@ -24790,7 +24952,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/643",
-      "collected_at": "2026-11-23 19:18:09"
+      "collected_at": "2026-11-23 19:18:09",
+      "data_warning": ""
     },
     {
       "date": "2026-11-16",
@@ -24806,7 +24969,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/642",
-      "collected_at": "2026-11-18 16:31:14"
+      "collected_at": "2026-11-18 16:31:14",
+      "data_warning": ""
     },
     {
       "date": "2026-11-16",
@@ -24822,7 +24986,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 149억/ 18억/ 16억 / 2026.1Q 124억/ 3억/ 3억 / 2025.4Q 119억/ 4억/ 3억 / 2025.3Q 118억/ 6억/ 5억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/642",
-      "collected_at": "2026-11-18 16:31:14"
+      "collected_at": "2026-11-18 16:31:14",
+      "data_warning": ""
     },
     {
       "date": "2026-11-16",
@@ -24838,7 +25003,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/642",
-      "collected_at": "2026-11-18 16:31:14"
+      "collected_at": "2026-11-18 16:31:14",
+      "data_warning": ""
     },
     {
       "date": "2026-11-13",
@@ -24854,7 +25020,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 511억/ 122억/ 104억(E) / 2026.2Q 336억/ 61억/ 59억 / 2026.1Q 323억/ 33억/ 34억 / 2025.4Q 374억/ 73억/ 73억 / 2025.3Q 272억/ 48억/ 47억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/641",
-      "collected_at": "2026-11-17 16:56:02"
+      "collected_at": "2026-11-17 16:56:02",
+      "data_warning": ""
     },
     {
       "date": "2026-11-13",
@@ -24870,7 +25037,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 53억/ -2억/ -2억 / 2026.1Q 56억/ 1억/ 0억 / 2025.4Q 46억/ -2억/ 10억 / 2025.3Q 35억/ -3억/ 10억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/641",
-      "collected_at": "2026-11-17 16:56:02"
+      "collected_at": "2026-11-17 16:56:02",
+      "data_warning": ""
     },
     {
       "date": "2026-11-13",
@@ -24886,7 +25054,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 132억/ 26억/ 27억 / 2026.1Q 117억/ 17억/ 20억 / 2025.4Q 172억/ 48억/ 43억 / 2025.3Q 104억/ 11억/ 14억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/641",
-      "collected_at": "2026-11-17 16:56:02"
+      "collected_at": "2026-11-17 16:56:02",
+      "data_warning": ""
     },
     {
       "date": "2026-11-13",
@@ -24902,7 +25071,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 2,163억/ 166억/ 129억 / 2026.1Q 1,690억/ 115억/ 89억 / 2025.4Q 2,120억/ 97억/ 19억 / 2025.3Q 1,763억/ 98억/ 60억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/641",
-      "collected_at": "2026-11-17 16:56:02"
+      "collected_at": "2026-11-17 16:56:02",
+      "data_warning": ""
     },
     {
       "date": "2026-11-13",
@@ -24918,7 +25088,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 206억/ 32억/ 45억 / 2026.1Q 175억/ 17억/ 23억 / 2025.4Q 402억/ 105억/ 79억 / 2025.3Q 186억/ 34억/ 38억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/641",
-      "collected_at": "2026-11-17 16:56:02"
+      "collected_at": "2026-11-17 16:56:02",
+      "data_warning": ""
     },
     {
       "date": "2026-11-13",
@@ -24934,7 +25105,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 317억/ 44억/ 88억 / 2026.1Q 283억/ 14억/ 12억 / 2025.4Q 136억/ -27억/ -24억 / 2025.3Q 134억/ -9억/ -3억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/641",
-      "collected_at": "2026-11-17 16:56:02"
+      "collected_at": "2026-11-17 16:56:02",
+      "data_warning": ""
     },
     {
       "date": "2026-11-13",
@@ -24950,7 +25122,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 5,582억/ 576억/ 301억 / 2026.1Q 4,432억/ 10억/ 2억 / 2025.4Q 4,376억/ 37억/ -893억 / 2025.3Q 3,981억/ 25억/ 25억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/641",
-      "collected_at": "2026-11-17 16:56:02"
+      "collected_at": "2026-11-17 16:56:02",
+      "data_warning": ""
     },
     {
       "date": "2026-11-13",
@@ -24966,7 +25139,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 27,530억/ 2,493억/ 2,016억(E) / 2026.2Q 26,093억/ 2,731억/ 1,825억 / 2026.1Q 22,674억/ 1,882억/ 1,633억 / 2025.4Q 27,572억/ 2,774억/ 1,920억 / 2025.3Q 19,956억/ 1,765억/ 1,574억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/641",
-      "collected_at": "2026-11-17 16:56:02"
+      "collected_at": "2026-11-17 16:56:02",
+      "data_warning": ""
     },
     {
       "date": "2026-11-12",
@@ -24982,7 +25156,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 1,739억/ 129억/ 103억 / 2026.1Q 1,780억/ 197억/ 159억 / 2025.4Q 1,791억/ 66억/ 81억 / 2025.3Q 1,670억/ 145억/ 116억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/640",
-      "collected_at": "2026-11-16 17:07:46"
+      "collected_at": "2026-11-16 17:07:46",
+      "data_warning": ""
     },
     {
       "date": "2026-11-12",
@@ -24998,7 +25173,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/640",
-      "collected_at": "2026-11-16 17:07:46"
+      "collected_at": "2026-11-16 17:07:46",
+      "data_warning": ""
     },
     {
       "date": "2026-11-12",
@@ -25014,7 +25190,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 354억/ 80억/ 63억(E) / 2026.2Q 335억/ 69억/ 46억 / 2026.1Q 268억/ 35억/ 28억 / 2025.4Q 241억/ 23억/ 19억 / 2025.3Q 204억/ 10억/ 13억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/640",
-      "collected_at": "2026-11-16 17:07:46"
+      "collected_at": "2026-11-16 17:07:46",
+      "data_warning": ""
     },
     {
       "date": "2026-11-12",
@@ -25030,7 +25207,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 132억/ 26억/ 27억 / 2026.1Q 117억/ 17억/ 20억 / 2025.4Q 172억/ 48억/ 43억 / 2025.3Q 104억/ 11억/ 14억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/640",
-      "collected_at": "2026-11-16 17:07:46"
+      "collected_at": "2026-11-16 17:07:46",
+      "data_warning": ""
     },
     {
       "date": "2026-11-12",
@@ -25046,7 +25224,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 1,271억/ 125억/ 126억 / 2026.1Q 1,052억/ 53억/ 79억 / 2025.4Q 1,162억/ 96억/ 110억 / 2025.3Q 1,143억/ 93억/ 118억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/640",
-      "collected_at": "2026-11-16 17:07:46"
+      "collected_at": "2026-11-16 17:07:46",
+      "data_warning": ""
     },
     {
       "date": "2026-11-12",
@@ -25062,7 +25241,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/640",
-      "collected_at": "2026-11-16 17:07:46"
+      "collected_at": "2026-11-16 17:07:46",
+      "data_warning": ""
     },
     {
       "date": "2026-11-12",
@@ -25078,7 +25258,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 34,939억/ 1,492억/ (E) / 2026.2Q 30,556억/ -304억/ -586억 / 2026.1Q 32,892억/ 1,898억/ 2,123억 / 2025.4Q 26,588억/ -55억/ -122억 / 2025.3Q 26,013억/ 1,681억/ 613억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/640",
-      "collected_at": "2026-11-16 17:07:46"
+      "collected_at": "2026-11-16 17:07:46",
+      "data_warning": ""
     },
     {
       "date": "2026-11-11",
@@ -25094,7 +25275,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 355억/ 80억/ 63억(E) / 2026.2Q 335억/ 69억/ 46억 / 2026.1Q 268억/ 35억/ 28억 / 2025.4Q 241억/ 23억/ 19억 / 2025.3Q 204억/ 10억/ 13억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/639",
-      "collected_at": "2026-11-13 15:28:27"
+      "collected_at": "2026-11-13 15:28:27",
+      "data_warning": ""
     },
     {
       "date": "2026-11-11",
@@ -25110,7 +25292,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/639",
-      "collected_at": "2026-11-13 15:28:27"
+      "collected_at": "2026-11-13 15:28:27",
+      "data_warning": ""
     },
     {
       "date": "2026-11-11",
@@ -25126,7 +25309,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 2,163억/ 166억/ 129억 / 2026.1Q 1,690억/ 115억/ 89억 / 2025.4Q 2,120억/ 97억/ 19억 / 2025.3Q 1,763억/ 98억/ 60억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/639",
-      "collected_at": "2026-11-13 15:28:27"
+      "collected_at": "2026-11-13 15:28:27",
+      "data_warning": ""
     },
     {
       "date": "2026-11-11",
@@ -25142,7 +25326,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 1,271억/ 125억/ 126억 / 2026.1Q 1,052억/ 53억/ 79억 / 2025.4Q 1,162억/ 96억/ 110억 / 2025.3Q 1,143억/ 93억/ 118억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/639",
-      "collected_at": "2026-11-13 15:28:27"
+      "collected_at": "2026-11-13 15:28:27",
+      "data_warning": ""
     },
     {
       "date": "2026-11-11",
@@ -25158,7 +25343,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/639",
-      "collected_at": "2026-11-13 15:28:27"
+      "collected_at": "2026-11-13 15:28:27",
+      "data_warning": ""
     },
     {
       "date": "2026-11-11",
@@ -25174,7 +25360,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/639",
-      "collected_at": "2026-11-13 15:28:27"
+      "collected_at": "2026-11-13 15:28:27",
+      "data_warning": ""
     },
     {
       "date": "2026-11-11",
@@ -25190,7 +25377,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 99억/ 27억/ 25억 / 2026.1Q 80억/ 26억/ 29억 / 2025.4Q 40억/ -27억/ -14억 / 2025.3Q 66억/ 24억/ 24억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/639",
-      "collected_at": "2026-11-13 15:28:27"
+      "collected_at": "2026-11-13 15:28:27",
+      "data_warning": ""
     },
     {
       "date": "2026-11-11",
@@ -25206,7 +25394,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/639",
-      "collected_at": "2026-11-13 15:28:27"
+      "collected_at": "2026-11-13 15:28:27",
+      "data_warning": ""
     },
     {
       "date": "2026-11-11",
@@ -25222,7 +25411,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 1,620억/ 275억/ (E) / 2026.2Q 1,632억/ 329억/ 258억 / 2026.1Q 1,560억/ 294억/ 258억 / 2025.4Q 1,576억/ 248억/ 131억 / 2025.3Q 1,511억/ 270억/ 230억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/639",
-      "collected_at": "2026-11-13 15:28:27"
+      "collected_at": "2026-11-13 15:28:27",
+      "data_warning": ""
     },
     {
       "date": "2026-11-11",
@@ -25238,7 +25428,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 7,646억/ 539억/ 396억(E) / 2026.2Q 7,579억/ 579억/ 291억 / 2026.1Q 6,714억/ 263억/ 311억 / 2025.4Q 6,856억/ 552억/ 229억 / 2025.3Q 6,256억/ 276억/ 180억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/639",
-      "collected_at": "2026-11-13 15:28:27"
+      "collected_at": "2026-11-13 15:28:27",
+      "data_warning": ""
     },
     {
       "date": "2026-11-10",
@@ -25254,7 +25445,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 715억/ 168억/ -857억 / 2026.1Q 696억/ 130억/ 854억 / 2025.4Q 796억/ 124억/ 496억 / 2025.3Q 854억/ -366억/ -762억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/638",
-      "collected_at": "2026-11-12 16:01:16"
+      "collected_at": "2026-11-12 16:01:16",
+      "data_warning": ""
     },
     {
       "date": "2026-11-10",
@@ -25270,7 +25462,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 1,209억/ 218억/ 168억(E) / 2026.2Q 1,168억/ 217억/ 211억 / 2026.1Q 918억/ 130억/ 188억 / 2025.4Q 771억/ 83억/ 23억 / 2025.3Q 977억/ 153억/ 132억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/638",
-      "collected_at": "2026-11-12 16:01:16"
+      "collected_at": "2026-11-12 16:01:16",
+      "data_warning": ""
     },
     {
       "date": "2026-11-10",
@@ -25286,7 +25479,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 4,216억/ -25억/ 132억(E) / 2026.2Q 3,603억/ -731억/ -675억 / 2026.1Q 4,230억/ 576억/ 217억 / 2025.4Q 3,528억/ -126억/ -122억 / 2025.3Q 3,043억/ -225억/ -275억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/638",
-      "collected_at": "2026-11-12 16:01:16"
+      "collected_at": "2026-11-12 16:01:16",
+      "data_warning": ""
     },
     {
       "date": "2026-11-10",
@@ -25302,7 +25496,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 5,483억/ 106억/ 398억(E) / 2026.2Q 4,618억/ -450억/ -435억 / 2026.1Q 5,162억/ 690억/ 167억 / 2025.4Q 4,746억/ 178억/ -136억 / 2025.3Q 3,883억/ -550억/ -602억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/638",
-      "collected_at": "2026-11-12 16:01:16"
+      "collected_at": "2026-11-12 16:01:16",
+      "data_warning": ""
     },
     {
       "date": "2026-11-10",
@@ -25318,7 +25513,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 10,433억/ 202억/ (E) / 2026.2Q 10,077억/ 177억/ 191억 / 2026.1Q 8,425억/ 166억/ 127억 / 2025.4Q 8,074억/ -41억/ 68억 / 2025.3Q 7,640억/ 82억/ 26억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/638",
-      "collected_at": "2026-11-12 16:01:16"
+      "collected_at": "2026-11-12 16:01:16",
+      "data_warning": ""
     },
     {
       "date": "2026-11-10",
@@ -25334,7 +25530,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 19,432억/ -1,252억/ (E) / 2026.2Q 18,441억/ -3,563억/ -4,072억 / 2026.1Q 16,804억/ -524억/ -2,517억 / 2025.4Q 16,242억/ -1,960억/ -2,795억 / 2025.3Q 16,812억/ -1,977억/ -3,364억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/638",
-      "collected_at": "2026-11-12 16:01:16"
+      "collected_at": "2026-11-12 16:01:16",
+      "data_warning": ""
     },
     {
       "date": "2026-11-10",
@@ -25350,7 +25547,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 450억/ 23억/ 50억 / 2026.1Q 458억/ 20억/ 27억 / 2025.4Q 434억/ 29억/ 43억 / 2025.3Q 444억/ 28억/ 21억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/638",
-      "collected_at": "2026-11-12 16:01:16"
+      "collected_at": "2026-11-12 16:01:16",
+      "data_warning": ""
     },
     {
       "date": "2026-11-10",
@@ -25366,7 +25564,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 99억/ 27억/ 25억 / 2026.1Q 80억/ 26억/ 29억 / 2025.4Q 40억/ -27억/ -14억 / 2025.3Q 66억/ 24억/ 24억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/638",
-      "collected_at": "2026-11-12 16:01:16"
+      "collected_at": "2026-11-12 16:01:16",
+      "data_warning": ""
     },
     {
       "date": "2026-11-10",
@@ -25382,7 +25581,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/638",
-      "collected_at": "2026-11-12 16:01:16"
+      "collected_at": "2026-11-12 16:01:16",
+      "data_warning": ""
     },
     {
       "date": "2026-11-10",
@@ -25398,7 +25598,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 72,339억/ 3,026억/ 5,006억(E) / 2026.2Q 72,301억/ -2,071억/ -6,001억 / 2026.1Q 66,581억/ 5,174억/ 337억 / 2025.4Q 64,961억/ 1,549억/ 183억 / 2025.3Q 60,269억/ 1,575억/ -2,781억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/638",
-      "collected_at": "2026-11-12 16:01:16"
+      "collected_at": "2026-11-12 16:01:16",
+      "data_warning": ""
     },
     {
       "date": "2026-11-10",
@@ -25414,7 +25615,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 7,707억/ 543억/ 399억(E) / 2026.2Q 7,579억/ 579억/ 291억 / 2026.1Q 6,714억/ 263억/ 311억 / 2025.4Q 6,856억/ 552억/ 229억 / 2025.3Q 6,256억/ 276억/ 180억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/638",
-      "collected_at": "2026-11-12 16:01:16"
+      "collected_at": "2026-11-12 16:01:16",
+      "data_warning": ""
     },
     {
       "date": "2026-11-09",
@@ -25430,7 +25632,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/637",
-      "collected_at": "2026-11-11 15:22:19"
+      "collected_at": "2026-11-11 15:22:19",
+      "data_warning": ""
     },
     {
       "date": "2026-11-09",
@@ -25446,7 +25649,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/637",
-      "collected_at": "2026-11-11 15:22:19"
+      "collected_at": "2026-11-11 15:22:19",
+      "data_warning": ""
     },
     {
       "date": "2026-11-09",
@@ -25462,7 +25666,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 450억/ 23억/ 50억 / 2026.1Q 458억/ 20억/ 27억 / 2025.4Q 434억/ 29억/ 43억 / 2025.3Q 444억/ 28억/ 21억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/637",
-      "collected_at": "2026-11-11 15:22:19"
+      "collected_at": "2026-11-11 15:22:19",
+      "data_warning": ""
     },
     {
       "date": "2026-11-06",
@@ -25478,7 +25683,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/636",
-      "collected_at": "2026-11-10 15:39:11"
+      "collected_at": "2026-11-10 15:39:11",
+      "data_warning": ""
     },
     {
       "date": "2026-11-06",
@@ -25494,7 +25700,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 7,690억/ 900억/ 355억(E) / 2026.2Q 7,658억/ 846억/ 183억 / 2026.1Q 7,309억/ 836억/ 303억 / 2025.4Q 7,264억/ 793억/ 281억 / 2025.3Q 7,580억/ 890억/ 387억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/636",
-      "collected_at": "2026-11-10 15:39:11"
+      "collected_at": "2026-11-10 15:39:11",
+      "data_warning": ""
     },
     {
       "date": "2026-11-06",
@@ -25510,7 +25717,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 1,606억/ 273억/ (E) / 2026.2Q 1,632억/ 329억/ 258억 / 2026.1Q 1,560억/ 294억/ 258억 / 2025.4Q 1,576억/ 248억/ 131억 / 2025.3Q 1,511억/ 270억/ 230억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/636",
-      "collected_at": "2026-11-10 15:39:11"
+      "collected_at": "2026-11-10 15:39:11",
+      "data_warning": ""
     },
     {
       "date": "2026-11-05",
@@ -25526,7 +25734,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/635",
-      "collected_at": "2026-11-09 17:37:09"
+      "collected_at": "2026-11-09 17:37:09",
+      "data_warning": ""
     },
     {
       "date": "2026-11-05",
@@ -25542,7 +25751,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 1,191억/ 214억/ 165억(E) / 2026.2Q 1,168억/ 217억/ 211억 / 2026.1Q 918억/ 130억/ 188억 / 2025.4Q 771억/ 83억/ 23억 / 2025.3Q 977억/ 153억/ 132억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/635",
-      "collected_at": "2026-11-09 17:37:09"
+      "collected_at": "2026-11-09 17:37:09",
+      "data_warning": ""
     },
     {
       "date": "2026-11-05",
@@ -25558,7 +25768,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 14,449억/ 2,636억/ 1,915억(E) / 2026.2Q 14,422억/ 2,532억/ 1,783억 / 2026.1Q 13,297억/ 2,509억/ 1,820억 / 2025.4Q 12,754억/ 1,816억/ 1,472억 / 2025.3Q 12,544억/ 2,431억/ 1,760억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/635",
-      "collected_at": "2026-11-09 17:37:09"
+      "collected_at": "2026-11-09 17:37:09",
+      "data_warning": ""
     },
     {
       "date": "2026-11-05",
@@ -25574,7 +25785,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 53억/ -2억/ -2억 / 2026.1Q 56억/ 1억/ 0억 / 2025.4Q 46억/ -2억/ 10억 / 2025.3Q 35억/ -3억/ 10억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/635",
-      "collected_at": "2026-11-09 17:37:09"
+      "collected_at": "2026-11-09 17:37:09",
+      "data_warning": ""
     },
     {
       "date": "2026-11-05",
@@ -25590,7 +25802,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/635",
-      "collected_at": "2026-11-09 17:37:09"
+      "collected_at": "2026-11-09 17:37:09",
+      "data_warning": ""
     },
     {
       "date": "2026-11-05",
@@ -25606,7 +25819,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 450억/ 23억/ 50억 / 2026.1Q 458억/ 20억/ 27억 / 2025.4Q 434억/ 29억/ 43억 / 2025.3Q 444억/ 28억/ 21억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/635",
-      "collected_at": "2026-11-09 17:37:09"
+      "collected_at": "2026-11-09 17:37:09",
+      "data_warning": ""
     },
     {
       "date": "2026-11-05",
@@ -25622,7 +25836,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 25,784억/ 1,078억/ 810억(E) / 2026.2Q 24,268억/ 849억/ 568억 / 2026.1Q 21,204억/ 381억/ 293억 / 2025.4Q 22,924억/ 643억/ 498억 / 2025.3Q 24,622억/ 976억/ 793억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/635",
-      "collected_at": "2026-11-09 17:37:09"
+      "collected_at": "2026-11-09 17:37:09",
+      "data_warning": ""
     },
     {
       "date": "2026-11-04",
@@ -25638,7 +25853,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 715억/ 168억/ -857억 / 2026.1Q 696억/ 130억/ 854억 / 2025.4Q 796억/ 124억/ 496억 / 2025.3Q 854억/ -366억/ -762억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/634",
-      "collected_at": "2026-11-06 15:08:50"
+      "collected_at": "2026-11-06 15:08:50",
+      "data_warning": ""
     },
     {
       "date": "2026-11-04",
@@ -25654,7 +25870,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/634",
-      "collected_at": "2026-11-06 15:08:50"
+      "collected_at": "2026-11-06 15:08:50",
+      "data_warning": ""
     },
     {
       "date": "2026-11-03",
@@ -25670,7 +25887,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 715억/ 168억/ -857억 / 2026.1Q 696억/ 130억/ 854억 / 2025.4Q 796억/ 124억/ 496억 / 2025.3Q 854억/ -366억/ -762억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/633",
-      "collected_at": "2026-11-04 15:30:54"
+      "collected_at": "2026-11-04 15:30:54",
+      "data_warning": ""
     },
     {
       "date": "2026-11-03",
@@ -25686,7 +25904,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/633",
-      "collected_at": "2026-11-04 15:30:54"
+      "collected_at": "2026-11-04 15:30:54",
+      "data_warning": ""
     },
     {
       "date": "2026-11-03",
@@ -25702,7 +25921,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 7,464억/ 628억/ 598억(E) / 2026.2Q 7,231억/ 644억/ 468억 / 2026.1Q 6,737억/ 207억/ 215억 / 2025.4Q 7,839억/ 558억/ 362억 / 2025.3Q 6,987억/ 621억/ 483억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/633",
-      "collected_at": "2026-11-04 15:30:54"
+      "collected_at": "2026-11-04 15:30:54",
+      "data_warning": ""
     },
     {
       "date": "2026-11-03",
@@ -25718,7 +25938,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/633",
-      "collected_at": "2026-11-04 15:30:54"
+      "collected_at": "2026-11-04 15:30:54",
+      "data_warning": ""
     },
     {
       "date": "2026-11-02",
@@ -25734,7 +25955,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 1,285억/ -10억/ 40억(E) / 2026.2Q 1,738억/ -63억/ -18억 / 2026.1Q 1,117억/ -143억/ -112억 / 2025.4Q 1,264억/ -158억/ 21억 / 2025.3Q 1,217억/ -98억/ -46억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/632",
-      "collected_at": "2026-11-04 15:30:54"
+      "collected_at": "2026-11-04 15:30:54",
+      "data_warning": ""
     },
     {
       "date": "2026-11-02",
@@ -25750,7 +25972,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 53억/ -2억/ -2억 / 2026.1Q 56억/ 1억/ 0억 / 2025.4Q 46억/ -2억/ 10억 / 2025.3Q 35억/ -3억/ 10억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/632",
-      "collected_at": "2026-11-04 15:30:54"
+      "collected_at": "2026-11-04 15:30:54",
+      "data_warning": ""
     },
     {
       "date": "2026-11-02",
@@ -25766,7 +25989,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 395억/ 38억/ 35억 / 2026.1Q 328억/ 2억/ 19억 / 2025.4Q 394억/ 26억/ 19억 / 2025.3Q 376억/ 67억/ 78억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/632",
-      "collected_at": "2026-11-04 15:30:54"
+      "collected_at": "2026-11-04 15:30:54",
+      "data_warning": ""
     },
     {
       "date": "2026-11-02",
@@ -25782,7 +26006,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 2,146억/ -10억/ 70억(E) / 2026.2Q 2,733억/ -68억/ 9억 / 2026.1Q 2,030억/ -173억/ -143억 / 2025.4Q 2,193억/ -289억/ -71억 / 2025.3Q 2,038억/ -195억/ -83억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/632",
-      "collected_at": "2026-11-04 15:30:54"
+      "collected_at": "2026-11-04 15:30:54",
+      "data_warning": ""
     },
     {
       "date": "2026-10-29",
@@ -25798,7 +26023,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/631",
-      "collected_at": "2026-11-03 15:16:53"
+      "collected_at": "2026-11-03 15:16:53",
+      "data_warning": ""
     },
     {
       "date": "2026-10-29",
@@ -25814,7 +26040,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 438억/ 88억/ (E) / 2026.2Q 425억/ 88억/ 68억 / 2026.1Q 425억/ 89억/ 77억 / 2025.4Q 412억/ 69억/ 74억 / 2025.3Q 395억/ 62억/ 48억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/631",
-      "collected_at": "2026-11-03 15:16:53"
+      "collected_at": "2026-11-03 15:16:53",
+      "data_warning": ""
     },
     {
       "date": "2026-10-29",
@@ -25830,7 +26057,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/631",
-      "collected_at": "2026-11-03 15:16:53"
+      "collected_at": "2026-11-03 15:16:53",
+      "data_warning": ""
     },
     {
       "date": "2026-10-29",
@@ -25846,7 +26074,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 317억/ 44억/ 88억 / 2026.1Q 283억/ 14억/ 12억 / 2025.4Q 136억/ -27억/ -24억 / 2025.3Q 134억/ -9억/ -3억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/631",
-      "collected_at": "2026-11-03 15:16:53"
+      "collected_at": "2026-11-03 15:16:53",
+      "data_warning": ""
     },
     {
       "date": "2026-10-29",
@@ -25862,7 +26091,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/631",
-      "collected_at": "2026-11-03 15:16:53"
+      "collected_at": "2026-11-03 15:16:53",
+      "data_warning": ""
     },
     {
       "date": "2026-10-29",
@@ -25878,7 +26108,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 10,308억/ 1,470억/ 1,067억(E) / 2026.2Q 9,146억/ 1,227억/ 837억 / 2026.1Q 6,739억/ 801억/ 493억 / 2025.4Q 10,250억/ 413억/ 114억 / 2025.3Q 10,530억/ 730억/ 398억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/631",
-      "collected_at": "2026-11-03 15:16:53"
+      "collected_at": "2026-11-03 15:16:53",
+      "data_warning": ""
     },
     {
       "date": "2026-10-28",
@@ -25894,7 +26125,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 2,580억/ 154억/ 111억 / 2026.1Q 1,920억/ 68억/ 50억 / 2025.4Q 1,680억/ 95억/ 61억 / 2025.3Q 1,784억/ 98억/ 87억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/630",
-      "collected_at": "2026-11-02 17:10:41"
+      "collected_at": "2026-11-02 17:10:41",
+      "data_warning": ""
     },
     {
       "date": "2026-10-28",
@@ -25910,7 +26142,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 520억/ 125억/ (E) / 2026.2Q 336억/ 61억/ 59억 / 2026.1Q 323억/ 33억/ 34억 / 2025.4Q 374억/ 73억/ 73억 / 2025.3Q 272억/ 48억/ 47억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/630",
-      "collected_at": "2026-11-02 17:10:41"
+      "collected_at": "2026-11-02 17:10:41",
+      "data_warning": ""
     },
     {
       "date": "2026-10-28",
@@ -25926,7 +26159,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 344억/ 85억/ 63억(E) / 2026.2Q 335억/ 69억/ 46억 / 2026.1Q 268억/ 35억/ 28억 / 2025.4Q 241억/ 23억/ 19억 / 2025.3Q 204억/ 10억/ 13억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/630",
-      "collected_at": "2026-11-02 17:10:41"
+      "collected_at": "2026-11-02 17:10:41",
+      "data_warning": ""
     },
     {
       "date": "2026-10-28",
@@ -25942,7 +26176,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 114억/ 14억/ 15억(E) / 2026.2Q 132억/ 26억/ 27억 / 2026.1Q 117억/ 17억/ 20억 / 2025.4Q 172억/ 48억/ 43억 / 2025.3Q 104억/ 11억/ 14억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/630",
-      "collected_at": "2026-11-02 17:10:41"
+      "collected_at": "2026-11-02 17:10:41",
+      "data_warning": ""
     },
     {
       "date": "2026-10-28",
@@ -25958,7 +26193,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 231억/ 0억/ -12억(E) / 2026.2Q 90억/ -51억/ -61억 / 2026.1Q 128억/ -19억/ -14억 / 2025.4Q 403억/ 41억/ 56억 / 2025.3Q 99억/ -49억/ -50억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/630",
-      "collected_at": "2026-11-02 17:10:41"
+      "collected_at": "2026-11-02 17:10:41",
+      "data_warning": ""
     },
     {
       "date": "2026-10-28",
@@ -25974,7 +26210,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/630",
-      "collected_at": "2026-11-02 17:10:41"
+      "collected_at": "2026-11-02 17:10:41",
+      "data_warning": ""
     },
     {
       "date": "2026-10-28",
@@ -25990,7 +26227,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 439억/ 90억/ 98억(E) / 2026.2Q 315억/ 41억/ 76억 / 2026.1Q 98억/ -20억/ 9억 / 2025.4Q 451억/ 107억/ 130억 / 2025.3Q 114억/ -20억/ -8억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/630",
-      "collected_at": "2026-11-02 17:10:41"
+      "collected_at": "2026-11-02 17:10:41",
+      "data_warning": ""
     },
     {
       "date": "2026-10-28",
@@ -26006,7 +26244,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 713억/ 54억/ 64억 / 2026.1Q 591억/ 19억/ 40억 / 2025.4Q 836억/ 209억/ 227억 / 2025.3Q 645억/ 79억/ 127억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/630",
-      "collected_at": "2026-11-02 17:10:41"
+      "collected_at": "2026-11-02 17:10:41",
+      "data_warning": ""
     },
     {
       "date": "2026-10-28",
@@ -26022,7 +26261,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 15억/ -9억/ -19억 / 2026.1Q 18억/ -10억/ -6억 / 2025.4Q 64억/ 25억/ 16억 / 2025.3Q 8억/ -15억/ -9억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/630",
-      "collected_at": "2026-11-02 17:10:41"
+      "collected_at": "2026-11-02 17:10:41",
+      "data_warning": ""
     },
     {
       "date": "2026-10-28",
@@ -26038,7 +26278,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 27,667억/ 2,505억/ 2,026억(E) / 2026.2Q 26,093억/ 2,731억/ 1,825억 / 2026.1Q 22,674억/ 1,882억/ 1,633억 / 2025.4Q 27,572억/ 2,774억/ 1,920억 / 2025.3Q 19,956억/ 1,765억/ 1,574억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/630",
-      "collected_at": "2026-11-02 17:10:41"
+      "collected_at": "2026-11-02 17:10:41",
+      "data_warning": ""
     },
     {
       "date": "2026-10-28",
@@ -26054,7 +26295,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 7,761억/ 908억/ 358억(E) / 2026.2Q 7,658억/ 846억/ 183억 / 2026.1Q 7,309억/ 836억/ 303억 / 2025.4Q 7,264억/ 793억/ 281억 / 2025.3Q 7,580억/ 890억/ 387억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/630",
-      "collected_at": "2026-11-02 17:10:41"
+      "collected_at": "2026-11-02 17:10:41",
+      "data_warning": ""
     },
     {
       "date": "2026-10-28",
@@ -26070,7 +26312,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/630",
-      "collected_at": "2026-11-02 17:10:41"
+      "collected_at": "2026-11-02 17:10:41",
+      "data_warning": ""
     },
     {
       "date": "2026-10-28",
@@ -26086,7 +26329,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 2,168억/ 368억/ (E) / 2026.2Q 2,088억/ 273억/ 287억 / 2026.1Q 1,485억/ 135억/ 155억 / 2025.4Q 1,551억/ 70억/ 3억 / 2025.3Q 1,514억/ 60억/ 70억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/630",
-      "collected_at": "2026-11-02 17:10:41"
+      "collected_at": "2026-11-02 17:10:41",
+      "data_warning": ""
     },
     {
       "date": "2026-10-28",
@@ -26102,7 +26346,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 888억/ 125억/ 87억 / 2026.1Q 850억/ 107억/ 90억 / 2025.4Q 975억/ 191억/ 166억 / 2025.3Q 806억/ 75억/ 47억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/630",
-      "collected_at": "2026-11-02 17:10:41"
+      "collected_at": "2026-11-02 17:10:41",
+      "data_warning": ""
     },
     {
       "date": "2026-10-28",
@@ -26118,7 +26363,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/630",
-      "collected_at": "2026-11-02 17:10:41"
+      "collected_at": "2026-11-02 17:10:41",
+      "data_warning": ""
     },
     {
       "date": "2026-10-27",
@@ -26134,7 +26380,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 511억/ 123억/ (E) / 2026.2Q 336억/ 61억/ 59억 / 2026.1Q 323억/ 33억/ 34억 / 2025.4Q 374억/ 73억/ 73억 / 2025.3Q 272억/ 48억/ 47억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/629",
-      "collected_at": "2026-10-29 14:26:38"
+      "collected_at": "2026-10-29 14:26:38",
+      "data_warning": ""
     },
     {
       "date": "2026-10-27",
@@ -26150,7 +26397,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/629",
-      "collected_at": "2026-10-29 14:26:38"
+      "collected_at": "2026-10-29 14:26:38",
+      "data_warning": ""
     },
     {
       "date": "2026-10-27",
@@ -26166,7 +26414,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 235억/ 24억/ 29억 / 2026.1Q 233억/ 32억/ 38억 / 2025.4Q 189억/ 5억/ 14억 / 2025.3Q 209억/ 10억/ 13억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/629",
-      "collected_at": "2026-10-29 14:26:38"
+      "collected_at": "2026-10-29 14:26:38",
+      "data_warning": ""
     },
     {
       "date": "2026-10-27",
@@ -26182,7 +26431,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/629",
-      "collected_at": "2026-10-29 14:26:38"
+      "collected_at": "2026-10-29 14:26:38",
+      "data_warning": ""
     },
     {
       "date": "2026-10-27",
@@ -26198,7 +26448,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/629",
-      "collected_at": "2026-10-29 14:26:38"
+      "collected_at": "2026-10-29 14:26:38",
+      "data_warning": ""
     },
     {
       "date": "2026-10-23",
@@ -26214,7 +26465,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 773억/ 22억/ 917억 / 2026.1Q 737억/ 23억/ 88억 / 2025.4Q 651억/ -7억/ 52억 / 2025.3Q 677억/ 12억/ 153억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/628",
-      "collected_at": "2026-10-28 14:04:50"
+      "collected_at": "2026-10-28 14:04:50",
+      "data_warning": ""
     },
     {
       "date": "2026-10-23",
@@ -26230,7 +26482,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 713억/ 54억/ 64억 / 2026.1Q 591억/ 19억/ 40억 / 2025.4Q 836억/ 209억/ 227억 / 2025.3Q 645억/ 79억/ 127억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/628",
-      "collected_at": "2026-10-28 14:04:50"
+      "collected_at": "2026-10-28 14:04:50",
+      "data_warning": ""
     },
     {
       "date": "2026-10-22",
@@ -26246,7 +26499,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 2,163억/ 166억/ 129억 / 2026.1Q 1,690억/ 115억/ 89억 / 2025.4Q 2,120억/ 97억/ 19억 / 2025.3Q 1,763억/ 98억/ 60억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/627",
-      "collected_at": "2026-10-27 13:19:59"
+      "collected_at": "2026-10-27 13:19:59",
+      "data_warning": ""
     },
     {
       "date": "2026-10-22",
@@ -26262,7 +26516,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/627",
-      "collected_at": "2026-10-27 13:19:59"
+      "collected_at": "2026-10-27 13:19:59",
+      "data_warning": ""
     },
     {
       "date": "2026-10-19",
@@ -26278,7 +26533,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 6,651억/ 490억/ (E) / 2026.2Q 5,950억/ 381억/ 306억 / 2026.1Q 6,215억/ 464억/ 362억 / 2025.4Q 5,898억/ -8억/ 4억 / 2025.3Q 6,171억/ 445억/ 375억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/626",
-      "collected_at": "2026-10-26 14:22:17"
+      "collected_at": "2026-10-26 14:22:17",
+      "data_warning": ""
     },
     {
       "date": "2026-10-19",
@@ -26294,7 +26550,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/626",
-      "collected_at": "2026-10-26 14:22:17"
+      "collected_at": "2026-10-26 14:22:17",
+      "data_warning": ""
     },
     {
       "date": "2026-10-19",
@@ -26310,7 +26567,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 1,451억/ 99억/ 76억 / 2026.1Q 1,458억/ 103억/ 89억 / 2025.4Q 1,403억/ 79억/ 31억 / 2025.3Q 1,509억/ 41억/ 36억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/626",
-      "collected_at": "2026-10-26 14:22:17"
+      "collected_at": "2026-10-26 14:22:17",
+      "data_warning": ""
     },
     {
       "date": "2026-10-19",
@@ -26326,7 +26584,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 361억/ 8억/ -9억 / 2026.1Q 366억/ 5억/ 4억 / 2025.4Q 323억/ -3억/ -1억 / 2025.3Q 364억/ -2억/ -2억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/626",
-      "collected_at": "2026-10-26 14:22:17"
+      "collected_at": "2026-10-26 14:22:17",
+      "data_warning": ""
     },
     {
       "date": "2026-10-19",
@@ -26342,7 +26601,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 643억/ 38억/ 47억 / 2026.1Q 489억/ 11억/ 5억 / 2025.4Q 396억/ -31억/ -123억 / 2025.3Q 392억/ 29억/ 7억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/626",
-      "collected_at": "2026-10-26 14:22:17"
+      "collected_at": "2026-10-26 14:22:17",
+      "data_warning": ""
     },
     {
       "date": "2026-10-19",
@@ -26358,7 +26618,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 1,114억/ 52억/ 33억(E) / 2026.2Q 1,245억/ 70억/ 37억 / 2026.1Q 1,025억/ 19억/ 13억 / 2025.4Q 1,039억/ 49억/ 28억 / 2025.3Q 929억/ 37억/ 21억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/626",
-      "collected_at": "2026-10-26 14:22:17"
+      "collected_at": "2026-10-26 14:22:17",
+      "data_warning": ""
     },
     {
       "date": "2026-10-19",
@@ -26374,7 +26635,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/626",
-      "collected_at": "2026-10-26 14:22:17"
+      "collected_at": "2026-10-26 14:22:17",
+      "data_warning": ""
     },
     {
       "date": "2026-10-19",
@@ -26390,7 +26652,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/626",
-      "collected_at": "2026-10-26 14:22:17"
+      "collected_at": "2026-10-26 14:22:17",
+      "data_warning": ""
     },
     {
       "date": "2026-10-16",
@@ -26406,7 +26669,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 6,454억/ 476억/ (E) / 2026.2Q 5,950억/ 381억/ 306억 / 2026.1Q 6,215억/ 464억/ 362억 / 2025.4Q 5,898억/ -8억/ 4억 / 2025.3Q 6,171억/ 445억/ 375억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/625",
-      "collected_at": "2026-10-22 13:00:50"
+      "collected_at": "2026-10-22 13:00:50",
+      "data_warning": ""
     },
     {
       "date": "2026-10-16",
@@ -26422,7 +26686,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 14,804억/ 2,698억/ 1,947억(E) / 2026.2Q 14,422억/ 2,532억/ 1,783억 / 2026.1Q 13,297억/ 2,509억/ 1,820억 / 2025.4Q 12,754억/ 1,816억/ 1,472억 / 2025.3Q 12,544억/ 2,431억/ 1,760억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/625",
-      "collected_at": "2026-10-22 13:00:50"
+      "collected_at": "2026-10-22 13:00:50",
+      "data_warning": ""
     },
     {
       "date": "2026-10-16",
@@ -26438,7 +26703,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 323억/ -10억/ -12억 / 2026.1Q 261억/ -14억/ -28억 / 2025.4Q 277억/ -10억/ 15억 / 2025.3Q 255억/ -11억/ -28억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/625",
-      "collected_at": "2026-10-22 13:00:50"
+      "collected_at": "2026-10-22 13:00:50",
+      "data_warning": ""
     },
     {
       "date": "2026-10-16",
@@ -26454,7 +26720,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 19,601억/ 5,089억/ 3,557억(E) / 2026.2Q 17,016억/ 4,145억/ 3,621억 / 2026.1Q 17,036억/ 3,645억/ 3,782억 / 2025.4Q 17,138억/ 2,429억/ 2,822억 / 2025.3Q 18,269억/ 4,653억/ 4,187억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/625",
-      "collected_at": "2026-10-22 13:00:50"
+      "collected_at": "2026-10-22 13:00:50",
+      "data_warning": ""
     },
     {
       "date": "2026-10-16",
@@ -26470,7 +26737,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 2,450억/ 230억/ 612억 / 2026.1Q 1,977억/ 54억/ 105억 / 2025.4Q 1,602억/ -46억/ 95억 / 2025.3Q 2,142억/ 119억/ 225억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/625",
-      "collected_at": "2026-10-22 13:00:50"
+      "collected_at": "2026-10-22 13:00:50",
+      "data_warning": ""
     },
     {
       "date": "2026-10-16",
@@ -26486,7 +26754,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 374억/ 20억/ 32억 / 2026.1Q 336억/ 17억/ 22억 / 2025.4Q 246억/ 4억/ 21억 / 2025.3Q 233억/ -3억/ 8억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/625",
-      "collected_at": "2026-10-22 13:00:50"
+      "collected_at": "2026-10-22 13:00:50",
+      "data_warning": ""
     },
     {
       "date": "2026-10-15",
@@ -26502,7 +26771,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/624",
-      "collected_at": "2026-10-21 12:58:51"
+      "collected_at": "2026-10-21 12:58:51",
+      "data_warning": ""
     },
     {
       "date": "2026-10-15",
@@ -26518,7 +26788,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 361억/ 8억/ -9억 / 2026.1Q 366억/ 5억/ 4억 / 2025.4Q 323억/ -3억/ -1억 / 2025.3Q 364억/ -2억/ -2억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/624",
-      "collected_at": "2026-10-21 12:58:51"
+      "collected_at": "2026-10-21 12:58:51",
+      "data_warning": ""
     },
     {
       "date": "2026-10-15",
@@ -26534,7 +26805,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 155억/ 5억/ 6억(E) / 2026.2Q 122억/ -7억/ 2억 / 2026.1Q 94억/ -21억/ -21억 / 2025.4Q 230억/ 51억/ 55억 / 2025.3Q 160억/ 16억/ 9억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/624",
-      "collected_at": "2026-10-21 12:58:51"
+      "collected_at": "2026-10-21 12:58:51",
+      "data_warning": ""
     },
     {
       "date": "2026-10-15",
@@ -26550,7 +26822,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 2,300억/ 129억/ 252억 / 2026.1Q 1,668억/ 187억/ 297억 / 2025.4Q 1,921억/ 24억/ -134억 / 2025.3Q 1,593억/ 130억/ 267억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/624",
-      "collected_at": "2026-10-21 12:58:51"
+      "collected_at": "2026-10-21 12:58:51",
+      "data_warning": ""
     },
     {
       "date": "2026-10-14",
@@ -26566,7 +26839,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 18,008억/ 1,821억/ 1,436억(E) / 2026.2Q 19,137억/ 1,937억/ 1,374억 / 2026.1Q 15,089억/ 1,409억/ 945억 / 2025.4Q 14,763억/ 1,304억/ 487억 / 2025.3Q 12,695억/ 1,252억/ 579억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/623",
-      "collected_at": "2026-10-16 12:30:06"
+      "collected_at": "2026-10-16 12:30:06",
+      "data_warning": ""
     },
     {
       "date": "2026-10-14",
@@ -26582,7 +26856,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 1,118억/ 52억/ 33억(E) / 2026.2Q 1,245억/ 70억/ 37억 / 2026.1Q 1,025억/ 19억/ 13억 / 2025.4Q 1,039억/ 49억/ 28억 / 2025.3Q 929억/ 37억/ 21억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/623",
-      "collected_at": "2026-10-16 12:30:06"
+      "collected_at": "2026-10-16 12:30:06",
+      "data_warning": ""
     },
     {
       "date": "2026-10-14",
@@ -26598,7 +26873,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 9억/ -26억/ -30억 / 2026.1Q 6억/ -18억/ -24억 / 2025.4Q 18억/ -19억/ -43억 / 2025.3Q 12억/ -28억/ -35억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/623",
-      "collected_at": "2026-10-16 12:30:06"
+      "collected_at": "2026-10-16 12:30:06",
+      "data_warning": ""
     },
     {
       "date": "2026-10-14",
@@ -26614,7 +26890,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/623",
-      "collected_at": "2026-10-16 12:30:06"
+      "collected_at": "2026-10-16 12:30:06",
+      "data_warning": ""
     },
     {
       "date": "2026-10-14",
@@ -26630,7 +26907,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 2,450억/ 230억/ 612억 / 2026.1Q 1,977억/ 54억/ 105억 / 2025.4Q 1,602억/ -46억/ 95억 / 2025.3Q 2,142억/ 119억/ 225억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/623",
-      "collected_at": "2026-10-16 12:30:06"
+      "collected_at": "2026-10-16 12:30:06",
+      "data_warning": ""
     },
     {
       "date": "2026-10-14",
@@ -26646,7 +26924,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 374억/ 20억/ 32억 / 2026.1Q 336억/ 17억/ 22억 / 2025.4Q 246억/ 4억/ 21억 / 2025.3Q 233억/ -3억/ 8억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/623",
-      "collected_at": "2026-10-16 12:30:06"
+      "collected_at": "2026-10-16 12:30:06",
+      "data_warning": ""
     },
     {
       "date": "2026-10-13",
@@ -26662,7 +26941,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/622",
-      "collected_at": "2026-10-15 12:41:47"
+      "collected_at": "2026-10-15 12:41:47",
+      "data_warning": ""
     },
     {
       "date": "2026-10-13",
@@ -26678,7 +26958,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/622",
-      "collected_at": "2026-10-15 12:41:47"
+      "collected_at": "2026-10-15 12:41:47",
+      "data_warning": ""
     },
     {
       "date": "2026-10-13",
@@ -26694,7 +26975,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/622",
-      "collected_at": "2026-10-15 12:41:47"
+      "collected_at": "2026-10-15 12:41:47",
+      "data_warning": ""
     },
     {
       "date": "2026-10-13",
@@ -26710,7 +26992,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 390억/ 83억/ (E) / 2026.2Q 351억/ 84억/ 88억 / 2026.1Q 256억/ 36억/ 38억 / 2025.4Q 251억/ 26억/ 38억 / 2025.3Q 233억/ 37억/ 4억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/622",
-      "collected_at": "2026-10-15 12:41:47"
+      "collected_at": "2026-10-15 12:41:47",
+      "data_warning": ""
     },
     {
       "date": "2026-10-13",
@@ -26726,7 +27009,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/622",
-      "collected_at": "2026-10-15 12:41:47"
+      "collected_at": "2026-10-15 12:41:47",
+      "data_warning": ""
     },
     {
       "date": "2026-10-13",
@@ -26742,7 +27026,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/622",
-      "collected_at": "2026-10-15 12:41:47"
+      "collected_at": "2026-10-15 12:41:47",
+      "data_warning": ""
     },
     {
       "date": "2026-10-13",
@@ -26758,7 +27043,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/622",
-      "collected_at": "2026-10-15 12:41:47"
+      "collected_at": "2026-10-15 12:41:47",
+      "data_warning": ""
     },
     {
       "date": "2026-10-13",
@@ -26774,7 +27060,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 79억/ -10억/ -8억 / 2026.1Q 108억/ 0억/ 27억 / 2025.4Q 116억/ 1억/ -22억 / 2025.3Q 114억/ -4억/ 0억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/622",
-      "collected_at": "2026-10-15 12:41:47"
+      "collected_at": "2026-10-15 12:41:47",
+      "data_warning": ""
     },
     {
       "date": "2026-10-12",
@@ -26790,7 +27077,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 18,227억/ 1,845억/ 1,458억(E) / 2026.2Q 19,137억/ 1,937억/ 1,374억 / 2026.1Q 15,089억/ 1,409억/ 945억 / 2025.4Q 14,763억/ 1,304억/ 487억 / 2025.3Q 12,695억/ 1,252억/ 579억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/621",
-      "collected_at": "2026-10-14 12:54:53"
+      "collected_at": "2026-10-14 12:54:53",
+      "data_warning": ""
     },
     {
       "date": "2026-10-12",
@@ -26806,7 +27094,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/621",
-      "collected_at": "2026-10-14 12:54:53"
+      "collected_at": "2026-10-14 12:54:53",
+      "data_warning": ""
     },
     {
       "date": "2026-10-12",
@@ -26822,7 +27111,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 438억/ 90억/ 98억(E) / 2026.2Q 315억/ 41억/ 76억 / 2026.1Q 98억/ -20억/ 9억 / 2025.4Q 451억/ 107억/ 130억 / 2025.3Q 114억/ -20억/ -8억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/621",
-      "collected_at": "2026-10-14 12:54:53"
+      "collected_at": "2026-10-14 12:54:53",
+      "data_warning": ""
     },
     {
       "date": "2026-10-12",
@@ -26838,7 +27128,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 643억/ 38억/ 47억 / 2026.1Q 489억/ 11억/ 5억 / 2025.4Q 396억/ -31억/ -123억 / 2025.3Q 392억/ 29억/ 7억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/621",
-      "collected_at": "2026-10-14 12:54:53"
+      "collected_at": "2026-10-14 12:54:53",
+      "data_warning": ""
     },
     {
       "date": "2026-10-12",
@@ -26854,7 +27145,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/621",
-      "collected_at": "2026-10-14 12:54:53"
+      "collected_at": "2026-10-14 12:54:53",
+      "data_warning": ""
     },
     {
       "date": "2026-10-12",
@@ -26870,7 +27162,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/621",
-      "collected_at": "2026-10-14 12:54:53"
+      "collected_at": "2026-10-14 12:54:53",
+      "data_warning": ""
     },
     {
       "date": "2026-10-12",
@@ -26886,7 +27179,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 502억/ 33억/ 33억 / 2026.1Q 491억/ 20억/ 44억 / 2025.4Q 559억/ 26억/ 33억 / 2025.3Q 480억/ -11억/ 2억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/621",
-      "collected_at": "2026-10-14 12:54:53"
+      "collected_at": "2026-10-14 12:54:53",
+      "data_warning": ""
     },
     {
       "date": "2026-10-08",
@@ -26902,7 +27196,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/620",
-      "collected_at": "2026-10-13 15:06:56"
+      "collected_at": "2026-10-13 15:06:56",
+      "data_warning": ""
     },
     {
       "date": "2026-10-08",
@@ -26918,7 +27213,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/620",
-      "collected_at": "2026-10-13 15:06:56"
+      "collected_at": "2026-10-13 15:06:56",
+      "data_warning": ""
     },
     {
       "date": "2026-10-08",
@@ -26934,7 +27230,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 233억/ 42억/ 11억 / 2026.1Q 67억/ -25억/ -17억 / 2025.4Q 140억/ 1억/ 8억 / 2025.3Q 158억/ -4억/ 0억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/620",
-      "collected_at": "2026-10-13 15:06:56"
+      "collected_at": "2026-10-13 15:06:56",
+      "data_warning": ""
     },
     {
       "date": "2026-10-08",
@@ -26950,7 +27247,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 338억/ 107억/ 93억(E) / 2026.2Q 293억/ 93억/ 68억 / 2026.1Q 177억/ 41억/ 46억 / 2025.4Q 143억/ 4억/ -5억 / 2025.3Q 121억/ 5억/ 8억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/620",
-      "collected_at": "2026-10-13 15:06:56"
+      "collected_at": "2026-10-13 15:06:56",
+      "data_warning": ""
     },
     {
       "date": "2026-10-08",
@@ -26966,7 +27264,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/620",
-      "collected_at": "2026-10-13 15:06:56"
+      "collected_at": "2026-10-13 15:06:56",
+      "data_warning": ""
     },
     {
       "date": "2026-10-08",
@@ -26982,7 +27281,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/620",
-      "collected_at": "2026-10-13 15:06:56"
+      "collected_at": "2026-10-13 15:06:56",
+      "data_warning": ""
     },
     {
       "date": "2026-10-08",
@@ -26998,7 +27298,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/620",
-      "collected_at": "2026-10-13 15:06:56"
+      "collected_at": "2026-10-13 15:06:56",
+      "data_warning": ""
     },
     {
       "date": "2026-10-08",
@@ -27014,7 +27315,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 19억/ 2억/ 6억 / 2026.1Q 18억/ 6억/ 16억 / 2025.4Q 6억/ 15억/ 20억 / 2025.3Q 17억/ 2억/ 36억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/620",
-      "collected_at": "2026-10-13 15:06:56"
+      "collected_at": "2026-10-13 15:06:56",
+      "data_warning": ""
     },
     {
       "date": "2026-10-08",
@@ -27030,7 +27332,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/620",
-      "collected_at": "2026-10-13 15:06:56"
+      "collected_at": "2026-10-13 15:06:56",
+      "data_warning": ""
     },
     {
       "date": "2026-10-08",
@@ -27046,7 +27349,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/620",
-      "collected_at": "2026-10-13 15:06:56"
+      "collected_at": "2026-10-13 15:06:56",
+      "data_warning": ""
     },
     {
       "date": "2026-10-08",
@@ -27062,7 +27366,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 1,634억/ -9억/ -106억 / 2026.1Q 1,670억/ -46억/ -107억 / 2025.4Q 1,518억/ -33억/ -47억 / 2025.3Q 1,759억/ -50억/ -41억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/620",
-      "collected_at": "2026-10-13 15:06:56"
+      "collected_at": "2026-10-13 15:06:56",
+      "data_warning": ""
     },
     {
       "date": "2026-10-08",
@@ -27078,7 +27383,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/620",
-      "collected_at": "2026-10-13 15:06:56"
+      "collected_at": "2026-10-13 15:06:56",
+      "data_warning": ""
     },
     {
       "date": "2026-10-08",
@@ -27094,7 +27400,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/620",
-      "collected_at": "2026-10-13 15:06:56"
+      "collected_at": "2026-10-13 15:06:56",
+      "data_warning": ""
     },
     {
       "date": "2026-10-07",
@@ -27110,7 +27417,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/619",
-      "collected_at": "2026-10-12 16:47:37"
+      "collected_at": "2026-10-12 16:47:37",
+      "data_warning": ""
     },
     {
       "date": "2026-10-07",
@@ -27126,7 +27434,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/619",
-      "collected_at": "2026-10-12 16:47:37"
+      "collected_at": "2026-10-12 16:47:37",
+      "data_warning": ""
     },
     {
       "date": "2026-10-07",
@@ -27142,7 +27451,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 1,207억/ 210억/ 172억(E) / 2026.2Q 1,168억/ 217억/ 211억 / 2026.1Q 918억/ 130억/ 188억 / 2025.4Q 771억/ 83억/ 23억 / 2025.3Q 977억/ 153억/ 132억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/619",
-      "collected_at": "2026-10-12 16:47:37"
+      "collected_at": "2026-10-12 16:47:37",
+      "data_warning": ""
     },
     {
       "date": "2026-10-07",
@@ -27158,7 +27468,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/619",
-      "collected_at": "2026-10-12 16:47:37"
+      "collected_at": "2026-10-12 16:47:37",
+      "data_warning": ""
     },
     {
       "date": "2026-10-07",
@@ -27174,7 +27485,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 356억/ 88억/ 64억(E) / 2026.2Q 335억/ 69억/ 46억 / 2026.1Q 268억/ 35억/ 28억 / 2025.4Q 241억/ 23억/ 19억 / 2025.3Q 204억/ 10억/ 13억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/619",
-      "collected_at": "2026-10-12 16:47:37"
+      "collected_at": "2026-10-12 16:47:37",
+      "data_warning": ""
     },
     {
       "date": "2026-10-07",
@@ -27190,7 +27502,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 7,536억/ 667억/ 345억(E) / 2026.2Q 7,949억/ 737억/ 500억 / 2026.1Q 6,820억/ 530억/ 438억 / 2025.4Q 6,010억/ 409억/ 879억 / 2025.3Q 5,856억/ 427억/ 107억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/619",
-      "collected_at": "2026-10-12 16:47:37"
+      "collected_at": "2026-10-12 16:47:37",
+      "data_warning": ""
     },
     {
       "date": "2026-10-07",
@@ -27206,7 +27519,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 167억/ 16억/ 5억 / 2026.1Q 119억/ 3억/ 7억 / 2025.4Q 119억/ -2억/ -43억 / 2025.3Q 125억/ 1억/ -3억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/619",
-      "collected_at": "2026-10-12 16:47:37"
+      "collected_at": "2026-10-12 16:47:37",
+      "data_warning": ""
     },
     {
       "date": "2026-10-07",
@@ -27222,7 +27536,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 1,127억/ 235억/ 211억 / 2026.1Q 1,561억/ 348억/ 316억 / 2025.4Q 1,117억/ 217억/ 196억 / 2025.3Q 960억/ 149억/ 150억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/619",
-      "collected_at": "2026-10-12 16:47:37"
+      "collected_at": "2026-10-12 16:47:37",
+      "data_warning": ""
     },
     {
       "date": "2026-10-07",
@@ -27238,7 +27553,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 2,504억/ 222억/ 255억 / 2026.1Q 2,125억/ 140억/ 260억 / 2025.4Q 1,761억/ 36억/ 39억 / 2025.3Q 1,750억/ 27억/ 65억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/619",
-      "collected_at": "2026-10-12 16:47:37"
+      "collected_at": "2026-10-12 16:47:37",
+      "data_warning": ""
     },
     {
       "date": "2026-10-07",
@@ -27254,7 +27570,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 183억/ 47억/ 45억 / 2026.1Q 103억/ -3억/ 26억 / 2025.4Q 127억/ 8억/ 114억 / 2025.3Q 61억/ -16억/ -20억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/619",
-      "collected_at": "2026-10-12 16:47:37"
+      "collected_at": "2026-10-12 16:47:37",
+      "data_warning": ""
     },
     {
       "date": "2026-10-07",
@@ -27270,7 +27587,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 700억/ 66억/ 47억 / 2026.1Q 567억/ -55억/ -52억 / 2025.4Q 606억/ -2억/ -44억 / 2025.3Q 514억/ -8억/ -9억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/619",
-      "collected_at": "2026-10-12 16:47:37"
+      "collected_at": "2026-10-12 16:47:37",
+      "data_warning": ""
     },
     {
       "date": "2026-10-07",
@@ -27286,7 +27604,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/619",
-      "collected_at": "2026-10-12 16:47:37"
+      "collected_at": "2026-10-12 16:47:37",
+      "data_warning": ""
     },
     {
       "date": "2026-10-07",
@@ -27302,7 +27621,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 1,345억/ 212억/ (E) / 2026.2Q 1,360억/ 216억/ 260억 / 2026.1Q 1,291억/ 236억/ 347억 / 2025.4Q 1,306억/ 69억/ 50억 / 2025.3Q 1,135억/ 96억/ 146억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/619",
-      "collected_at": "2026-10-12 16:47:37"
+      "collected_at": "2026-10-12 16:47:37",
+      "data_warning": ""
     },
     {
       "date": "2026-10-07",
@@ -27318,7 +27638,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 157억/ 6억/ 7억(E) / 2026.2Q 122억/ -7억/ 2억 / 2026.1Q 94억/ -21억/ -21억 / 2025.4Q 230억/ 51억/ 55억 / 2025.3Q 160억/ 16억/ 9억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/619",
-      "collected_at": "2026-10-12 16:47:37"
+      "collected_at": "2026-10-12 16:47:37",
+      "data_warning": ""
     },
     {
       "date": "2026-10-07",
@@ -27334,7 +27655,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 34,556억/ 1,476억/ (E) / 2026.2Q 30,556억/ -304억/ -586억 / 2026.1Q 32,892억/ 1,898억/ 2,123억 / 2025.4Q 26,588억/ -55억/ -122억 / 2025.3Q 26,013억/ 1,681억/ 613억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/619",
-      "collected_at": "2026-10-12 16:47:37"
+      "collected_at": "2026-10-12 16:47:37",
+      "data_warning": ""
     },
     {
       "date": "2026-10-07",
@@ -27350,7 +27672,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 117,360억/ 11,872억/ 7,755억(E) / 2026.2Q 113,435억/ 9,650억/ 5,146억 / 2026.1Q 89,427억/ 12,311억/ 7,210억 / 2025.4Q 87,926억/ 3,719억/ 2,251억 / 2025.3Q 84,154억/ 2,292억/ 632억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/619",
-      "collected_at": "2026-10-12 16:47:37"
+      "collected_at": "2026-10-12 16:47:37",
+      "data_warning": ""
     },
     {
       "date": "2026-10-07",
@@ -27366,7 +27689,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 116,546억/ 11,790억/ 7,701억(E) / 2026.2Q 113,435억/ 9,650억/ 5,146억 / 2026.1Q 89,427억/ 12,311억/ 7,210억 / 2025.4Q 87,926억/ 3,719억/ 2,251억 / 2025.3Q 84,154억/ 2,292억/ 632억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/619",
-      "collected_at": "2026-10-12 16:47:37"
+      "collected_at": "2026-10-12 16:47:37",
+      "data_warning": ""
     },
     {
       "date": "2026-10-06",
@@ -27382,7 +27706,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 3,679억/ 591억/ 437억 / 2026.1Q 3,756억/ 336억/ 423억 / 2025.4Q 2,857억/ 377억/ 331억 / 2025.3Q 3,621억/ 393억/ 319억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/618",
-      "collected_at": "2026-10-09 14:25:12"
+      "collected_at": "2026-10-09 14:25:12",
+      "data_warning": ""
     },
     {
       "date": "2026-10-06",
@@ -27398,7 +27723,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/618",
-      "collected_at": "2026-10-09 14:25:12"
+      "collected_at": "2026-10-09 14:25:12",
+      "data_warning": ""
     },
     {
       "date": "2026-10-06",
@@ -27414,7 +27740,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 1,803억/ 518억/ 381억(E) / 2026.2Q 1,888억/ 525억/ 424억 / 2026.1Q 1,507억/ 420억/ 400억 / 2025.4Q 1,239억/ 198억/ 219억 / 2025.3Q 1,044억/ 115억/ 118억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/618",
-      "collected_at": "2026-10-09 14:25:12"
+      "collected_at": "2026-10-09 14:25:12",
+      "data_warning": ""
     },
     {
       "date": "2026-10-06",
@@ -27430,7 +27757,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 1,451억/ 99억/ 76억 / 2026.1Q 1,458억/ 103억/ 89억 / 2025.4Q 1,403억/ 79억/ 31억 / 2025.3Q 1,509억/ 41억/ 36억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/618",
-      "collected_at": "2026-10-09 14:25:12"
+      "collected_at": "2026-10-09 14:25:12",
+      "data_warning": ""
     },
     {
       "date": "2026-10-06",
@@ -27446,7 +27774,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 118억/ 17억/ (E) / 2026.2Q 83억/ 4억/ 8억 / 2026.1Q 74억/ 1억/ 8억 / 2025.4Q 81억/ 2억/ 24억 / 2025.3Q 88억/ 8억/ 14억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/618",
-      "collected_at": "2026-10-09 14:25:12"
+      "collected_at": "2026-10-09 14:25:12",
+      "data_warning": ""
     },
     {
       "date": "2026-10-06",
@@ -27462,7 +27791,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 118억/ 15억/ 16억(E) / 2026.2Q 132억/ 26억/ 27억 / 2026.1Q 117억/ 17억/ 20억 / 2025.4Q 172억/ 48억/ 43억 / 2025.3Q 104억/ 11억/ 14억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/618",
-      "collected_at": "2026-10-09 14:25:12"
+      "collected_at": "2026-10-09 14:25:12",
+      "data_warning": ""
     },
     {
       "date": "2026-10-06",
@@ -27478,7 +27808,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 599억/ 14억/ 55억 / 2026.1Q 549억/ -70억/ -12억 / 2025.4Q 523억/ -126억/ -47억 / 2025.3Q 588억/ 34억/ 76억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/618",
-      "collected_at": "2026-10-09 14:25:12"
+      "collected_at": "2026-10-09 14:25:12",
+      "data_warning": ""
     },
     {
       "date": "2026-10-06",
@@ -27494,7 +27825,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/618",
-      "collected_at": "2026-10-09 14:25:12"
+      "collected_at": "2026-10-09 14:25:12",
+      "data_warning": ""
     },
     {
       "date": "2026-10-06",
@@ -27510,7 +27842,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/618",
-      "collected_at": "2026-10-09 14:25:12"
+      "collected_at": "2026-10-09 14:25:12",
+      "data_warning": ""
     },
     {
       "date": "2026-10-06",
@@ -27526,7 +27859,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 713억/ 54억/ 64억 / 2026.1Q 591억/ 19억/ 40억 / 2025.4Q 836억/ 209억/ 227억 / 2025.3Q 645억/ 79억/ 127억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/618",
-      "collected_at": "2026-10-09 14:25:12"
+      "collected_at": "2026-10-09 14:25:12",
+      "data_warning": ""
     },
     {
       "date": "2026-10-06",
@@ -27542,7 +27876,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/618",
-      "collected_at": "2026-10-09 14:25:12"
+      "collected_at": "2026-10-09 14:25:12",
+      "data_warning": ""
     },
     {
       "date": "2026-10-06",
@@ -27558,7 +27893,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 5,572억/ 839억/ 521억(E) / 2026.2Q 5,146억/ 629억/ 449억 / 2026.1Q 4,224억/ 137억/ 144억 / 2025.4Q 3,934억/ 103억/ -1,168억 / 2025.3Q 3,728억/ 124억/ 67억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/618",
-      "collected_at": "2026-10-09 14:25:12"
+      "collected_at": "2026-10-09 14:25:12",
+      "data_warning": ""
     },
     {
       "date": "2026-10-06",
@@ -27574,7 +27910,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 15억/ -9억/ -19억 / 2026.1Q 18억/ -10억/ -6억 / 2025.4Q 64억/ 25억/ 16억 / 2025.3Q 8억/ -15억/ -9억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/618",
-      "collected_at": "2026-10-09 14:25:12"
+      "collected_at": "2026-10-09 14:25:12",
+      "data_warning": ""
     },
     {
       "date": "2026-10-06",
@@ -27590,7 +27927,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/618",
-      "collected_at": "2026-10-09 14:25:12"
+      "collected_at": "2026-10-09 14:25:12",
+      "data_warning": ""
     },
     {
       "date": "2026-10-06",
@@ -27606,7 +27944,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 19억/ 2억/ 6억 / 2026.1Q 18억/ 6억/ 16억 / 2025.4Q 6억/ 15억/ 20억 / 2025.3Q 17억/ 2억/ 36억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/618",
-      "collected_at": "2026-10-09 14:25:12"
+      "collected_at": "2026-10-09 14:25:12",
+      "data_warning": ""
     },
     {
       "date": "2026-10-06",
@@ -27622,7 +27961,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/618",
-      "collected_at": "2026-10-09 14:25:12"
+      "collected_at": "2026-10-09 14:25:12",
+      "data_warning": ""
     },
     {
       "date": "2026-10-06",
@@ -27638,7 +27978,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/618",
-      "collected_at": "2026-10-09 14:25:12"
+      "collected_at": "2026-10-09 14:25:12",
+      "data_warning": ""
     },
     {
       "date": "2026-10-06",
@@ -27654,7 +27995,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 1,535억/ 137억/ (E) / 2026.2Q 2,088억/ 273억/ 287억 / 2026.1Q 1,485억/ 135억/ 155억 / 2025.4Q 1,551억/ 70억/ 3억 / 2025.3Q 1,514억/ 60억/ 70억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/618",
-      "collected_at": "2026-10-09 14:25:12"
+      "collected_at": "2026-10-09 14:25:12",
+      "data_warning": ""
     },
     {
       "date": "2026-10-06",
@@ -27670,7 +28012,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 30,556억/ -304억/ -586억 / 2026.1Q 32,892억/ 1,898억/ 2,123억 / 2025.4Q 26,588억/ -55억/ -122억 / 2025.3Q 26,013억/ 1,681억/ 613억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/618",
-      "collected_at": "2026-10-09 14:25:12"
+      "collected_at": "2026-10-09 14:25:12",
+      "data_warning": ""
     },
     {
       "date": "2026-10-06",
@@ -27686,7 +28029,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/618",
-      "collected_at": "2026-10-09 14:25:12"
+      "collected_at": "2026-10-09 14:25:12",
+      "data_warning": ""
     },
     {
       "date": "2026-10-02",
@@ -27702,7 +28046,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/617",
-      "collected_at": "2026-10-07 14:34:28"
+      "collected_at": "2026-10-07 14:34:28",
+      "data_warning": ""
     },
     {
       "date": "2026-10-02",
@@ -27718,7 +28063,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/617",
-      "collected_at": "2026-10-07 14:34:28"
+      "collected_at": "2026-10-07 14:34:28",
+      "data_warning": ""
     },
     {
       "date": "2026-10-02",
@@ -27734,7 +28080,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 302억/ 8억/ 1억 / 2026.1Q 222억/ -21억/ -23억 / 2025.4Q 212억/ -30억/ -36억 / 2025.3Q 214억/ -30억/ -19억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/617",
-      "collected_at": "2026-10-07 14:34:28"
+      "collected_at": "2026-10-07 14:34:28",
+      "data_warning": ""
     },
     {
       "date": "2026-10-02",
@@ -27750,7 +28097,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 398억/ 85억/ (E) / 2026.2Q 351억/ 84억/ 88억 / 2026.1Q 256억/ 36억/ 38억 / 2025.4Q 251억/ 26억/ 38억 / 2025.3Q 233억/ 37억/ 4억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/617",
-      "collected_at": "2026-10-07 14:34:28"
+      "collected_at": "2026-10-07 14:34:28",
+      "data_warning": ""
     },
     {
       "date": "2026-10-02",
@@ -27766,7 +28114,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 5,561억/ 837억/ 520억(E) / 2026.2Q 5,146억/ 629억/ 449억 / 2026.1Q 4,224억/ 137억/ 144억 / 2025.4Q 3,934억/ 103억/ -1,168억 / 2025.3Q 3,728억/ 124억/ 67억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/617",
-      "collected_at": "2026-10-07 14:34:28"
+      "collected_at": "2026-10-07 14:34:28",
+      "data_warning": ""
     },
     {
       "date": "2026-10-02",
@@ -27782,7 +28131,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/617",
-      "collected_at": "2026-10-07 14:34:28"
+      "collected_at": "2026-10-07 14:34:28",
+      "data_warning": ""
     },
     {
       "date": "2026-10-02",
@@ -27798,7 +28148,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 1,843억/ 376억/ 290억(E) / 2026.2Q 1,686억/ 396억/ 318억 / 2026.1Q 1,057억/ 189억/ 150억 / 2025.4Q 939억/ 43억/ -103억 / 2025.3Q 1,091억/ 100억/ 77억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/617",
-      "collected_at": "2026-10-07 14:34:28"
+      "collected_at": "2026-10-07 14:34:28",
+      "data_warning": ""
     },
     {
       "date": "2026-10-02",
@@ -27814,7 +28165,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 3,811억/ 241억/ (E) / 2026.2Q 3,162억/ 213억/ 195억 / 2026.1Q 2,857억/ 149억/ 151억 / 2025.4Q 2,842억/ 123억/ 87억 / 2025.3Q 2,864억/ 178억/ 169억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/617",
-      "collected_at": "2026-10-07 14:34:28"
+      "collected_at": "2026-10-07 14:34:28",
+      "data_warning": ""
     },
     {
       "date": "2026-10-02",
@@ -27830,7 +28182,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 30,556억/ -304억/ -586억 / 2026.1Q 32,892억/ 1,898억/ 2,123억 / 2025.4Q 26,588억/ -55억/ -122억 / 2025.3Q 26,013억/ 1,681억/ 613억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/617",
-      "collected_at": "2026-10-07 14:34:28"
+      "collected_at": "2026-10-07 14:34:28",
+      "data_warning": ""
     },
     {
       "date": "2026-10-02",
@@ -27846,7 +28199,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/617",
-      "collected_at": "2026-10-07 14:34:28"
+      "collected_at": "2026-10-07 14:34:28",
+      "data_warning": ""
     },
     {
       "date": "2026-10-01",
@@ -27862,7 +28216,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 712억/ 140억/ 108억 / 2026.1Q 522억/ 86억/ 75억 / 2025.4Q 380억/ 42억/ 41억 / 2025.3Q 548억/ 119억/ 95억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/616",
-      "collected_at": "2026-10-06 14:15:32"
+      "collected_at": "2026-10-06 14:15:32",
+      "data_warning": ""
     },
     {
       "date": "2026-10-01",
@@ -27878,7 +28233,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 1,739억/ 129억/ 103억 / 2026.1Q 1,780억/ 197억/ 159억 / 2025.4Q 1,791억/ 66억/ 81억 / 2025.3Q 1,670억/ 145억/ 116억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/616",
-      "collected_at": "2026-10-06 14:15:32"
+      "collected_at": "2026-10-06 14:15:32",
+      "data_warning": ""
     },
     {
       "date": "2026-10-01",
@@ -27894,7 +28250,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 841억/ 350억/ 411억(E) / 2026.2Q 473억/ 138억/ 244억 / 2026.1Q 280억/ 92억/ 201억 / 2025.4Q 514억/ 142억/ 198억 / 2025.3Q 906억/ 412억/ 389억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/616",
-      "collected_at": "2026-10-06 14:15:32"
+      "collected_at": "2026-10-06 14:15:32",
+      "data_warning": ""
     },
     {
       "date": "2026-10-01",
@@ -27910,7 +28267,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 119억/ 17억/ (E) / 2026.2Q 83억/ 4억/ 8억 / 2026.1Q 74억/ 1억/ 8억 / 2025.4Q 81억/ 2억/ 24억 / 2025.3Q 88억/ 8억/ 14억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/616",
-      "collected_at": "2026-10-06 14:15:32"
+      "collected_at": "2026-10-06 14:15:32",
+      "data_warning": ""
     },
     {
       "date": "2026-10-01",
@@ -27926,7 +28284,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/616",
-      "collected_at": "2026-10-06 14:15:32"
+      "collected_at": "2026-10-06 14:15:32",
+      "data_warning": ""
     },
     {
       "date": "2026-10-01",
@@ -27942,7 +28301,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 74억/ 5억/ 7억 / 2026.1Q -/ -78억/ -74억 / 2025.2Q -/ -76억/ -40억 / 2025.1Q -/ -76억/ -70억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/616",
-      "collected_at": "2026-10-06 14:15:32"
+      "collected_at": "2026-10-06 14:15:32",
+      "data_warning": ""
     },
     {
       "date": "2026-10-01",
@@ -27958,7 +28318,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 2,163억/ 166억/ 129억 / 2026.1Q 1,690억/ 115억/ 89억 / 2025.4Q 2,120억/ 97억/ 19억 / 2025.3Q 1,763억/ 98억/ 60억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/616",
-      "collected_at": "2026-10-06 14:15:32"
+      "collected_at": "2026-10-06 14:15:32",
+      "data_warning": ""
     },
     {
       "date": "2026-10-01",
@@ -27974,7 +28335,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 302억/ 8억/ 1억 / 2026.1Q 222억/ -21억/ -23억 / 2025.4Q 212억/ -30억/ -36억 / 2025.3Q 214억/ -30억/ -19억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/616",
-      "collected_at": "2026-10-06 14:15:32"
+      "collected_at": "2026-10-06 14:15:32",
+      "data_warning": ""
     },
     {
       "date": "2026-10-01",
@@ -27990,7 +28352,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 448억/ 90억/ 97억(E) / 2026.2Q 315억/ 41억/ 76억 / 2026.1Q 98억/ -20억/ 9억 / 2025.4Q 451억/ 107억/ 130억 / 2025.3Q 114억/ -20억/ -8억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/616",
-      "collected_at": "2026-10-06 14:15:32"
+      "collected_at": "2026-10-06 14:15:32",
+      "data_warning": ""
     },
     {
       "date": "2026-10-01",
@@ -28006,7 +28369,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/616",
-      "collected_at": "2026-10-06 14:15:32"
+      "collected_at": "2026-10-06 14:15:32",
+      "data_warning": ""
     },
     {
       "date": "2026-10-01",
@@ -28022,7 +28386,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 1,343억/ 212억/ (E) / 2026.2Q 1,360억/ 216억/ 260억 / 2026.1Q 1,291억/ 236억/ 347억 / 2025.4Q 1,306억/ 69억/ 50억 / 2025.3Q 1,135억/ 96억/ 146억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/616",
-      "collected_at": "2026-10-06 14:15:32"
+      "collected_at": "2026-10-06 14:15:32",
+      "data_warning": ""
     },
     {
       "date": "2026-10-01",
@@ -28038,7 +28403,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 5,478억/ 825억/ 512억(E) / 2026.2Q 5,146억/ 629억/ 449억 / 2026.1Q 4,224억/ 137억/ 144억 / 2025.4Q 3,934억/ 103억/ -1,168억 / 2025.3Q 3,728억/ 124억/ 67억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/616",
-      "collected_at": "2026-10-06 14:15:32"
+      "collected_at": "2026-10-06 14:15:32",
+      "data_warning": ""
     },
     {
       "date": "2026-10-01",
@@ -28054,7 +28420,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 242억/ 23억/ 22억 / 2026.1Q 209억/ 13억/ 14억 / 2025.4Q 211억/ -4억/ 1억 / 2025.3Q 206억/ 27억/ 26억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/616",
-      "collected_at": "2026-10-06 14:15:32"
+      "collected_at": "2026-10-06 14:15:32",
+      "data_warning": ""
     },
     {
       "date": "2026-10-01",
@@ -28070,7 +28437,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/616",
-      "collected_at": "2026-10-06 14:15:32"
+      "collected_at": "2026-10-06 14:15:32",
+      "data_warning": ""
     },
     {
       "date": "2026-10-01",
@@ -28086,7 +28454,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 7,933억/ 935억/ 365억(E) / 2026.2Q 7,658억/ 846억/ 183억 / 2026.1Q 7,309억/ 836억/ 303억 / 2025.4Q 7,264억/ 793억/ 281억 / 2025.3Q 7,580억/ 890억/ 387억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/616",
-      "collected_at": "2026-10-06 14:15:32"
+      "collected_at": "2026-10-06 14:15:32",
+      "data_warning": ""
     },
     {
       "date": "2026-10-01",
@@ -28102,7 +28471,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 1,893억/ 386억/ 297억(E) / 2026.2Q 1,686억/ 396억/ 318억 / 2026.1Q 1,057억/ 189억/ 150억 / 2025.4Q 939억/ 43억/ -103억 / 2025.3Q 1,091억/ 100억/ 77억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/616",
-      "collected_at": "2026-10-06 14:15:32"
+      "collected_at": "2026-10-06 14:15:32",
+      "data_warning": ""
     },
     {
       "date": "2026-10-01",
@@ -28118,7 +28488,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 2,573억/ 1억/ -50억 / 2026.1Q 2,607억/ 4억/ -44억 / 2025.4Q 2,755억/ 21억/ 43억 / 2025.3Q 3,225억/ 106억/ 57억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/616",
-      "collected_at": "2026-10-06 14:15:32"
+      "collected_at": "2026-10-06 14:15:32",
+      "data_warning": ""
     },
     {
       "date": "2026-10-01",
@@ -28134,7 +28505,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 1,477억/ -30억/ -41억(E) / 2026.2Q 1,263억/ -62억/ -54억 / 2026.1Q 1,073억/ -62억/ 12억 / 2025.4Q 1,196억/ -6억/ -12억 / 2025.3Q 965억/ -63억/ -50억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/616",
-      "collected_at": "2026-10-06 14:15:32"
+      "collected_at": "2026-10-06 14:15:32",
+      "data_warning": ""
     },
     {
       "date": "2026-09-29",
@@ -28150,7 +28522,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 403억/ 70억/ 60억 / 2026.1Q 382억/ 52억/ 52억 / 2025.4Q 267억/ -25억/ -18억 / 2025.3Q 355억/ 47억/ 39억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/615",
-      "collected_at": "2026-10-05 16:08:29"
+      "collected_at": "2026-10-05 16:08:29",
+      "data_warning": ""
     },
     {
       "date": "2026-09-29",
@@ -28166,7 +28539,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 821억/ 340억/ 407억(E) / 2026.2Q 473억/ 138억/ 244억 / 2026.1Q 280억/ 92억/ 201억 / 2025.4Q 514억/ 142억/ 198억 / 2025.3Q 906억/ 412억/ 389억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/615",
-      "collected_at": "2026-10-05 16:08:29"
+      "collected_at": "2026-10-05 16:08:29",
+      "data_warning": ""
     },
     {
       "date": "2026-09-29",
@@ -28182,7 +28556,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 1,800억/ 511억/ 387억(E) / 2026.2Q 1,888억/ 525억/ 424억 / 2026.1Q 1,507억/ 420억/ 400억 / 2025.4Q 1,239억/ 198억/ 219억 / 2025.3Q 1,044억/ 115억/ 118억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/615",
-      "collected_at": "2026-10-05 16:08:29"
+      "collected_at": "2026-10-05 16:08:29",
+      "data_warning": ""
     },
     {
       "date": "2026-09-29",
@@ -28198,7 +28573,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 370억/ 91억/ 67억(E) / 2026.2Q 335억/ 69억/ 46억 / 2026.1Q 268억/ 35억/ 28억 / 2025.4Q 241억/ 23억/ 19억 / 2025.3Q 204억/ 10억/ 13억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/615",
-      "collected_at": "2026-10-05 16:08:29"
+      "collected_at": "2026-10-05 16:08:29",
+      "data_warning": ""
     },
     {
       "date": "2026-09-29",
@@ -28214,7 +28590,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 2,504억/ 222억/ 255억 / 2026.1Q 2,125억/ 140억/ 260억 / 2025.4Q 1,761억/ 36억/ 39억 / 2025.3Q 1,750억/ 27억/ 65억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/615",
-      "collected_at": "2026-10-05 16:08:29"
+      "collected_at": "2026-10-05 16:08:29",
+      "data_warning": ""
     },
     {
       "date": "2026-09-29",
@@ -28230,7 +28607,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/615",
-      "collected_at": "2026-10-05 16:08:29"
+      "collected_at": "2026-10-05 16:08:29",
+      "data_warning": ""
     },
     {
       "date": "2026-09-29",
@@ -28246,7 +28624,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/615",
-      "collected_at": "2026-10-05 16:08:29"
+      "collected_at": "2026-10-05 16:08:29",
+      "data_warning": ""
     },
     {
       "date": "2026-09-29",
@@ -28262,7 +28641,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 90억/ 3억/ 6억 / 2026.1Q 90억/ 10억/ 10억 / 2025.4Q 49억/ -23억/ -19억 / 2025.3Q 82억/ 23억/ 22억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/615",
-      "collected_at": "2026-10-05 16:08:29"
+      "collected_at": "2026-10-05 16:08:29",
+      "data_warning": ""
     },
     {
       "date": "2026-09-29",
@@ -28278,7 +28658,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 404억/ 16억/ 18억 / 2026.1Q 387억/ -15억/ -6억 / 2025.4Q 341억/ -8억/ -12억 / 2025.3Q 515억/ 7억/ 9억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/615",
-      "collected_at": "2026-10-05 16:08:29"
+      "collected_at": "2026-10-05 16:08:29",
+      "data_warning": ""
     },
     {
       "date": "2026-09-29",
@@ -28294,7 +28675,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 317억/ 96억/ 92억(E) / 2026.2Q 313억/ 95억/ 113억 / 2026.1Q 272억/ 77억/ 78억 / 2025.4Q 227억/ 44억/ 53억 / 2025.3Q 208억/ 54억/ 53억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/615",
-      "collected_at": "2026-10-05 16:08:29"
+      "collected_at": "2026-10-05 16:08:29",
+      "data_warning": ""
     },
     {
       "date": "2026-09-29",
@@ -28310,7 +28692,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/615",
-      "collected_at": "2026-10-05 16:08:29"
+      "collected_at": "2026-10-05 16:08:29",
+      "data_warning": ""
     },
     {
       "date": "2026-09-29",
@@ -28326,7 +28709,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 1,567억/ 140억/ (E) / 2026.2Q 2,088억/ 273억/ 287억 / 2026.1Q 1,485억/ 135억/ 155억 / 2025.4Q 1,551억/ 70억/ 3억 / 2025.3Q 1,514억/ 60억/ 70억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/615",
-      "collected_at": "2026-10-05 16:08:29"
+      "collected_at": "2026-10-05 16:08:29",
+      "data_warning": ""
     },
     {
       "date": "2026-09-28",
@@ -28342,7 +28726,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/614",
-      "collected_at": "2026-10-01 14:33:04"
+      "collected_at": "2026-10-01 14:33:04",
+      "data_warning": ""
     },
     {
       "date": "2026-09-28",
@@ -28358,7 +28743,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 367억/ 91억/ 66억(E) / 2026.2Q 335억/ 69억/ 46억 / 2026.1Q 268억/ 35억/ 28억 / 2025.4Q 241억/ 23억/ 19억 / 2025.3Q 204억/ 10억/ 13억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/614",
-      "collected_at": "2026-10-01 14:33:04"
+      "collected_at": "2026-10-01 14:33:04",
+      "data_warning": ""
     },
     {
       "date": "2026-09-28",
@@ -28374,7 +28760,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 1,451억/ 99억/ 76억 / 2026.1Q 1,458억/ 103억/ 89억 / 2025.4Q 1,403억/ 79억/ 31억 / 2025.3Q 1,509억/ 41억/ 36억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/614",
-      "collected_at": "2026-10-01 14:33:04"
+      "collected_at": "2026-10-01 14:33:04",
+      "data_warning": ""
     },
     {
       "date": "2026-09-28",
@@ -28390,7 +28777,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 2,163억/ 166억/ 129억 / 2026.1Q 1,690억/ 115억/ 89억 / 2025.4Q 2,120억/ 97억/ 19억 / 2025.3Q 1,763억/ 98억/ 60억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/614",
-      "collected_at": "2026-10-01 14:33:04"
+      "collected_at": "2026-10-01 14:33:04",
+      "data_warning": ""
     },
     {
       "date": "2026-09-28",
@@ -28406,7 +28794,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 235억/ 24억/ 29억 / 2026.1Q 233억/ 32억/ 38억 / 2025.4Q 189억/ 5억/ 14억 / 2025.3Q 209억/ 10억/ 13억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/614",
-      "collected_at": "2026-10-01 14:33:04"
+      "collected_at": "2026-10-01 14:33:04",
+      "data_warning": ""
     },
     {
       "date": "2026-09-28",
@@ -28422,7 +28811,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 447억/ 90억/ 97억(E) / 2026.2Q 315억/ 41억/ 76억 / 2026.1Q 98억/ -20억/ 9억 / 2025.4Q 451억/ 107억/ 130억 / 2025.3Q 114억/ -20억/ -8억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/614",
-      "collected_at": "2026-10-01 14:33:04"
+      "collected_at": "2026-10-01 14:33:04",
+      "data_warning": ""
     },
     {
       "date": "2026-09-28",
@@ -28438,7 +28828,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 90억/ 3억/ 6억 / 2026.1Q 90억/ 10억/ 10억 / 2025.4Q 49억/ -23억/ -19억 / 2025.3Q 82억/ 23억/ 22억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/614",
-      "collected_at": "2026-10-01 14:33:04"
+      "collected_at": "2026-10-01 14:33:04",
+      "data_warning": ""
     },
     {
       "date": "2026-09-28",
@@ -28454,7 +28845,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 404억/ 16억/ 18억 / 2026.1Q 387억/ -15억/ -6억 / 2025.4Q 341억/ -8억/ -12억 / 2025.3Q 515억/ 7억/ 9억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/614",
-      "collected_at": "2026-10-01 14:33:04"
+      "collected_at": "2026-10-01 14:33:04",
+      "data_warning": ""
     },
     {
       "date": "2026-09-28",
@@ -28470,7 +28862,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 208억/ 46억/ 37억 / 2026.1Q 163억/ 23억/ 20억 / 2025.4Q 154억/ 22억/ 24억 / 2025.3Q 190억/ 38억/ 29억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/614",
-      "collected_at": "2026-10-01 14:33:04"
+      "collected_at": "2026-10-01 14:33:04",
+      "data_warning": ""
     },
     {
       "date": "2026-09-28",
@@ -28486,7 +28879,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 326억/ 98억/ 95억(E) / 2026.2Q 313억/ 95억/ 113억 / 2026.1Q 272억/ 77억/ 78억 / 2025.4Q 227억/ 44억/ 53억 / 2025.3Q 208억/ 54억/ 53억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/614",
-      "collected_at": "2026-10-01 14:33:04"
+      "collected_at": "2026-10-01 14:33:04",
+      "data_warning": ""
     },
     {
       "date": "2026-09-28",
@@ -28502,7 +28896,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/614",
-      "collected_at": "2026-10-01 14:33:04"
+      "collected_at": "2026-10-01 14:33:04",
+      "data_warning": ""
     },
     {
       "date": "2026-09-28",
@@ -28518,7 +28913,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/614",
-      "collected_at": "2026-10-01 14:33:04"
+      "collected_at": "2026-10-01 14:33:04",
+      "data_warning": ""
     },
     {
       "date": "2026-09-28",
@@ -28534,7 +28930,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 113,598억/ 10,939억/ 6,151억(E) / 2026.2Q 113,435억/ 9,650억/ 5,146억 / 2026.1Q 89,427억/ 12,311억/ 7,210억 / 2025.4Q 87,926억/ 3,719억/ 2,251억 / 2025.3Q 84,154억/ 2,292억/ 632억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/614",
-      "collected_at": "2026-10-01 14:33:04"
+      "collected_at": "2026-10-01 14:33:04",
+      "data_warning": ""
     },
     {
       "date": "2026-09-23",
@@ -28550,7 +28947,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 1,286억/ 172억/ 178억 / 2026.1Q 1,090억/ 107억/ 133억 / 2025.4Q 1,033억/ 54억/ 44억 / 2025.3Q 1,063억/ 105억/ 127억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/613",
-      "collected_at": "2026-09-30 13:51:33"
+      "collected_at": "2026-09-30 13:51:33",
+      "data_warning": ""
     },
     {
       "date": "2026-09-23",
@@ -28566,7 +28964,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 74억/ 5억/ 7억 / 2026.1Q -/ -78억/ -74억 / 2025.2Q -/ -76억/ -40억 / 2025.1Q -/ -76억/ -70억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/613",
-      "collected_at": "2026-09-30 13:51:33"
+      "collected_at": "2026-09-30 13:51:33",
+      "data_warning": ""
     },
     {
       "date": "2026-09-23",
@@ -28582,7 +28981,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 2,163억/ 166억/ 129억 / 2026.1Q 1,690억/ 115억/ 89억 / 2025.4Q 2,120억/ 97억/ 19억 / 2025.3Q 1,763억/ 98억/ 60억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/613",
-      "collected_at": "2026-09-30 13:51:33"
+      "collected_at": "2026-09-30 13:51:33",
+      "data_warning": ""
     },
     {
       "date": "2026-09-23",
@@ -28598,7 +28998,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 442억/ 89억/ 96억(E) / 2026.2Q 315억/ 41억/ 76억 / 2026.1Q 98억/ -20억/ 9억 / 2025.4Q 451억/ 107억/ 130억 / 2025.3Q 114억/ -20억/ -8억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/613",
-      "collected_at": "2026-09-30 13:51:33"
+      "collected_at": "2026-09-30 13:51:33",
+      "data_warning": ""
     },
     {
       "date": "2026-09-23",
@@ -28614,7 +29015,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 713억/ 54억/ 64억 / 2026.1Q 591억/ 19억/ 40억 / 2025.4Q 836억/ 209억/ 227억 / 2025.3Q 645억/ 79억/ 127억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/613",
-      "collected_at": "2026-09-30 13:51:33"
+      "collected_at": "2026-09-30 13:51:33",
+      "data_warning": ""
     },
     {
       "date": "2026-09-23",
@@ -28630,7 +29032,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 317억/ 44억/ 88억 / 2026.1Q 283억/ 14억/ 12억 / 2025.4Q 136억/ -27억/ -24억 / 2025.3Q 134억/ -9억/ -3억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/613",
-      "collected_at": "2026-09-30 13:51:33"
+      "collected_at": "2026-09-30 13:51:33",
+      "data_warning": ""
     },
     {
       "date": "2026-09-23",
@@ -28646,7 +29049,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 404억/ 16억/ 18억 / 2026.1Q 387억/ -15억/ -6억 / 2025.4Q 341억/ -8억/ -12억 / 2025.3Q 515억/ 7억/ 9억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/613",
-      "collected_at": "2026-09-30 13:51:33"
+      "collected_at": "2026-09-30 13:51:33",
+      "data_warning": ""
     },
     {
       "date": "2026-09-23",
@@ -28662,7 +29066,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/613",
-      "collected_at": "2026-09-30 13:51:33"
+      "collected_at": "2026-09-30 13:51:33",
+      "data_warning": ""
     },
     {
       "date": "2026-09-23",
@@ -28678,7 +29083,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 252억/ 48억/ 41억 / 2026.1Q 159억/ 19억/ 20억 / 2025.4Q 117억/ 13억/ 18억 / 2025.3Q 100억/ -6억/ -4억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/613",
-      "collected_at": "2026-09-30 13:51:33"
+      "collected_at": "2026-09-30 13:51:33",
+      "data_warning": ""
     },
     {
       "date": "2026-09-23",
@@ -28694,7 +29100,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/613",
-      "collected_at": "2026-09-30 13:51:33"
+      "collected_at": "2026-09-30 13:51:33",
+      "data_warning": ""
     },
     {
       "date": "2026-09-23",
@@ -28710,7 +29117,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 1,558억/ 139억/ (E) / 2026.2Q 2,088억/ 273억/ 287억 / 2026.1Q 1,485억/ 135억/ 155억 / 2025.4Q 1,551억/ 70억/ 3억 / 2025.3Q 1,514억/ 60억/ 70억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/613",
-      "collected_at": "2026-09-30 13:51:33"
+      "collected_at": "2026-09-30 13:51:33",
+      "data_warning": ""
     },
     {
       "date": "2026-09-23",
@@ -28726,7 +29134,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 112,809억/ 10,863억/ 6,109억(E) / 2026.2Q 113,435억/ 9,650억/ 5,146억 / 2026.1Q 89,427억/ 12,311억/ 7,210억 / 2025.4Q 87,926억/ 3,719억/ 2,251억 / 2025.3Q 84,154억/ 2,292억/ 632억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/613",
-      "collected_at": "2026-09-30 13:51:33"
+      "collected_at": "2026-09-30 13:51:33",
+      "data_warning": ""
     },
     {
       "date": "2026-09-22",
@@ -28742,7 +29151,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 817억/ 130억/ 128억(E) / 2026.2Q 665억/ 102억/ 141억 / 2026.1Q 554억/ 44억/ 123억 / 2025.4Q 660억/ 94억/ 54억 / 2025.3Q 695억/ 128억/ 118억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/612",
-      "collected_at": "2026-09-28 15:35:39"
+      "collected_at": "2026-09-28 15:35:39",
+      "data_warning": ""
     },
     {
       "date": "2026-09-22",
@@ -28758,7 +29168,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 252억/ 2억/ 6억(E) / 2026.2Q 90억/ -51억/ -61억 / 2026.1Q 128억/ -19억/ -14억 / 2025.4Q 403억/ 41억/ 56억 / 2025.3Q 99억/ -49억/ -50억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/612",
-      "collected_at": "2026-09-28 15:35:39"
+      "collected_at": "2026-09-28 15:35:39",
+      "data_warning": ""
     },
     {
       "date": "2026-09-22",
@@ -28774,7 +29185,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 74억/ 5억/ 7억 / 2026.1Q -/ -78억/ -74억 / 2025.2Q -/ -76억/ -40억 / 2025.1Q -/ -76억/ -70억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/612",
-      "collected_at": "2026-09-28 15:35:39"
+      "collected_at": "2026-09-28 15:35:39",
+      "data_warning": ""
     },
     {
       "date": "2026-09-22",
@@ -28790,7 +29202,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 2,163억/ 166억/ 129억 / 2026.1Q 1,690억/ 115억/ 89억 / 2025.4Q 2,120억/ 97억/ 19억 / 2025.3Q 1,763억/ 98억/ 60억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/612",
-      "collected_at": "2026-09-28 15:35:39"
+      "collected_at": "2026-09-28 15:35:39",
+      "data_warning": ""
     },
     {
       "date": "2026-09-22",
@@ -28806,7 +29219,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 2,573억/ 1억/ -50억 / 2026.1Q 2,607억/ 4억/ -44억 / 2025.4Q 2,755억/ 21억/ 43억 / 2025.3Q 3,225억/ 106억/ 57억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/612",
-      "collected_at": "2026-09-28 15:35:39"
+      "collected_at": "2026-09-28 15:35:39",
+      "data_warning": ""
     },
     {
       "date": "2026-09-22",
@@ -28822,7 +29236,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 71,808억/ 3,474억/ 2,348억(E) / 2026.2Q 72,301억/ -2,071억/ -6,001억 / 2026.1Q 66,581억/ 5,174억/ 337억 / 2025.4Q 64,961억/ 1,549억/ 183억 / 2025.3Q 60,269억/ 1,575억/ -2,781억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/612",
-      "collected_at": "2026-09-28 15:35:39"
+      "collected_at": "2026-09-28 15:35:39",
+      "data_warning": ""
     },
     {
       "date": "2026-09-21",
@@ -28838,7 +29253,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/611",
-      "collected_at": "2026-09-25 12:48:50"
+      "collected_at": "2026-09-25 12:48:50",
+      "data_warning": ""
     },
     {
       "date": "2026-09-21",
@@ -28854,7 +29270,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 2,504억/ 222억/ 255억 / 2026.1Q 2,125억/ 140억/ 260억 / 2025.4Q 1,761억/ 36억/ 39억 / 2025.3Q 1,750억/ 27억/ 65억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/611",
-      "collected_at": "2026-09-25 12:48:50"
+      "collected_at": "2026-09-25 12:48:50",
+      "data_warning": ""
     },
     {
       "date": "2026-09-21",
@@ -28870,7 +29287,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 244억/ 4억/ 24억(E) / 2026.2Q 90억/ -51억/ -61억 / 2026.1Q 128억/ -19억/ -14억 / 2025.4Q 403억/ 41억/ 56억 / 2025.3Q 99억/ -49억/ -50억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/611",
-      "collected_at": "2026-09-25 12:48:50"
+      "collected_at": "2026-09-25 12:48:50",
+      "data_warning": ""
     },
     {
       "date": "2026-09-21",
@@ -28886,7 +29304,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 74억/ 5억/ 7억 / 2026.1Q -/ -78억/ -74억 / 2025.2Q -/ -76억/ -40억 / 2025.1Q -/ -76억/ -70억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/611",
-      "collected_at": "2026-09-25 12:48:50"
+      "collected_at": "2026-09-25 12:48:50",
+      "data_warning": ""
     },
     {
       "date": "2026-09-21",
@@ -28902,7 +29321,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 25억/ -28억/ -34억 / 2026.1Q 33억/ -28억/ -28억 / 2025.4Q 87억/ -25억/ -18억 / 2025.3Q 30억/ -18억/ -19억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/611",
-      "collected_at": "2026-09-25 12:48:50"
+      "collected_at": "2026-09-25 12:48:50",
+      "data_warning": ""
     },
     {
       "date": "2026-09-21",
@@ -28918,7 +29338,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 324억/ 98억/ 95억(E) / 2026.2Q 313억/ 95억/ 113억 / 2026.1Q 272억/ 77억/ 78억 / 2025.4Q 227억/ 44억/ 53억 / 2025.3Q 208억/ 54억/ 53억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/611",
-      "collected_at": "2026-09-25 12:48:50"
+      "collected_at": "2026-09-25 12:48:50",
+      "data_warning": ""
     },
     {
       "date": "2026-09-21",
@@ -28934,7 +29355,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/611",
-      "collected_at": "2026-09-25 12:48:50"
+      "collected_at": "2026-09-25 12:48:50",
+      "data_warning": ""
     },
     {
       "date": "2026-09-18",
@@ -28950,7 +29372,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 814억/ 129억/ 127억(E) / 2026.2Q 665억/ 102억/ 141억 / 2026.1Q 554억/ 44억/ 123억 / 2025.4Q 660억/ 94억/ 54억 / 2025.3Q 695억/ 128억/ 118억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/610",
-      "collected_at": "2026-09-22 12:39:40"
+      "collected_at": "2026-09-22 12:39:40",
+      "data_warning": ""
     },
     {
       "date": "2026-09-18",
@@ -28966,7 +29389,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 74억/ 5억/ 7억 / 2026.1Q -/ -78억/ -74억 / 2025.2Q -/ -76억/ -40억 / 2025.1Q -/ -76억/ -70억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/610",
-      "collected_at": "2026-09-22 12:39:40"
+      "collected_at": "2026-09-22 12:39:40",
+      "data_warning": ""
     },
     {
       "date": "2026-09-18",
@@ -28982,7 +29406,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 263억/ 36억/ 40억 / 2026.1Q 252억/ 8억/ 8억 / 2025.4Q 304억/ 32억/ -3억 / 2025.3Q 241억/ 15억/ 10억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/610",
-      "collected_at": "2026-09-22 12:39:40"
+      "collected_at": "2026-09-22 12:39:40",
+      "data_warning": ""
     },
     {
       "date": "2026-09-18",
@@ -28998,7 +29423,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 324억/ 98억/ 95억(E) / 2026.2Q 313억/ 95억/ 113억 / 2026.1Q 272억/ 77억/ 78억 / 2025.4Q 227억/ 44억/ 53억 / 2025.3Q 208억/ 54억/ 53억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/610",
-      "collected_at": "2026-09-22 12:39:40"
+      "collected_at": "2026-09-22 12:39:40",
+      "data_warning": ""
     },
     {
       "date": "2026-09-18",
@@ -29014,7 +29440,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 499억/ 59억/ 49억(E) / 2026.2Q 486억/ 63억/ 49억 / 2026.1Q 356억/ 18억/ 36억 / 2025.4Q 337억/ 33억/ 17억 / 2025.3Q 375억/ 58억/ 125억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/610",
-      "collected_at": "2026-09-22 12:39:40"
+      "collected_at": "2026-09-22 12:39:40",
+      "data_warning": ""
     },
     {
       "date": "2026-09-18",
@@ -29030,7 +29457,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/610",
-      "collected_at": "2026-09-22 12:39:40"
+      "collected_at": "2026-09-22 12:39:40",
+      "data_warning": ""
     },
     {
       "date": "2026-09-18",
@@ -29046,7 +29474,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 335억/ 34억/ 35억(E) / 2026.2Q 365억/ 25억/ 26억 / 2026.1Q 368억/ 36억/ 59억 / 2025.4Q 291억/ -29억/ -68억 / 2025.3Q 293억/ 10억/ 25억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/610",
-      "collected_at": "2026-09-22 12:39:40"
+      "collected_at": "2026-09-22 12:39:40",
+      "data_warning": ""
     },
     {
       "date": "2026-09-18",
@@ -29062,7 +29491,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 8,694억/ 361억/ 229억 / 2026.1Q 7,636억/ 278억/ 197억 / 2025.4Q 6,137억/ 79억/ 31억 / 2025.3Q 6,494억/ 261억/ 187억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/610",
-      "collected_at": "2026-09-22 12:39:40"
+      "collected_at": "2026-09-22 12:39:40",
+      "data_warning": ""
     },
     {
       "date": "2026-09-17",
@@ -29078,7 +29508,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/609",
-      "collected_at": "2026-09-21 14:17:23"
+      "collected_at": "2026-09-21 14:17:23",
+      "data_warning": ""
     },
     {
       "date": "2026-09-17",
@@ -29094,7 +29525,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/609",
-      "collected_at": "2026-09-21 14:17:23"
+      "collected_at": "2026-09-21 14:17:23",
+      "data_warning": ""
     },
     {
       "date": "2026-09-17",
@@ -29110,7 +29542,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 1,451억/ 99억/ 76억 / 2026.1Q 1,458억/ 103억/ 89억 / 2025.4Q 1,403억/ 79억/ 31억 / 2025.3Q 1,509억/ 41억/ 36억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/609",
-      "collected_at": "2026-09-21 14:17:23"
+      "collected_at": "2026-09-21 14:17:23",
+      "data_warning": ""
     },
     {
       "date": "2026-09-17",
@@ -29126,7 +29559,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/609",
-      "collected_at": "2026-09-21 14:17:23"
+      "collected_at": "2026-09-21 14:17:23",
+      "data_warning": ""
     },
     {
       "date": "2026-09-17",
@@ -29142,7 +29576,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/609",
-      "collected_at": "2026-09-21 14:17:23"
+      "collected_at": "2026-09-21 14:17:23",
+      "data_warning": ""
     },
     {
       "date": "2026-09-17",
@@ -29158,7 +29593,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 1,634억/ -9억/ -106억 / 2026.1Q 1,670억/ -46억/ -107억 / 2025.4Q 1,518억/ -33억/ -47억 / 2025.3Q 1,759억/ -50억/ -41억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/609",
-      "collected_at": "2026-09-21 14:17:23"
+      "collected_at": "2026-09-21 14:17:23",
+      "data_warning": ""
     },
     {
       "date": "2026-09-17",
@@ -29174,7 +29610,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 2,665억/ 538억/ 410억 / 2026.1Q 2,432억/ 515억/ 398억 / 2025.4Q 2,576억/ 380억/ 354억 / 2025.3Q 2,441억/ 472억/ 405억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/609",
-      "collected_at": "2026-09-21 14:17:23"
+      "collected_at": "2026-09-21 14:17:23",
+      "data_warning": ""
     },
     {
       "date": "2026-09-16",
@@ -29190,7 +29627,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 14,269억/ 2,625억/ 1,872억(E) / 2026.2Q 14,422억/ 2,532억/ 1,783억 / 2026.1Q 13,297억/ 2,509억/ 1,820억 / 2025.4Q 12,754억/ 1,816억/ 1,472억 / 2025.3Q 12,544억/ 2,431억/ 1,760억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/608",
-      "collected_at": "2026-09-18 12:16:00"
+      "collected_at": "2026-09-18 12:16:00",
+      "data_warning": ""
     },
     {
       "date": "2026-09-16",
@@ -29206,7 +29644,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 235억/ 29억/ (E) / 2026.2Q 320억/ 111억/ 89억 / 2026.1Q 183억/ 13억/ 15억 / 2025.4Q 212억/ 13억/ 8억 / 2025.3Q 224억/ 35억/ 36억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/608",
-      "collected_at": "2026-09-18 12:16:00"
+      "collected_at": "2026-09-18 12:16:00",
+      "data_warning": ""
     },
     {
       "date": "2026-09-16",
@@ -29222,7 +29661,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/608",
-      "collected_at": "2026-09-18 12:16:00"
+      "collected_at": "2026-09-18 12:16:00",
+      "data_warning": ""
     },
     {
       "date": "2026-09-15",
@@ -29238,7 +29678,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/607",
-      "collected_at": "2026-09-17 12:37:45"
+      "collected_at": "2026-09-17 12:37:45",
+      "data_warning": ""
     },
     {
       "date": "2026-09-15",
@@ -29254,7 +29695,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 255억/ 49억/ 254억 / 2026.1Q 321억/ 95억/ 134억 / 2025.4Q 300억/ 116억/ 125억 / 2025.3Q 221억/ -15억/ 143억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/607",
-      "collected_at": "2026-09-17 12:37:45"
+      "collected_at": "2026-09-17 12:37:45",
+      "data_warning": ""
     },
     {
       "date": "2026-09-15",
@@ -29270,7 +29712,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 1,119억/ 50억/ 55억 / 2026.1Q 1,238억/ 51억/ 42억 / 2025.4Q 1,275억/ 51억/ 66억 / 2025.3Q 1,309억/ 52억/ 49억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/607",
-      "collected_at": "2026-09-17 12:37:45"
+      "collected_at": "2026-09-17 12:37:45",
+      "data_warning": ""
     },
     {
       "date": "2026-09-15",
@@ -29286,7 +29729,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/607",
-      "collected_at": "2026-09-17 12:37:45"
+      "collected_at": "2026-09-17 12:37:45",
+      "data_warning": ""
     },
     {
       "date": "2026-09-14",
@@ -29302,7 +29746,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/606",
-      "collected_at": "2026-09-16 12:38:24"
+      "collected_at": "2026-09-16 12:38:24",
+      "data_warning": ""
     },
     {
       "date": "2026-09-14",
@@ -29318,7 +29763,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 644억/ 55억/ 20억 / 2026.1Q 583억/ 34억/ 63억 / 2025.4Q 647억/ 64억/ 8억 / 2025.3Q 528억/ 36억/ 31억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/606",
-      "collected_at": "2026-09-16 12:38:24"
+      "collected_at": "2026-09-16 12:38:24",
+      "data_warning": ""
     },
     {
       "date": "2026-09-14",
@@ -29334,7 +29780,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 255억/ 49억/ 254억 / 2026.1Q 321억/ 95억/ 134억 / 2025.4Q 300억/ 116억/ 125억 / 2025.3Q 221억/ -15억/ 143억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/606",
-      "collected_at": "2026-09-16 12:38:24"
+      "collected_at": "2026-09-16 12:38:24",
+      "data_warning": ""
     },
     {
       "date": "2026-09-14",
@@ -29350,7 +29797,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/606",
-      "collected_at": "2026-09-16 12:38:24"
+      "collected_at": "2026-09-16 12:38:24",
+      "data_warning": ""
     },
     {
       "date": "2026-09-14",
@@ -29366,7 +29814,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 25억/ -28억/ -34억 / 2026.1Q 33억/ -28억/ -28억 / 2025.4Q 87억/ -25억/ -18억 / 2025.3Q 30억/ -18억/ -19억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/606",
-      "collected_at": "2026-09-16 12:38:24"
+      "collected_at": "2026-09-16 12:38:24",
+      "data_warning": ""
     },
     {
       "date": "2026-09-14",
@@ -29382,7 +29831,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 314억/ 95억/ 92억(E) / 2026.2Q 313억/ 95억/ 113억 / 2026.1Q 272억/ 77억/ 78억 / 2025.4Q 227억/ 44억/ 53억 / 2025.3Q 208억/ 54억/ 53억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/606",
-      "collected_at": "2026-09-16 12:38:24"
+      "collected_at": "2026-09-16 12:38:24",
+      "data_warning": ""
     },
     {
       "date": "2026-09-14",
@@ -29398,7 +29848,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 476억/ 62억/ 61억 / 2026.1Q 419억/ 6억/ 9억 / 2025.4Q 431억/ -35억/ -22억 / 2025.3Q 432억/ 9억/ 13억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/606",
-      "collected_at": "2026-09-16 12:38:24"
+      "collected_at": "2026-09-16 12:38:24",
+      "data_warning": ""
     },
     {
       "date": "2026-09-14",
@@ -29414,7 +29865,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/606",
-      "collected_at": "2026-09-16 12:38:24"
+      "collected_at": "2026-09-16 12:38:24",
+      "data_warning": ""
     },
     {
       "date": "2026-09-11",
@@ -29430,7 +29882,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/605",
-      "collected_at": "2026-09-15 12:43:31"
+      "collected_at": "2026-09-15 12:43:31",
+      "data_warning": ""
     },
     {
       "date": "2026-09-11",
@@ -29446,7 +29899,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/605",
-      "collected_at": "2026-09-15 12:43:31"
+      "collected_at": "2026-09-15 12:43:31",
+      "data_warning": ""
     },
     {
       "date": "2026-09-11",
@@ -29462,7 +29916,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/605",
-      "collected_at": "2026-09-15 12:43:31"
+      "collected_at": "2026-09-15 12:43:31",
+      "data_warning": ""
     },
     {
       "date": "2026-09-11",
@@ -29478,7 +29933,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/605",
-      "collected_at": "2026-09-15 12:43:31"
+      "collected_at": "2026-09-15 12:43:31",
+      "data_warning": ""
     },
     {
       "date": "2026-09-11",
@@ -29494,7 +29950,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/605",
-      "collected_at": "2026-09-15 12:43:31"
+      "collected_at": "2026-09-15 12:43:31",
+      "data_warning": ""
     },
     {
       "date": "2026-09-11",
@@ -29510,7 +29967,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/605",
-      "collected_at": "2026-09-15 12:43:31"
+      "collected_at": "2026-09-15 12:43:31",
+      "data_warning": ""
     },
     {
       "date": "2026-09-11",
@@ -29526,7 +29984,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/605",
-      "collected_at": "2026-09-15 12:43:31"
+      "collected_at": "2026-09-15 12:43:31",
+      "data_warning": ""
     },
     {
       "date": "2026-09-11",
@@ -29542,7 +30001,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/605",
-      "collected_at": "2026-09-15 12:43:31"
+      "collected_at": "2026-09-15 12:43:31",
+      "data_warning": ""
     },
     {
       "date": "2026-09-10",
@@ -29558,7 +30018,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/604",
-      "collected_at": "2026-09-14 14:11:24"
+      "collected_at": "2026-09-14 14:11:24",
+      "data_warning": ""
     },
     {
       "date": "2026-09-10",
@@ -29574,7 +30035,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/604",
-      "collected_at": "2026-09-14 14:11:24"
+      "collected_at": "2026-09-14 14:11:24",
+      "data_warning": ""
     },
     {
       "date": "2026-09-10",
@@ -29590,7 +30052,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/604",
-      "collected_at": "2026-09-14 14:11:24"
+      "collected_at": "2026-09-14 14:11:24",
+      "data_warning": ""
     },
     {
       "date": "2026-09-10",
@@ -29606,7 +30069,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/604",
-      "collected_at": "2026-09-14 14:11:24"
+      "collected_at": "2026-09-14 14:11:24",
+      "data_warning": ""
     },
     {
       "date": "2026-09-10",
@@ -29622,7 +30086,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/604",
-      "collected_at": "2026-09-14 14:11:24"
+      "collected_at": "2026-09-14 14:11:24",
+      "data_warning": ""
     },
     {
       "date": "2026-09-09",
@@ -29638,7 +30103,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 644억/ 55억/ 20억 / 2026.1Q 583억/ 34억/ 63억 / 2025.4Q 647억/ 64억/ 8억 / 2025.3Q 528억/ 36억/ 36억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/603",
-      "collected_at": "2026-09-11 12:14:24"
+      "collected_at": "2026-09-11 12:14:24",
+      "data_warning": ""
     },
     {
       "date": "2026-09-09",
@@ -29654,7 +30120,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 90억/ 3억/ 6억 / 2026.1Q 90억/ 10억/ 10억 / 2025.4Q 49억/ -23억/ -19억 / 2025.3Q 82억/ 23억/ 23억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/603",
-      "collected_at": "2026-09-11 12:14:24"
+      "collected_at": "2026-09-11 12:14:24",
+      "data_warning": ""
     },
     {
       "date": "2026-09-09",
@@ -29670,7 +30137,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 1,009억/ 7억/ -4억 / 2026.1Q 949억/ 5억/ 5억 / 2025.4Q 805억/ 9억/ 6억 / 2025.3Q 853억/ 2억/ 2억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/603",
-      "collected_at": "2026-09-11 12:14:24"
+      "collected_at": "2026-09-11 12:14:24",
+      "data_warning": ""
     },
     {
       "date": "2026-09-09",
@@ -29686,7 +30154,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 520억/ 12억/ 15억 / 2026.1Q 424억/ 0억/ 19억 / 2025.4Q 424억/ 3억/ 26억 / 2025.3Q 398억/ 1억/ 1억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/603",
-      "collected_at": "2026-09-11 12:14:24"
+      "collected_at": "2026-09-11 12:14:24",
+      "data_warning": ""
     },
     {
       "date": "2026-09-09",
@@ -29702,7 +30171,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 257,697억/ 16,963억/ 10,862억(E) / 2026.2Q 291,572억/ 34,873억/ 735억 / 2026.1Q 242,121억/ 21,622억/ 8,961억 / 2025.4Q 193,097억/ 3,374억/ -41,844억 / 2025.3Q 205,332억/ 5,735억/ 5,735억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/603",
-      "collected_at": "2026-09-11 12:14:24"
+      "collected_at": "2026-09-11 12:14:24",
+      "data_warning": ""
     },
     {
       "date": "2026-09-09",
@@ -29718,7 +30188,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 114,318억/ 10,513억/ 6,084억(E) / 2026.2Q 113,435억/ 9,650억/ 5,146억 / 2026.1Q 89,427억/ 12,311억/ 7,210억 / 2025.4Q 87,926억/ 3,719억/ 2,251억 / 2025.3Q 84,154억/ 2,292억/ 2,292억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/603",
-      "collected_at": "2026-09-11 12:14:24"
+      "collected_at": "2026-09-11 12:14:24",
+      "data_warning": ""
     },
     {
       "date": "2026-09-09",
@@ -29734,7 +30205,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 113,304억/ 10,566억/ 6,151억(E) / 2026.2Q 113,435억/ 9,650억/ 5,146억 / 2026.1Q 89,427억/ 12,311억/ 7,210억 / 2025.4Q 87,926억/ 3,719억/ 2,251억 / 2025.3Q 84,154억/ 2,292억/ 2,292억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/603",
-      "collected_at": "2026-09-11 12:14:24"
+      "collected_at": "2026-09-11 12:14:24",
+      "data_warning": ""
     },
     {
       "date": "2026-09-08",
@@ -29750,7 +30222,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 3,679억/ 591억/ 437억 / 2026.1Q 3,756억/ 336억/ 423억 / 2025.4Q 2,857억/ 377억/ 331억 / 2025.3Q 3,621억/ 393억/ 393억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/602",
-      "collected_at": "2026-09-10 12:15:37"
+      "collected_at": "2026-09-10 12:15:37",
+      "data_warning": ""
     },
     {
       "date": "2026-09-08",
@@ -29766,7 +30239,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 167억/ 16억/ 5억 / 2026.1Q 119억/ 3억/ 7억 / 2025.4Q 119억/ -2억/ -43억 / 2025.3Q 125억/ 1억/ 1억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/602",
-      "collected_at": "2026-09-10 12:15:37"
+      "collected_at": "2026-09-10 12:15:37",
+      "data_warning": ""
     },
     {
       "date": "2026-09-08",
@@ -29782,7 +30256,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 1,009억/ 7억/ -4억 / 2026.1Q 949억/ 5억/ 5억 / 2025.4Q 805억/ 9억/ 6억 / 2025.3Q 853억/ 2억/ 2억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/602",
-      "collected_at": "2026-09-10 12:15:37"
+      "collected_at": "2026-09-10 12:15:37",
+      "data_warning": ""
     },
     {
       "date": "2026-09-08",
@@ -29798,7 +30273,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 2,342억/ 58억/ 73억 / 2026.1Q 2,623억/ 71억/ 90억 / 2025.4Q 3,708억/ 69억/ 113억 / 2025.3Q 1,353억/ 19억/ 19억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/602",
-      "collected_at": "2026-09-10 12:15:37"
+      "collected_at": "2026-09-10 12:15:37",
+      "data_warning": ""
     },
     {
       "date": "2026-09-08",
@@ -29814,7 +30290,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 9억/ -26억/ -30억 / 2026.1Q 6억/ -18억/ -24억 / 2025.4Q 18억/ -19억/ -43억 / 2025.3Q 12억/ -28억/ -28억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/602",
-      "collected_at": "2026-09-10 12:15:37"
+      "collected_at": "2026-09-10 12:15:37",
+      "data_warning": ""
     },
     {
       "date": "2026-09-08",
@@ -29830,7 +30307,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 520억/ 12억/ 15억 / 2026.1Q 424억/ 0억/ 19억 / 2025.4Q 424억/ 3억/ 26억 / 2025.3Q 398억/ 1억/ 1억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/602",
-      "collected_at": "2026-09-10 12:15:37"
+      "collected_at": "2026-09-10 12:15:37",
+      "data_warning": ""
     },
     {
       "date": "2026-09-08",
@@ -29846,7 +30324,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 111,277억/ 10,555억/ 6,194억(E) / 2026.2Q 113,435억/ 9,650억/ 5,146억 / 2026.1Q 89,427억/ 12,311억/ 7,210억 / 2025.4Q 87,926억/ 3,719억/ 2,251억 / 2025.3Q 84,154억/ 2,292억/ 2,292억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/602",
-      "collected_at": "2026-09-10 12:15:37"
+      "collected_at": "2026-09-10 12:15:37",
+      "data_warning": ""
     },
     {
       "date": "2026-09-08",
@@ -29862,7 +30341,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/602",
-      "collected_at": "2026-09-10 12:15:37"
+      "collected_at": "2026-09-10 12:15:37",
+      "data_warning": ""
     },
     {
       "date": "2026-09-07",
@@ -29878,7 +30358,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 55억/ -2억/ 6억 / 2026.1Q 50억/ 0억/ -10억 / 2025.4Q 50억/ 1억/ -3억 / 2025.3Q 54억/ 0억/ 0억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/601",
-      "collected_at": "2026-09-09 12:22:24"
+      "collected_at": "2026-09-09 12:22:24",
+      "data_warning": ""
     },
     {
       "date": "2026-09-07",
@@ -29894,7 +30375,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/601",
-      "collected_at": "2026-09-09 12:22:24"
+      "collected_at": "2026-09-09 12:22:24",
+      "data_warning": ""
     },
     {
       "date": "2026-09-07",
@@ -29910,7 +30392,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/601",
-      "collected_at": "2026-09-09 12:22:24"
+      "collected_at": "2026-09-09 12:22:24",
+      "data_warning": ""
     },
     {
       "date": "2026-09-07",
@@ -29926,7 +30409,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 782억/ 23억/ 19억 / 2026.1Q 692억/ 35억/ 32억 / 2025.4Q 649억/ 28억/ 28억 / 2025.3Q 642억/ 33억/ 33억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/601",
-      "collected_at": "2026-09-09 12:22:24"
+      "collected_at": "2026-09-09 12:22:24",
+      "data_warning": ""
     },
     {
       "date": "2026-09-07",
@@ -29942,7 +30426,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 9억/ -26억/ -30억 / 2026.1Q 6억/ -18억/ -24억 / 2025.4Q 18억/ -19억/ -43억 / 2025.3Q 12억/ -28억/ -28억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/601",
-      "collected_at": "2026-09-09 12:22:24"
+      "collected_at": "2026-09-09 12:22:24",
+      "data_warning": ""
     },
     {
       "date": "2026-09-07",
@@ -29958,7 +30443,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/601",
-      "collected_at": "2026-09-09 12:22:24"
+      "collected_at": "2026-09-09 12:22:24",
+      "data_warning": ""
     },
     {
       "date": "2026-09-07",
@@ -29974,7 +30460,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/601",
-      "collected_at": "2026-09-09 12:22:24"
+      "collected_at": "2026-09-09 12:22:24",
+      "data_warning": ""
     },
     {
       "date": "2026-09-03",
@@ -29990,7 +30477,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/600",
-      "collected_at": "2026-09-08 12:10:21"
+      "collected_at": "2026-09-08 12:10:21",
+      "data_warning": ""
     },
     {
       "date": "2026-09-03",
@@ -30006,7 +30494,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q -/ 16,761억/ 12,690억(E) / 2026.2Q 272,590억/ 15,944억/ 12,061억 / 2026.1Q 290,048억/ 16,536억/ 12,307억 / 2025.4Q 171,488억/ 8,904억/ 5,776억 / 2025.3Q 108,930억/ 14,782억/ 14,782억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/600",
-      "collected_at": "2026-09-08 12:10:21"
+      "collected_at": "2026-09-08 12:10:21",
+      "data_warning": ""
     },
     {
       "date": "2026-09-03",
@@ -30022,7 +30511,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 17,737억/ 2,912억/ 2,146억 / 2025.4Q 16,535억/ 556억/ 395억 / 2025.3Q 14,631억/ 1,539억/ 809억 / 2025.2Q 19,807억/ 1,379억/ 1,379억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/600",
-      "collected_at": "2026-09-08 12:10:21"
+      "collected_at": "2026-09-08 12:10:21",
+      "data_warning": ""
     },
     {
       "date": "2026-09-03",
@@ -30038,7 +30528,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q -/ 22,317억/ 16,424억(E) / 2026.2Q 150,287억/ 24,763억/ 18,467억 / 2026.1Q 148,145억/ 21,545억/ 16,491억 / 2025.4Q 158,271억/ 11,103억/ 5,380억 / 2025.3Q 95,148억/ 19,546억/ 19,546억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/600",
-      "collected_at": "2026-09-08 12:10:21"
+      "collected_at": "2026-09-08 12:10:21",
+      "data_warning": ""
     },
     {
       "date": "2026-09-03",
@@ -30054,7 +30545,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/600",
-      "collected_at": "2026-09-08 12:10:21"
+      "collected_at": "2026-09-08 12:10:21",
+      "data_warning": ""
     },
     {
       "date": "2026-09-03",
@@ -30070,7 +30562,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q -/ 5,326억/ 3,989억(E) / 2026.1Q 71,054억/ 4,130억/ 2,396억 / 2025.4Q 55,760억/ 5,244억/ 3,788억 / 2025.3Q 51,727억/ 4,413억/ 3,281억 / 2025.2Q 66,791억/ 7,985억/ 7,985억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/600",
-      "collected_at": "2026-09-08 12:10:21"
+      "collected_at": "2026-09-08 12:10:21",
+      "data_warning": ""
     },
     {
       "date": "2026-09-03",
@@ -30086,7 +30579,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 25,751억/ 1,084억/ 861억(E) / 2026.2Q 24,268억/ 849억/ 568억 / 2026.1Q 21,204억/ 381억/ 293억 / 2025.4Q 22,924억/ 643억/ 498억 / 2025.3Q 24,622억/ 976억/ 976억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/600",
-      "collected_at": "2026-09-08 12:10:21"
+      "collected_at": "2026-09-08 12:10:21",
+      "data_warning": ""
     },
     {
       "date": "2026-09-02",
@@ -30102,7 +30596,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/599",
-      "collected_at": "2026-09-07 13:32:27"
+      "collected_at": "2026-09-07 13:32:27",
+      "data_warning": ""
     },
     {
       "date": "2026-09-02",
@@ -30118,7 +30613,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/599",
-      "collected_at": "2026-09-07 13:32:27"
+      "collected_at": "2026-09-07 13:32:27",
+      "data_warning": ""
     },
     {
       "date": "2026-09-02",
@@ -30134,7 +30630,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 1,056억/ 71억/ 747억 / 2026.1Q 1,022억/ 155억/ 136억 / 2025.4Q 1,018억/ 97억/ 29억 / 2025.3Q 1,159억/ 78억/ 78억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/599",
-      "collected_at": "2026-09-07 13:32:27"
+      "collected_at": "2026-09-07 13:32:27",
+      "data_warning": ""
     },
     {
       "date": "2026-09-02",
@@ -30150,7 +30647,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 215억/ 36억/ 36억 / 2026.1Q 214억/ 29억/ 27억 / 2025.4Q 211억/ 14억/ 20억 / 2025.3Q 206억/ 27억/ 27억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/599",
-      "collected_at": "2026-09-07 13:32:27"
+      "collected_at": "2026-09-07 13:32:27",
+      "data_warning": ""
     },
     {
       "date": "2026-09-01",
@@ -30166,7 +30664,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 47,161억/ 3,245억/ 2,364억 / 2025.4Q 43,065억/ -1,279억/ -1,145억 / 2025.3Q 45,218억/ 7,077억/ 6,298억 / 2025.2Q 50,016억/ 3,975억/ 3,975억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/598",
-      "collected_at": "2026-09-04 12:09:43"
+      "collected_at": "2026-09-04 12:09:43",
+      "data_warning": ""
     },
     {
       "date": "2026-09-01",
@@ -30182,7 +30681,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 155억/ 37억/ 32억 / 2026.1Q 119억/ -1억/ -1억 / 2025.4Q 142억/ 13억/ -39억 / 2025.3Q 139억/ 17억/ 17억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/598",
-      "collected_at": "2026-09-04 12:09:43"
+      "collected_at": "2026-09-04 12:09:43",
+      "data_warning": ""
     },
     {
       "date": "2026-09-01",
@@ -30198,7 +30698,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 644억/ 55억/ 20억 / 2026.1Q 583억/ 34억/ 63억 / 2025.4Q 647억/ 64억/ 8억 / 2025.3Q 528억/ 36억/ 36억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/598",
-      "collected_at": "2026-09-04 12:09:43"
+      "collected_at": "2026-09-04 12:09:43",
+      "data_warning": ""
     },
     {
       "date": "2026-09-01",
@@ -30214,7 +30715,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 4,353억/ 884억/ 653억(E) / 2026.2Q 4,026억/ 830억/ 723억 / 2026.1Q 3,466억/ 645억/ 543억 / 2025.4Q 3,059억/ 424억/ 358억 / 2025.3Q 2,994억/ 631억/ 631억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/598",
-      "collected_at": "2026-09-04 12:09:43"
+      "collected_at": "2026-09-04 12:09:43",
+      "data_warning": ""
     },
     {
       "date": "2026-09-01",
@@ -30230,7 +30732,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q -/ 22,824억/ 16,916억(E) / 2026.1Q 148,145억/ 21,545억/ 16,491억 / 2025.4Q 158,271억/ 11,103억/ 5,380억 / 2025.3Q 95,148억/ 19,546억/ 14,522억 / 2025.2Q 232,240억/ 20,143억/ 20,143억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/598",
-      "collected_at": "2026-09-04 12:09:43"
+      "collected_at": "2026-09-04 12:09:43",
+      "data_warning": ""
     },
     {
       "date": "2026-09-01",
@@ -30246,7 +30749,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/598",
-      "collected_at": "2026-09-04 12:09:43"
+      "collected_at": "2026-09-04 12:09:43",
+      "data_warning": ""
     },
     {
       "date": "2026-09-01",
@@ -30262,7 +30766,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 7,839억/ 928억/ 357억(E) / 2026.2Q 7,658억/ 846억/ 183억 / 2026.1Q 7,309억/ 836억/ 303억 / 2025.4Q 7,264억/ 793억/ 281억 / 2025.3Q 7,580억/ 890억/ 890억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/598",
-      "collected_at": "2026-09-04 12:09:43"
+      "collected_at": "2026-09-04 12:09:43",
+      "data_warning": ""
     },
     {
       "date": "2026-09-01",
@@ -30278,7 +30783,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 2,623억/ 71억/ 90억 / 2025.4Q 3,708억/ 69억/ 113억 / 2025.3Q 1,353억/ 19억/ 27억 / 2025.2Q 1,288억/ 22억/ 22억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/598",
-      "collected_at": "2026-09-04 12:09:43"
+      "collected_at": "2026-09-04 12:09:43",
+      "data_warning": ""
     },
     {
       "date": "2026-09-01",
@@ -30294,7 +30800,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 9억/ -26억/ -30억 / 2026.1Q 6억/ -18억/ -24억 / 2025.4Q 18억/ -19억/ -43억 / 2025.3Q 12억/ -28억/ -28억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/598",
-      "collected_at": "2026-09-04 12:09:43"
+      "collected_at": "2026-09-04 12:09:43",
+      "data_warning": ""
     },
     {
       "date": "2026-09-01",
@@ -30310,7 +30817,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 3,769억/ 246억/ -(E) / 2026.2Q 3,162억/ 213억/ 195억 / 2026.1Q 2,857억/ 149억/ 151억 / 2025.4Q 2,842억/ 123억/ 87억 / 2025.3Q 2,864억/ 178억/ 178억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/598",
-      "collected_at": "2026-09-04 12:09:43"
+      "collected_at": "2026-09-04 12:09:43",
+      "data_warning": ""
     },
     {
       "date": "2026-09-01",
@@ -30326,7 +30834,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 1,093억/ 122억/ 87억 / 2026.1Q 1,049억/ 110억/ 80억 / 2025.4Q 1,156억/ 63억/ 85억 / 2025.3Q 642억/ 55억/ 55억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/598",
-      "collected_at": "2026-09-04 12:09:43"
+      "collected_at": "2026-09-04 12:09:43",
+      "data_warning": ""
     },
     {
       "date": "2026-08-31",
@@ -30342,7 +30851,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/597",
-      "collected_at": "2026-09-02 12:08:37"
+      "collected_at": "2026-09-02 12:08:37",
+      "data_warning": ""
     },
     {
       "date": "2026-08-31",
@@ -30358,7 +30868,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 55억/ -2억/ 6억 / 2026.1Q 50억/ 0억/ -10억 / 2025.4Q 50억/ 1억/ -3억 / 2025.3Q 54억/ 0억/ 0억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/597",
-      "collected_at": "2026-09-02 12:08:37"
+      "collected_at": "2026-09-02 12:08:37",
+      "data_warning": ""
     },
     {
       "date": "2026-08-31",
@@ -30374,7 +30885,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 155억/ 37억/ 32억 / 2026.1Q 119억/ -1억/ -1억 / 2025.4Q 142억/ 13억/ -39억 / 2025.3Q 139억/ 17억/ 17억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/597",
-      "collected_at": "2026-09-02 12:08:37"
+      "collected_at": "2026-09-02 12:08:37",
+      "data_warning": ""
     },
     {
       "date": "2026-08-31",
@@ -30390,7 +30902,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 644억/ 55억/ 20억 / 2026.1Q 583억/ 34억/ 63억 / 2025.4Q 647억/ 64억/ 8억 / 2025.3Q 528억/ 36억/ 36억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/597",
-      "collected_at": "2026-09-02 12:08:37"
+      "collected_at": "2026-09-02 12:08:37",
+      "data_warning": ""
     },
     {
       "date": "2026-08-31",
@@ -30406,7 +30919,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/597",
-      "collected_at": "2026-09-02 12:08:37"
+      "collected_at": "2026-09-02 12:08:37",
+      "data_warning": ""
     },
     {
       "date": "2026-08-31",
@@ -30422,7 +30936,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 7,647억/ 1,954억/ 1,583억(E) / 2026.2Q 7,675억/ 1,906억/ 1,415억 / 2026.1Q 5,934억/ 1,523억/ 1,173억 / 2025.4Q 5,476억/ 1,303억/ 988억 / 2025.3Q 3,859억/ 961억/ 961억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/597",
-      "collected_at": "2026-09-02 12:08:37"
+      "collected_at": "2026-09-02 12:08:37",
+      "data_warning": ""
     },
     {
       "date": "2026-08-31",
@@ -30438,7 +30953,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 35억/ 2억/ 3억 / 2026.1Q 31억/ 4억/ 12억 / 2025.4Q 30억/ 5억/ 6억 / 2025.3Q 30억/ 5억/ 5억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/597",
-      "collected_at": "2026-09-02 12:08:37"
+      "collected_at": "2026-09-02 12:08:37",
+      "data_warning": ""
     },
     {
       "date": "2026-08-31",
@@ -30454,7 +30970,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 61억/ -17억/ -17억 / 2026.1Q 157억/ -6억/ -7억 / 2025.4Q 86억/ -10억/ -22억 / 2025.3Q 84억/ -10억/ -10억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/597",
-      "collected_at": "2026-09-02 12:08:37"
+      "collected_at": "2026-09-02 12:08:37",
+      "data_warning": ""
     },
     {
       "date": "2026-08-31",
@@ -30470,7 +30987,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 79억/ -10억/ -8억 / 2026.1Q 108억/ 0억/ 27억 / 2025.4Q 116억/ 1억/ -22억 / 2025.3Q 114억/ -4억/ -4억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/597",
-      "collected_at": "2026-09-02 12:08:37"
+      "collected_at": "2026-09-02 12:08:37",
+      "data_warning": ""
     },
     {
       "date": "2026-08-31",
@@ -30486,7 +31004,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 2,450억/ 230억/ 612억 / 2026.1Q 1,977억/ 54억/ 105억 / 2025.4Q 1,602억/ -46억/ 95억 / 2025.3Q 2,142억/ 119억/ 119억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/597",
-      "collected_at": "2026-09-02 12:08:37"
+      "collected_at": "2026-09-02 12:08:37",
+      "data_warning": ""
     },
     {
       "date": "2026-08-28",
@@ -30502,7 +31021,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 47,161억/ 3,245억/ 2,364억 / 2025.4Q 43,065억/ -1,279억/ -1,145억 / 2025.3Q 45,218억/ 7,077억/ 6,298억 / 2025.2Q 50,016억/ 3,975억/ 3,975억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/596",
-      "collected_at": "2026-09-01 12:36:38"
+      "collected_at": "2026-09-01 12:36:38",
+      "data_warning": ""
     },
     {
       "date": "2026-08-28",
@@ -30518,7 +31038,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/596",
-      "collected_at": "2026-09-01 12:36:38"
+      "collected_at": "2026-09-01 12:36:38",
+      "data_warning": ""
     },
     {
       "date": "2026-08-28",
@@ -30534,7 +31055,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 8,298억/ 924억/ 706억(E) / 2026.2Q 8,613억/ 1,103억/ 706억 / 2026.1Q 7,280억/ 789억/ 600억 / 2025.4Q 6,555억/ 478억/ 609억 / 2025.3Q 6,830억/ 583억/ 583억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/596",
-      "collected_at": "2026-09-01 12:36:38"
+      "collected_at": "2026-09-01 12:36:38",
+      "data_warning": ""
     },
     {
       "date": "2026-08-28",
@@ -30550,7 +31072,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 55억/ -2억/ 6억 / 2026.1Q 50억/ 0억/ -10억 / 2025.4Q 50억/ 1억/ -3억 / 2025.3Q 54억/ 0억/ 0억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/596",
-      "collected_at": "2026-09-01 12:36:38"
+      "collected_at": "2026-09-01 12:36:38",
+      "data_warning": ""
     },
     {
       "date": "2026-08-28",
@@ -30566,7 +31089,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 2,243억/ 335억/ -(E) / 2026.2Q 2,261억/ 321억/ 203억 / 2026.1Q 1,851억/ 219억/ 196억 / 2025.4Q 1,785억/ 210억/ 155억 / 2025.3Q 1,824억/ 272억/ 272억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/596",
-      "collected_at": "2026-09-01 12:36:38"
+      "collected_at": "2026-09-01 12:36:38",
+      "data_warning": ""
     },
     {
       "date": "2026-08-28",
@@ -30582,7 +31106,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 7,699억/ 685억/ 311억(E) / 2026.2Q 7,949억/ 737억/ 500억 / 2026.1Q 6,820억/ 530억/ 438억 / 2025.4Q 6,010억/ 409억/ 879억 / 2025.3Q 5,856억/ 427억/ 427억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/596",
-      "collected_at": "2026-09-01 12:36:38"
+      "collected_at": "2026-09-01 12:36:38",
+      "data_warning": ""
     },
     {
       "date": "2026-08-28",
@@ -30598,7 +31123,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 557억/ 113억/ -(E) / 2026.2Q 492억/ 100억/ 112억 / 2026.1Q 294억/ 34억/ 35억 / 2025.4Q 122억/ 1억/ 61억 / 2025.3Q 236억/ 56억/ 56억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/596",
-      "collected_at": "2026-09-01 12:36:38"
+      "collected_at": "2026-09-01 12:36:38",
+      "data_warning": ""
     },
     {
       "date": "2026-08-28",
@@ -30614,7 +31140,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/596",
-      "collected_at": "2026-09-01 12:36:38"
+      "collected_at": "2026-09-01 12:36:38",
+      "data_warning": ""
     },
     {
       "date": "2026-08-28",
@@ -30630,7 +31157,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 1,333억/ 215억/ -(E) / 2026.2Q 1,360억/ 216억/ 260억 / 2026.1Q 1,291억/ 236억/ 347억 / 2025.4Q 1,306억/ 69억/ 50억 / 2025.3Q 1,135억/ 96억/ 96억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/596",
-      "collected_at": "2026-09-01 12:36:38"
+      "collected_at": "2026-09-01 12:36:38",
+      "data_warning": ""
     },
     {
       "date": "2026-08-28",
@@ -30646,7 +31174,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 35억/ 2억/ 3억 / 2026.1Q 31억/ 4억/ 12억 / 2025.4Q 30억/ 5억/ 6억 / 2025.3Q 30억/ 5억/ 5억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/596",
-      "collected_at": "2026-09-01 12:36:38"
+      "collected_at": "2026-09-01 12:36:38",
+      "data_warning": ""
     },
     {
       "date": "2026-08-28",
@@ -30662,7 +31191,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 352억/ 64억/ 67억 / 2026.1Q 283억/ 43억/ 50억 / 2025.4Q 309억/ 41억/ 793억 / 2025.3Q 308억/ 58억/ 58억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/596",
-      "collected_at": "2026-09-01 12:36:38"
+      "collected_at": "2026-09-01 12:36:38",
+      "data_warning": ""
     },
     {
       "date": "2026-08-28",
@@ -30678,7 +31208,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/596",
-      "collected_at": "2026-09-01 12:36:38"
+      "collected_at": "2026-09-01 12:36:38",
+      "data_warning": ""
     },
     {
       "date": "2026-08-28",
@@ -30694,7 +31225,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 337억/ 74억/ 105억 / 2026.1Q 276억/ 15억/ 58억 / 2025.4Q 283억/ 31억/ 52억 / 2025.3Q 343억/ 70억/ 70억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/596",
-      "collected_at": "2026-09-01 12:36:38"
+      "collected_at": "2026-09-01 12:36:38",
+      "data_warning": ""
     },
     {
       "date": "2026-08-28",
@@ -30710,7 +31242,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 12,012억/ 864억/ 551억(E) / 2026.2Q 11,557억/ 647억/ 361억 / 2026.1Q 10,273억/ 358억/ 167억 / 2025.4Q 10,198억/ -105억/ -170억 / 2025.3Q 11,568억/ 693억/ 693억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/596",
-      "collected_at": "2026-09-01 12:36:38"
+      "collected_at": "2026-09-01 12:36:38",
+      "data_warning": ""
     },
     {
       "date": "2026-08-28",
@@ -30726,7 +31259,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/596",
-      "collected_at": "2026-09-01 12:36:38"
+      "collected_at": "2026-09-01 12:36:38",
+      "data_warning": ""
     },
     {
       "date": "2026-08-28",
@@ -30742,7 +31276,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/596",
-      "collected_at": "2026-09-01 12:36:38"
+      "collected_at": "2026-09-01 12:36:38",
+      "data_warning": ""
     },
     {
       "date": "2026-08-28",
@@ -30758,7 +31293,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 79억/ -10억/ -8억 / 2026.1Q 108억/ 0억/ 27억 / 2025.4Q 116억/ 1억/ -22억 / 2025.3Q 114억/ -4억/ -4억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/596",
-      "collected_at": "2026-09-01 12:36:38"
+      "collected_at": "2026-09-01 12:36:38",
+      "data_warning": ""
     },
     {
       "date": "2026-08-28",
@@ -30774,7 +31310,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/596",
-      "collected_at": "2026-09-01 12:36:38"
+      "collected_at": "2026-09-01 12:36:38",
+      "data_warning": ""
     },
     {
       "date": "2026-08-28",
@@ -30790,7 +31327,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/596",
-      "collected_at": "2026-09-01 12:36:38"
+      "collected_at": "2026-09-01 12:36:38",
+      "data_warning": ""
     },
     {
       "date": "2026-08-28",
@@ -30806,7 +31344,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/596",
-      "collected_at": "2026-09-01 12:36:38"
+      "collected_at": "2026-09-01 12:36:38",
+      "data_warning": ""
     },
     {
       "date": "2026-08-28",
@@ -30822,7 +31361,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/596",
-      "collected_at": "2026-09-01 12:36:38"
+      "collected_at": "2026-09-01 12:36:38",
+      "data_warning": ""
     },
     {
       "date": "2026-08-28",
@@ -30838,7 +31378,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/596",
-      "collected_at": "2026-09-01 12:36:38"
+      "collected_at": "2026-09-01 12:36:38",
+      "data_warning": ""
     },
     {
       "date": "2026-08-27",
@@ -30854,7 +31395,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/595",
-      "collected_at": "2026-08-31 15:09:58"
+      "collected_at": "2026-08-31 15:09:58",
+      "data_warning": ""
     },
     {
       "date": "2026-08-27",
@@ -30870,7 +31412,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/595",
-      "collected_at": "2026-08-31 15:09:58"
+      "collected_at": "2026-08-31 15:09:58",
+      "data_warning": ""
     },
     {
       "date": "2026-08-27",
@@ -30886,7 +31429,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 352억/ 64억/ 67억 / 2026.1Q 283억/ 43억/ 50억 / 2025.4Q 309억/ 41억/ 793억 / 2025.3Q 308억/ 58억/ 58억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/595",
-      "collected_at": "2026-08-31 15:09:58"
+      "collected_at": "2026-08-31 15:09:58",
+      "data_warning": ""
     },
     {
       "date": "2026-08-27",
@@ -30902,7 +31446,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 6억/ -18억/ -24억 / 2025.4Q 18억/ -19억/ -43억 / 2025.3Q 12억/ -28억/ -35억 / 2025.2Q 10억/ -29억/ -29억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/595",
-      "collected_at": "2026-08-31 15:09:58"
+      "collected_at": "2026-08-31 15:09:58",
+      "data_warning": ""
     },
     {
       "date": "2026-08-26",
@@ -30918,7 +31463,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/594",
-      "collected_at": "2026-08-28 19:28:16"
+      "collected_at": "2026-08-28 19:28:16",
+      "data_warning": ""
     },
     {
       "date": "2026-08-26",
@@ -30934,7 +31480,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/594",
-      "collected_at": "2026-08-28 19:28:16"
+      "collected_at": "2026-08-28 19:28:16",
+      "data_warning": ""
     },
     {
       "date": "2026-08-26",
@@ -30950,7 +31497,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 773억/ 22억/ 917억 / 2026.1Q 737억/ 23억/ 88억 / 2025.4Q 651억/ -7억/ 52억 / 2025.3Q 677억/ 12억/ 12억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/594",
-      "collected_at": "2026-08-28 19:28:16"
+      "collected_at": "2026-08-28 19:28:16",
+      "data_warning": ""
     },
     {
       "date": "2026-08-26",
@@ -30966,7 +31514,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 557억/ 116억/ -(E) / 2026.2Q 492억/ 100억/ 112억 / 2026.1Q 294억/ 34억/ 35억 / 2025.4Q 122억/ 1억/ 61억 / 2025.3Q 236억/ 56억/ 56억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/594",
-      "collected_at": "2026-08-28 19:28:16"
+      "collected_at": "2026-08-28 19:28:16",
+      "data_warning": ""
     },
     {
       "date": "2026-08-26",
@@ -30982,7 +31531,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/594",
-      "collected_at": "2026-08-28 19:28:16"
+      "collected_at": "2026-08-28 19:28:16",
+      "data_warning": ""
     },
     {
       "date": "2026-08-26",
@@ -30998,7 +31548,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 5,178억/ 763억/ 601억(E) / 2026.2Q 4,421억/ 697억/ 564억 / 2026.1Q 3,124억/ 138억/ 110억 / 2025.4Q 2,922억/ -109억/ -257억 / 2025.3Q 4,792억/ 589억/ 589억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/594",
-      "collected_at": "2026-08-28 19:28:16"
+      "collected_at": "2026-08-28 19:28:16",
+      "data_warning": ""
     },
     {
       "date": "2026-08-26",
@@ -31014,7 +31565,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 12,304억/ 873억/ 545억(E) / 2026.2Q 11,557억/ 647억/ 361억 / 2026.1Q 10,273억/ 358억/ 167억 / 2025.4Q 10,198억/ -105억/ -170억 / 2025.3Q 11,568억/ 693억/ 693억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/594",
-      "collected_at": "2026-08-28 19:28:16"
+      "collected_at": "2026-08-28 19:28:16",
+      "data_warning": ""
     },
     {
       "date": "2026-08-26",
@@ -31030,7 +31582,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/594",
-      "collected_at": "2026-08-28 19:28:16"
+      "collected_at": "2026-08-28 19:28:16",
+      "data_warning": ""
     },
     {
       "date": "2026-08-26",
@@ -31046,7 +31599,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/594",
-      "collected_at": "2026-08-28 19:28:16"
+      "collected_at": "2026-08-28 19:28:16",
+      "data_warning": ""
     },
     {
       "date": "2026-08-26",
@@ -31062,7 +31616,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 73,357억/ 12,101억/ 6,211억(E) / 2026.2Q 74,131억/ 17,174억/ 11,320억 / 2026.1Q 68,423억/ 12,586억/ 8,267억 / 2025.4Q 64,873억/ 7,762억/ 2,505억 / 2025.3Q 65,359억/ 8,706억/ 8,706억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/594",
-      "collected_at": "2026-08-28 19:28:16"
+      "collected_at": "2026-08-28 19:28:16",
+      "data_warning": ""
     },
     {
       "date": "2026-08-25",
@@ -31078,7 +31633,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/593",
-      "collected_at": "2026-08-27 18:18:57"
+      "collected_at": "2026-08-27 18:18:57",
+      "data_warning": ""
     },
     {
       "date": "2026-08-25",
@@ -31094,7 +31650,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/593",
-      "collected_at": "2026-08-27 18:18:57"
+      "collected_at": "2026-08-27 18:18:57",
+      "data_warning": ""
     },
     {
       "date": "2026-08-25",
@@ -31110,7 +31667,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 8,440억/ 912억/ 706억(E) / 2026.2Q 8,613억/ 1,103억/ 706억 / 2026.1Q 7,280억/ 789억/ 600억 / 2025.4Q 6,555억/ 478억/ 609억 / 2025.3Q 6,830억/ 583억/ 583억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/593",
-      "collected_at": "2026-08-27 18:18:57"
+      "collected_at": "2026-08-27 18:18:57",
+      "data_warning": ""
     },
     {
       "date": "2026-08-25",
@@ -31126,7 +31684,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 155억/ 37억/ 32억 / 2026.1Q 119억/ -1억/ -1억 / 2025.4Q 142억/ 13억/ -39억 / 2025.3Q 139억/ 17억/ 17억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/593",
-      "collected_at": "2026-08-27 18:18:57"
+      "collected_at": "2026-08-27 18:18:57",
+      "data_warning": ""
     },
     {
       "date": "2026-08-25",
@@ -31142,7 +31701,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 644억/ 55억/ 20억 / 2026.1Q 583억/ 34억/ 63억 / 2025.4Q 647억/ 64억/ 8억 / 2025.3Q 528억/ 36억/ 36억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/593",
-      "collected_at": "2026-08-27 18:18:57"
+      "collected_at": "2026-08-27 18:18:57",
+      "data_warning": ""
     },
     {
       "date": "2026-08-25",
@@ -31158,7 +31718,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/593",
-      "collected_at": "2026-08-27 18:18:57"
+      "collected_at": "2026-08-27 18:18:57",
+      "data_warning": ""
     },
     {
       "date": "2026-08-25",
@@ -31174,7 +31735,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 10,433억/ 197억/ -(E) / 2026.2Q 10,077억/ 177억/ 191억 / 2026.1Q 8,425억/ 166억/ 127억 / 2025.4Q 8,074억/ -41억/ 68억 / 2025.3Q 7,640억/ 82억/ 82억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/593",
-      "collected_at": "2026-08-27 18:18:57"
+      "collected_at": "2026-08-27 18:18:57",
+      "data_warning": ""
     },
     {
       "date": "2026-08-25",
@@ -31190,7 +31752,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 352억/ 64억/ 67억 / 2026.1Q 283억/ 43억/ 50억 / 2025.4Q 309억/ 41억/ 793억 / 2025.3Q 308억/ 58억/ 58억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/593",
-      "collected_at": "2026-08-27 18:18:57"
+      "collected_at": "2026-08-27 18:18:57",
+      "data_warning": ""
     },
     {
       "date": "2026-08-25",
@@ -31206,7 +31769,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/593",
-      "collected_at": "2026-08-27 18:18:57"
+      "collected_at": "2026-08-27 18:18:57",
+      "data_warning": ""
     },
     {
       "date": "2026-08-25",
@@ -31222,7 +31786,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 276억/ 54억/ 54억 / 2025.4Q 272억/ 52억/ 64억 / 2025.3Q 254억/ 39억/ 40억 / 2025.2Q 224억/ 37억/ 37억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/593",
-      "collected_at": "2026-08-27 18:18:57"
+      "collected_at": "2026-08-27 18:18:57",
+      "data_warning": ""
     },
     {
       "date": "2026-08-25",
@@ -31238,7 +31803,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 12,073억/ 867억/ 550억(E) / 2026.2Q 11,557억/ 647억/ 361억 / 2026.1Q 10,273억/ 358억/ 167억 / 2025.4Q 10,198억/ -105억/ -170억 / 2025.3Q 11,568억/ 693억/ 693억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/593",
-      "collected_at": "2026-08-27 18:18:57"
+      "collected_at": "2026-08-27 18:18:57",
+      "data_warning": ""
     },
     {
       "date": "2026-08-25",
@@ -31254,7 +31820,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/593",
-      "collected_at": "2026-08-27 18:18:57"
+      "collected_at": "2026-08-27 18:18:57",
+      "data_warning": ""
     },
     {
       "date": "2026-08-25",
@@ -31270,7 +31837,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 3,615억/ 310억/ 2,818억 / 2026.1Q 3,110억/ 133억/ 326억 / 2025.4Q 2,859억/ 28억/ 290억 / 2025.3Q 2,883억/ 142억/ 142억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/593",
-      "collected_at": "2026-08-27 18:18:57"
+      "collected_at": "2026-08-27 18:18:57",
+      "data_warning": ""
     },
     {
       "date": "2026-08-25",
@@ -31286,7 +31854,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/593",
-      "collected_at": "2026-08-27 18:18:57"
+      "collected_at": "2026-08-27 18:18:57",
+      "data_warning": ""
     },
     {
       "date": "2026-08-25",
@@ -31302,7 +31871,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 74,240억/ 12,308억/ 6,229억(E) / 2026.2Q 74,131억/ 17,174억/ 11,320억 / 2026.1Q 68,423억/ 12,586억/ 8,267억 / 2025.4Q 64,873억/ 7,762억/ 2,505억 / 2025.3Q 65,359억/ 8,706억/ 8,706억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/593",
-      "collected_at": "2026-08-27 18:18:57"
+      "collected_at": "2026-08-27 18:18:57",
+      "data_warning": ""
     },
     {
       "date": "2026-08-24",
@@ -31318,7 +31888,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/592",
-      "collected_at": "2026-08-26 08:02:51"
+      "collected_at": "2026-08-26 08:02:51",
+      "data_warning": ""
     },
     {
       "date": "2026-08-24",
@@ -31334,7 +31905,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 3,756억/ 336억/ 423억 / 2025.4Q 2,857억/ 377억/ 331억 / 2025.3Q 3,621억/ 393억/ 319억 / 2025.2Q 3,383억/ 346억/ 346억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/592",
-      "collected_at": "2026-08-26 08:02:51"
+      "collected_at": "2026-08-26 08:02:51",
+      "data_warning": ""
     },
     {
       "date": "2026-08-24",
@@ -31350,7 +31922,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 8,231억/ 947억/ 675억(E) / 2026.1Q 7,280억/ 789억/ 600억 / 2025.4Q 6,555억/ 478억/ 609억 / 2025.3Q 6,830억/ 583억/ 424억 / 2025.2Q 7,308억/ 735억/ 735억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/592",
-      "collected_at": "2026-08-26 08:02:51"
+      "collected_at": "2026-08-26 08:02:51",
+      "data_warning": ""
     },
     {
       "date": "2026-08-24",
@@ -31366,7 +31939,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 17,341억/ 1,746억/ 1,454억(E) / 2026.2Q 19,137억/ 1,937억/ 1,374억 / 2026.1Q 15,089억/ 1,409억/ 945억 / 2025.4Q 14,763억/ 1,304억/ 487억 / 2025.3Q 12,695억/ 1,252억/ 1,252억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/592",
-      "collected_at": "2026-08-26 08:02:51"
+      "collected_at": "2026-08-26 08:02:51",
+      "data_warning": ""
     },
     {
       "date": "2026-08-24",
@@ -31382,7 +31956,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 155억/ 37억/ 32억 / 2026.1Q 119억/ -1억/ -1억 / 2025.4Q 142억/ 13억/ -39억 / 2025.3Q 139억/ 17억/ 17억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/592",
-      "collected_at": "2026-08-26 08:02:51"
+      "collected_at": "2026-08-26 08:02:51",
+      "data_warning": ""
     },
     {
       "date": "2026-08-24",
@@ -31398,7 +31973,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 644억/ 55억/ 20억 / 2026.1Q 583억/ 34억/ 63억 / 2025.4Q 647억/ 64억/ 8억 / 2025.3Q 528억/ 36억/ 36억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/592",
-      "collected_at": "2026-08-26 08:02:51"
+      "collected_at": "2026-08-26 08:02:51",
+      "data_warning": ""
     },
     {
       "date": "2026-08-24",
@@ -31414,7 +31990,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/592",
-      "collected_at": "2026-08-26 08:02:51"
+      "collected_at": "2026-08-26 08:02:51",
+      "data_warning": ""
     },
     {
       "date": "2026-08-24",
@@ -31430,7 +32007,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 7,558억/ 673억/ 309억(E) / 2026.2Q 7,949억/ 737억/ 500억 / 2026.1Q 6,820억/ 530억/ 438억 / 2025.4Q 6,010억/ 409억/ 879억 / 2025.3Q 5,856억/ 427억/ 427억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/592",
-      "collected_at": "2026-08-26 08:02:51"
+      "collected_at": "2026-08-26 08:02:51",
+      "data_warning": ""
     },
     {
       "date": "2026-08-24",
@@ -31446,7 +32024,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/592",
-      "collected_at": "2026-08-26 08:02:51"
+      "collected_at": "2026-08-26 08:02:51",
+      "data_warning": ""
     },
     {
       "date": "2026-08-24",
@@ -31462,7 +32041,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/592",
-      "collected_at": "2026-08-26 08:02:51"
+      "collected_at": "2026-08-26 08:02:51",
+      "data_warning": ""
     },
     {
       "date": "2026-08-24",
@@ -31478,7 +32058,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 2,862억/ 168억/ -(E) / 2026.1Q 2,857억/ 149억/ 151억 / 2025.4Q 2,842억/ 123억/ 87억 / 2025.3Q 2,864억/ 178억/ 169억 / 2025.2Q 2,667억/ 156억/ 156억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/592",
-      "collected_at": "2026-08-26 08:02:51"
+      "collected_at": "2026-08-26 08:02:51",
+      "data_warning": ""
     },
     {
       "date": "2026-08-21",
@@ -31494,7 +32075,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/591",
-      "collected_at": "2026-08-25 08:01:30"
+      "collected_at": "2026-08-25 08:01:30",
+      "data_warning": ""
     },
     {
       "date": "2026-08-21",
@@ -31510,7 +32092,8 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 7,665억/ 667억/ 310억(E) / 2026.2Q 7,949억/ 737억/ 500억 / 2026.1Q 6,820억/ 530억/ 438억 / 2025.4Q 6,010억/ 409억/ 879억 / 2025.3Q 5,856억/ 427억/ 427억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/591",
-      "collected_at": "2026-08-25 08:01:30"
+      "collected_at": "2026-08-25 08:01:30",
+      "data_warning": ""
     },
     {
       "date": "2026-08-21",
@@ -31526,7 +32109,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 128억/ -7억/ -7억 / 2025.4Q 171억/ -1억/ -3억 / 2025.3Q 154억/ -2억/ -6억 / 2025.2Q 159억/ -2억/ -2억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/591",
-      "collected_at": "2026-08-25 08:01:30"
+      "collected_at": "2026-08-25 08:01:30",
+      "data_warning": ""
     },
     {
       "date": "2026-08-21",
@@ -31542,7 +32126,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 328억/ 30억/ 32억(E) / 2026.1Q 368억/ 36억/ 59억 / 2025.4Q 291억/ -29억/ -68억 / 2025.3Q 293억/ 10억/ 25억 / 2025.2Q 290억/ -3억/ -3억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/591",
-      "collected_at": "2026-08-25 08:01:30"
+      "collected_at": "2026-08-25 08:01:30",
+      "data_warning": ""
     },
     {
       "date": "2026-08-21",
@@ -31558,7 +32143,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 79억/ -10억/ -8억 / 2026.1Q 108억/ 0억/ 27억 / 2025.4Q 116억/ 1억/ -22억 / 2025.3Q 114억/ -4억/ -4억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/591",
-      "collected_at": "2026-08-25 08:01:30"
+      "collected_at": "2026-08-25 08:01:30",
+      "data_warning": ""
     },
     {
       "date": "2026-08-21",
@@ -31574,7 +32160,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/591",
-      "collected_at": "2026-08-25 08:01:30"
+      "collected_at": "2026-08-25 08:01:30",
+      "data_warning": ""
     },
     {
       "date": "2026-08-20",
@@ -31590,7 +32177,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/590",
-      "collected_at": "2026-08-24 08:06:22"
+      "collected_at": "2026-08-24 08:06:22",
+      "data_warning": ""
     },
     {
       "date": "2026-08-20",
@@ -31606,7 +32194,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/590",
-      "collected_at": "2026-08-24 08:06:22"
+      "collected_at": "2026-08-24 08:06:22",
+      "data_warning": ""
     },
     {
       "date": "2026-08-20",
@@ -31622,7 +32211,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/590",
-      "collected_at": "2026-08-24 08:06:22"
+      "collected_at": "2026-08-24 08:06:22",
+      "data_warning": ""
     },
     {
       "date": "2026-08-20",
@@ -31638,7 +32228,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 4,236억/ 247억/ -(E) / 2026.1Q 3,124억/ 138억/ 110억 / 2025.4Q 2,922억/ -109억/ -257억 / 2025.3Q 4,792억/ 589억/ 454억 / 2025.2Q 4,096억/ 268억/ 268억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/590",
-      "collected_at": "2026-08-24 08:06:22"
+      "collected_at": "2026-08-24 08:06:22",
+      "data_warning": ""
     },
     {
       "date": "2026-08-20",
@@ -31654,7 +32245,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 157억/ -6억/ -7억 / 2025.4Q 86억/ -10억/ -22억 / 2025.3Q 84억/ -10억/ -11억 / 2025.2Q 72억/ -17억/ -17억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/590",
-      "collected_at": "2026-08-24 08:06:22"
+      "collected_at": "2026-08-24 08:06:22",
+      "data_warning": ""
     },
     {
       "date": "2026-08-20",
@@ -31670,7 +32262,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 336억/ 30억/ 32억(E) / 2026.1Q 368억/ 36억/ 59억 / 2025.4Q 291억/ -29억/ -68억 / 2025.3Q 293억/ 10억/ 25억 / 2025.2Q 290억/ -3억/ -3억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/590",
-      "collected_at": "2026-08-24 08:06:22"
+      "collected_at": "2026-08-24 08:06:22",
+      "data_warning": ""
     },
     {
       "date": "2026-08-19",
@@ -31686,7 +32279,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/589",
-      "collected_at": "2026-08-21 08:00:26"
+      "collected_at": "2026-08-21 08:00:26",
+      "data_warning": ""
     },
     {
       "date": "2026-08-19",
@@ -31702,7 +32296,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/589",
-      "collected_at": "2026-08-21 08:00:26"
+      "collected_at": "2026-08-21 08:00:26",
+      "data_warning": ""
     },
     {
       "date": "2026-08-19",
@@ -31718,7 +32313,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/589",
-      "collected_at": "2026-08-21 08:00:26"
+      "collected_at": "2026-08-21 08:00:26",
+      "data_warning": ""
     },
     {
       "date": "2026-08-19",
@@ -31734,7 +32330,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/589",
-      "collected_at": "2026-08-21 08:00:26"
+      "collected_at": "2026-08-21 08:00:26",
+      "data_warning": ""
     },
     {
       "date": "2026-08-19",
@@ -31750,7 +32347,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 163억/ -25억/ -19억 / 2025.4Q 1,091억/ 114억/ 82억 / 2025.3Q 276억/ -10억/ 10억 / 2025.2Q 294억/ -7억/ -7억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/589",
-      "collected_at": "2026-08-21 08:00:26"
+      "collected_at": "2026-08-21 08:00:26",
+      "data_warning": ""
     },
     {
       "date": "2026-08-19",
@@ -31766,7 +32364,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 276억/ 54억/ 54억 / 2025.4Q 272억/ 52억/ 64억 / 2025.3Q 254억/ 39억/ 40억 / 2025.2Q 224억/ 37억/ 37억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/589",
-      "collected_at": "2026-08-21 08:00:26"
+      "collected_at": "2026-08-21 08:00:26",
+      "data_warning": ""
     },
     {
       "date": "2026-08-19",
@@ -31782,7 +32381,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 7,786억/ 877억/ 356억(E) / 2026.1Q 7,309억/ 836억/ 303억 / 2025.4Q 7,264억/ 793억/ 281억 / 2025.3Q 7,580억/ 890억/ 387억 / 2025.2Q 7,488억/ 772억/ 772억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/589",
-      "collected_at": "2026-08-21 08:00:26"
+      "collected_at": "2026-08-21 08:00:26",
+      "data_warning": ""
     },
     {
       "date": "2026-08-19",
@@ -31798,7 +32398,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 695억/ 26억/ 16억 / 2025.4Q 787억/ 6억/ -32억 / 2025.3Q 1,006억/ 97억/ 81억 / 2025.2Q 1,049억/ 151억/ 151억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/589",
-      "collected_at": "2026-08-21 08:00:26"
+      "collected_at": "2026-08-21 08:00:26",
+      "data_warning": ""
     },
     {
       "date": "2026-08-19",
@@ -31814,7 +32415,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/589",
-      "collected_at": "2026-08-21 08:00:26"
+      "collected_at": "2026-08-21 08:00:26",
+      "data_warning": ""
     },
     {
       "date": "2026-08-19",
@@ -31830,7 +32432,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/589",
-      "collected_at": "2026-08-21 08:00:26"
+      "collected_at": "2026-08-21 08:00:26",
+      "data_warning": ""
     },
     {
       "date": "2026-08-18",
@@ -31846,7 +32449,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 404억/ 13억/ 4억 / 2025.4Q 526억/ 102억/ 75억 / 2025.3Q 565억/ 21억/ 5억 / 2025.2Q 658억/ 42억/ 42억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/588",
-      "collected_at": "2026-08-20 07:59:40"
+      "collected_at": "2026-08-20 07:59:40",
+      "data_warning": ""
     },
     {
       "date": "2026-08-18",
@@ -31862,7 +32466,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 47,161억/ 3,245억/ 2,364억 / 2025.4Q 43,065억/ -1,279억/ -1,145억 / 2025.3Q 45,218억/ 7,077억/ 6,298억 / 2025.2Q 50,016억/ 3,975억/ 3,975억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/588",
-      "collected_at": "2026-08-20 07:59:40"
+      "collected_at": "2026-08-20 07:59:40",
+      "data_warning": ""
     },
     {
       "date": "2026-08-18",
@@ -31878,7 +32483,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 15억/ -36억/ -50억 / 2025.4Q 59억/ -80억/ -139억 / 2025.3Q 29억/ -45억/ -59억 / 2025.2Q 16억/ -54억/ -54억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/588",
-      "collected_at": "2026-08-20 07:59:40"
+      "collected_at": "2026-08-20 07:59:40",
+      "data_warning": ""
     },
     {
       "date": "2026-08-18",
@@ -31894,7 +32500,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 1,497억/ 422억/ 335억(E) / 2026.1Q 1,507억/ 420억/ 400억 / 2025.4Q 1,239억/ 198억/ 219억 / 2025.3Q 1,044억/ 115억/ 118억 / 2025.2Q 1,176억/ 148억/ 148억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/588",
-      "collected_at": "2026-08-20 07:59:40"
+      "collected_at": "2026-08-20 07:59:40",
+      "data_warning": ""
     },
     {
       "date": "2026-08-18",
@@ -31910,7 +32517,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 17,737억/ 2,912억/ 2,146억 / 2025.4Q 16,535억/ 556억/ 395억 / 2025.3Q 14,631억/ 1,539억/ 809억 / 2025.2Q 19,807억/ 1,379억/ 1,379억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/588",
-      "collected_at": "2026-08-20 07:59:40"
+      "collected_at": "2026-08-20 07:59:40",
+      "data_warning": ""
     },
     {
       "date": "2026-08-18",
@@ -31926,7 +32534,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/588",
-      "collected_at": "2026-08-20 07:59:40"
+      "collected_at": "2026-08-20 07:59:40",
+      "data_warning": ""
     },
     {
       "date": "2026-08-18",
@@ -31942,7 +32551,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/588",
-      "collected_at": "2026-08-20 07:59:40"
+      "collected_at": "2026-08-20 07:59:40",
+      "data_warning": ""
     },
     {
       "date": "2026-08-18",
@@ -31958,7 +32568,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 419억/ 6억/ 9억 / 2025.4Q 431억/ -35억/ -22억 / 2025.3Q 432억/ 9억/ 13억 / 2025.2Q 406억/ 41억/ 41억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/588",
-      "collected_at": "2026-08-20 07:59:40"
+      "collected_at": "2026-08-20 07:59:40",
+      "data_warning": ""
     },
     {
       "date": "2026-08-18",
@@ -31974,7 +32585,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 1,022억/ 155억/ 136억 / 2025.4Q 1,018억/ 97억/ 29억 / 2025.3Q 1,159억/ 78억/ 194억 / 2025.2Q 1,193억/ 112억/ 112억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/588",
-      "collected_at": "2026-08-20 07:59:40"
+      "collected_at": "2026-08-20 07:59:40",
+      "data_warning": ""
     },
     {
       "date": "2026-08-18",
@@ -31990,7 +32602,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 3,110억/ 133억/ 326억 / 2025.4Q 2,859억/ 28억/ 290억 / 2025.3Q 2,883억/ 142억/ 609억 / 2025.2Q 2,938억/ 127억/ 127억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/588",
-      "collected_at": "2026-08-20 07:59:40"
+      "collected_at": "2026-08-20 07:59:40",
+      "data_warning": ""
     },
     {
       "date": "2026-08-18",
@@ -32006,7 +32619,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/588",
-      "collected_at": "2026-08-20 07:59:40"
+      "collected_at": "2026-08-20 07:59:40",
+      "data_warning": ""
     },
     {
       "date": "2026-08-18",
@@ -32022,7 +32636,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 11,094억/ 1,587억/ 1,055억(E) / 2026.1Q 10,177억/ 1,446억/ 992억 / 2025.4Q 9,686억/ 1,500억/ 1,062억 / 2025.3Q 9,187억/ 1,187억/ 785억 / 2025.2Q 9,096억/ 1,216억/ 1,216억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/588",
-      "collected_at": "2026-08-20 07:59:40"
+      "collected_at": "2026-08-20 07:59:40",
+      "data_warning": ""
     },
     {
       "date": "2026-08-14",
@@ -32038,7 +32653,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 404억/ 13억/ 4억 / 2025.4Q 526억/ 102억/ 75억 / 2025.3Q 565억/ 21억/ 5억 / 2025.2Q 658억/ 42억/ 42억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/587",
-      "collected_at": "2026-08-19 07:56:21"
+      "collected_at": "2026-08-19 07:56:21",
+      "data_warning": ""
     },
     {
       "date": "2026-08-14",
@@ -32054,7 +32670,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 47,161억/ 3,245억/ 2,364억 / 2025.4Q 43,065억/ -1,279억/ -1,145억 / 2025.3Q 45,218억/ 7,077억/ 6,298억 / 2025.2Q 50,016억/ 3,975억/ 3,975억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/587",
-      "collected_at": "2026-08-19 07:56:21"
+      "collected_at": "2026-08-19 07:56:21",
+      "data_warning": ""
     },
     {
       "date": "2026-08-14",
@@ -32070,7 +32687,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/587",
-      "collected_at": "2026-08-19 07:56:21"
+      "collected_at": "2026-08-19 07:56:21",
+      "data_warning": ""
     },
     {
       "date": "2026-08-14",
@@ -32086,7 +32704,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 3,220억/ 89억/ -(E) / 2026.1Q 2,703억/ 113억/ 85억 / 2025.4Q 3,350억/ -25억/ 34억 / 2025.3Q 4,030억/ 284억/ 374억 / 2025.2Q 3,370억/ -27억/ -27억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/587",
-      "collected_at": "2026-08-19 07:56:21"
+      "collected_at": "2026-08-19 07:56:21",
+      "data_warning": ""
     },
     {
       "date": "2026-08-14",
@@ -32102,7 +32721,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 103억/ -3억/ 26억 / 2025.4Q 127억/ 8억/ 114억 / 2025.3Q 61억/ -16억/ -20억 / 2025.2Q 111억/ 7억/ 7억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/587",
-      "collected_at": "2026-08-19 07:56:21"
+      "collected_at": "2026-08-19 07:56:21",
+      "data_warning": ""
     },
     {
       "date": "2026-08-14",
@@ -32118,7 +32738,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 157억/ -6억/ -7억 / 2025.4Q 86억/ -10억/ -22억 / 2025.3Q 84억/ -10억/ -11억 / 2025.2Q 72억/ -17억/ -17억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/587",
-      "collected_at": "2026-08-19 07:56:21"
+      "collected_at": "2026-08-19 07:56:21",
+      "data_warning": ""
     },
     {
       "date": "2026-08-14",
@@ -32134,7 +32755,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 419억/ 6억/ 9억 / 2025.4Q 431억/ -35억/ -22억 / 2025.3Q 432억/ 9억/ 13억 / 2025.2Q 406억/ 41억/ 41억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/587",
-      "collected_at": "2026-08-19 07:56:21"
+      "collected_at": "2026-08-19 07:56:21",
+      "data_warning": ""
     },
     {
       "date": "2026-08-14",
@@ -32150,7 +32772,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 173억/ 7억/ 132억 / 2025.4Q 158억/ 4억/ 499억 / 2025.3Q 102억/ -9억/ -4억 / 2025.2Q 202억/ -28억/ -28억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/587",
-      "collected_at": "2026-08-19 07:56:21"
+      "collected_at": "2026-08-19 07:56:21",
+      "data_warning": ""
     },
     {
       "date": "2026-08-14",
@@ -32166,7 +32789,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 108억/ 0억/ 27억 / 2025.4Q 116억/ 1억/ -22억 / 2025.3Q 114억/ -4억/ 0억 / 2025.2Q 98억/ -10억/ -10억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/587",
-      "collected_at": "2026-08-19 07:56:21"
+      "collected_at": "2026-08-19 07:56:21",
+      "data_warning": ""
     },
     {
       "date": "2026-08-14",
@@ -32182,7 +32806,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/587",
-      "collected_at": "2026-08-19 07:56:21"
+      "collected_at": "2026-08-19 07:56:21",
+      "data_warning": ""
     },
     {
       "date": "2026-08-14",
@@ -32198,7 +32823,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 7,017억/ 427억/ 337억(E) / 2026.1Q 6,714억/ 263억/ 311억 / 2025.4Q 6,856억/ 552억/ 229억 / 2025.3Q 6,256억/ 276억/ 180억 / 2025.2Q 6,049억/ 219억/ 219억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/587",
-      "collected_at": "2026-08-19 07:56:21"
+      "collected_at": "2026-08-19 07:56:21",
+      "data_warning": ""
     },
     {
       "date": "2026-08-14",
@@ -32214,7 +32840,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 3,110억/ 133억/ 326억 / 2025.4Q 2,859억/ 28억/ 290억 / 2025.3Q 2,883억/ 142억/ 609억 / 2025.2Q 2,938억/ 127억/ 127억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/587",
-      "collected_at": "2026-08-19 07:56:21"
+      "collected_at": "2026-08-19 07:56:21",
+      "data_warning": ""
     },
     {
       "date": "2026-08-14",
@@ -32230,7 +32857,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 69,181억/ 11,237억/ 4,903억(E) / 2026.1Q 68,423억/ 12,586억/ 8,267억 / 2025.4Q 64,873억/ 7,762억/ 2,505억 / 2025.3Q 65,359억/ 8,706억/ 4,077억 / 2025.2Q 59,380억/ 4,846억/ 4,846억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/587",
-      "collected_at": "2026-08-19 07:56:21"
+      "collected_at": "2026-08-19 07:56:21",
+      "data_warning": ""
     },
     {
       "date": "2026-08-14",
@@ -32246,7 +32874,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 763억/ 67억/ 98억 / 2025.4Q 770억/ 51억/ 35억 / 2025.3Q 747억/ 55억/ 73억 / 2025.2Q 767억/ 30억/ 30억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/587",
-      "collected_at": "2026-08-19 07:56:21"
+      "collected_at": "2026-08-19 07:56:21",
+      "data_warning": ""
     },
     {
       "date": "2026-08-14",
@@ -32262,7 +32891,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 11,138억/ 1,628억/ 1,055억(E) / 2026.1Q 10,177억/ 1,446억/ 992억 / 2025.4Q 9,686억/ 1,500억/ 1,062억 / 2025.3Q 9,187억/ 1,187억/ 785억 / 2025.2Q 9,096억/ 1,216억/ 1,216억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/587",
-      "collected_at": "2026-08-19 07:56:21"
+      "collected_at": "2026-08-19 07:56:21",
+      "data_warning": ""
     },
     {
       "date": "2026-08-13",
@@ -32278,7 +32908,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/586",
-      "collected_at": "2026-08-18 07:56:39"
+      "collected_at": "2026-08-18 07:56:39",
+      "data_warning": ""
     },
     {
       "date": "2026-08-13",
@@ -32294,7 +32925,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 3,262억/ 90억/ -(E) / 2026.1Q 2,703억/ 113억/ 85억 / 2025.4Q 3,350억/ -25억/ 34억 / 2025.3Q 4,030억/ 284억/ 374억 / 2025.2Q 3,370억/ -27억/ -27억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/586",
-      "collected_at": "2026-08-18 07:56:39"
+      "collected_at": "2026-08-18 07:56:39",
+      "data_warning": ""
     },
     {
       "date": "2026-08-13",
@@ -32310,7 +32942,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 283억/ 14억/ 12억 / 2025.4Q 136억/ -27억/ -24억 / 2025.3Q 134억/ -9억/ -3억 / 2025.2Q 149억/ -20억/ -20억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/586",
-      "collected_at": "2026-08-18 07:56:39"
+      "collected_at": "2026-08-18 07:56:39",
+      "data_warning": ""
     },
     {
       "date": "2026-08-13",
@@ -32326,7 +32959,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 11억/ -19억/ -18억 / 2025.4Q 49억/ -2억/ -4억 / 2025.3Q 38억/ -7억/ -6억 / 2025.2Q 7억/ -12억/ -12억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/586",
-      "collected_at": "2026-08-18 07:56:39"
+      "collected_at": "2026-08-18 07:56:39",
+      "data_warning": ""
     },
     {
       "date": "2026-08-13",
@@ -32342,7 +32976,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 375억/ 56억/ 66억 / 2025.4Q 463억/ 100억/ 97억 / 2025.3Q 307억/ 24억/ 43억 / 2025.2Q 288억/ 23억/ 23억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/586",
-      "collected_at": "2026-08-18 07:56:39"
+      "collected_at": "2026-08-18 07:56:39",
+      "data_warning": ""
     },
     {
       "date": "2026-08-13",
@@ -32358,7 +32993,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 173억/ 7억/ 132억 / 2025.4Q 158억/ 4억/ 499억 / 2025.3Q 102억/ -9억/ -4억 / 2025.2Q 202억/ -28억/ -28억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/586",
-      "collected_at": "2026-08-18 07:56:39"
+      "collected_at": "2026-08-18 07:56:39",
+      "data_warning": ""
     },
     {
       "date": "2026-08-13",
@@ -32374,7 +33010,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 1,049억/ 110억/ 80억 / 2025.4Q 1,156억/ 63억/ 85억 / 2025.3Q 642억/ 55억/ 35억 / 2025.2Q 617억/ 85억/ 85억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/586",
-      "collected_at": "2026-08-18 07:56:39"
+      "collected_at": "2026-08-18 07:56:39",
+      "data_warning": ""
     },
     {
       "date": "2026-08-13",
@@ -32390,7 +33027,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 5,384억/ 174억/ 140억(E) / 2026.1Q 4,534억/ 121억/ 108억 / 2025.4Q 4,959억/ 98억/ 435억 / 2025.3Q 5,234억/ 154억/ 76억 / 2025.2Q 5,312억/ 162억/ 162억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/586",
-      "collected_at": "2026-08-18 07:56:39"
+      "collected_at": "2026-08-18 07:56:39",
+      "data_warning": ""
     },
     {
       "date": "2026-08-13",
@@ -32406,7 +33044,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 7,052억/ 422억/ 333억(E) / 2026.1Q 6,714억/ 263억/ 311억 / 2025.4Q 6,856억/ 552억/ 229억 / 2025.3Q 6,256억/ 276억/ 180억 / 2025.2Q 6,049억/ 219억/ 219억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/586",
-      "collected_at": "2026-08-18 07:56:39"
+      "collected_at": "2026-08-18 07:56:39",
+      "data_warning": ""
     },
     {
       "date": "2026-08-13",
@@ -32422,7 +33061,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 69,459억/ 11,248억/ 4,908억(E) / 2026.1Q 68,423억/ 12,586억/ 8,267억 / 2025.4Q 64,873억/ 7,762억/ 2,505억 / 2025.3Q 65,359억/ 8,706억/ 4,077억 / 2025.2Q 59,380억/ 4,846억/ 4,846억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/586",
-      "collected_at": "2026-08-18 07:56:39"
+      "collected_at": "2026-08-18 07:56:39",
+      "data_warning": ""
     },
     {
       "date": "2026-08-12",
@@ -32438,7 +33078,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 522억/ 86억/ 75억 / 2025.4Q 380억/ 42억/ 41억 / 2025.3Q 548억/ 119억/ 95억 / 2025.2Q 538억/ 108억/ 108억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/585",
-      "collected_at": "2026-08-17 08:03:08"
+      "collected_at": "2026-08-17 08:03:08",
+      "data_warning": ""
     },
     {
       "date": "2026-08-12",
@@ -32454,7 +33095,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 8,386억/ 959억/ 681억(E) / 2026.1Q 7,280억/ 789억/ 600억 / 2025.4Q 6,555억/ 478억/ 609억 / 2025.3Q 6,830억/ 583억/ 424억 / 2025.2Q 7,308억/ 735억/ 735억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/585",
-      "collected_at": "2026-08-17 08:03:08"
+      "collected_at": "2026-08-17 08:03:08",
+      "data_warning": ""
     },
     {
       "date": "2026-08-12",
@@ -32470,7 +33112,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 1,990억/ 276억/ 200억(E) / 2026.1Q 1,851억/ 219억/ 196억 / 2025.4Q 1,785억/ 210억/ 155억 / 2025.3Q 1,824억/ 272억/ 223억 / 2025.2Q 1,617억/ 230억/ 230억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/585",
-      "collected_at": "2026-08-17 08:03:08"
+      "collected_at": "2026-08-17 08:03:08",
+      "data_warning": ""
     },
     {
       "date": "2026-08-12",
@@ -32486,7 +33129,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 2,052억/ 164억/ 192억 / 2025.4Q 1,737억/ 74억/ 205억 / 2025.3Q 1,535억/ 32억/ -77억 / 2025.2Q 1,637억/ 99억/ 99억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/585",
-      "collected_at": "2026-08-17 08:03:08"
+      "collected_at": "2026-08-17 08:03:08",
+      "data_warning": ""
     },
     {
       "date": "2026-08-12",
@@ -32502,7 +33146,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 7,434억/ 703억/ 425억(E) / 2026.1Q 6,820억/ 530억/ 438억 / 2025.4Q 6,010억/ 409억/ 879억 / 2025.3Q 5,856억/ 427억/ 107억 / 2025.2Q 6,236억/ 608억/ 608억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/585",
-      "collected_at": "2026-08-17 08:03:08"
+      "collected_at": "2026-08-17 08:03:08",
+      "data_warning": ""
     },
     {
       "date": "2026-08-12",
@@ -32518,7 +33163,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 111억/ 19억/ 16억 / 2025.4Q 86억/ 6억/ 7억 / 2025.3Q 86억/ 12억/ 8억 / 2025.2Q 85억/ 7억/ 7억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/585",
-      "collected_at": "2026-08-17 08:03:08"
+      "collected_at": "2026-08-17 08:03:08",
+      "data_warning": ""
     },
     {
       "date": "2026-08-12",
@@ -32534,7 +33180,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 398억/ 76억/ -(E) / 2026.1Q 294억/ 34억/ 35억 / 2025.4Q 122억/ 1억/ 61억 / 2025.3Q 236억/ 56억/ 53억 / 2025.2Q 246억/ 55억/ 55억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/585",
-      "collected_at": "2026-08-17 08:03:08"
+      "collected_at": "2026-08-17 08:03:08",
+      "data_warning": ""
     },
     {
       "date": "2026-08-12",
@@ -32550,7 +33197,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 157억/ -6억/ -7억 / 2025.4Q 86억/ -10억/ -22억 / 2025.3Q 84억/ -10억/ -11억 / 2025.2Q 72억/ -17억/ -17억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/585",
-      "collected_at": "2026-08-17 08:03:08"
+      "collected_at": "2026-08-17 08:03:08",
+      "data_warning": ""
     },
     {
       "date": "2026-08-12",
@@ -32566,7 +33214,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/585",
-      "collected_at": "2026-08-17 08:03:08"
+      "collected_at": "2026-08-17 08:03:08",
+      "data_warning": ""
     },
     {
       "date": "2026-08-12",
@@ -32582,7 +33231,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/585",
-      "collected_at": "2026-08-17 08:03:08"
+      "collected_at": "2026-08-17 08:03:08",
+      "data_warning": ""
     },
     {
       "date": "2026-08-12",
@@ -32598,7 +33248,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 6,995억/ 427억/ 330억(E) / 2026.1Q 6,714억/ 263억/ 311억 / 2025.4Q 6,856억/ 552억/ 229억 / 2025.3Q 6,256억/ 276억/ 180억 / 2025.2Q 6,049억/ 219억/ 219억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/585",
-      "collected_at": "2026-08-17 08:03:08"
+      "collected_at": "2026-08-17 08:03:08",
+      "data_warning": ""
     },
     {
       "date": "2026-08-12",
@@ -32614,7 +33265,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 2,432억/ 515억/ 398억 / 2025.4Q 2,576억/ 380억/ 354억 / 2025.3Q 2,441억/ 472억/ 405억 / 2025.2Q 2,284억/ 410억/ 410억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/585",
-      "collected_at": "2026-08-17 08:03:08"
+      "collected_at": "2026-08-17 08:03:08",
+      "data_warning": ""
     },
     {
       "date": "2026-08-12",
@@ -32630,7 +33282,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/585",
-      "collected_at": "2026-08-17 08:03:08"
+      "collected_at": "2026-08-17 08:03:08",
+      "data_warning": ""
     },
     {
       "date": "2026-08-11",
@@ -32646,7 +33299,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 47,161억/ 3,245억/ 2,364억 / 2025.4Q 43,065억/ -1,279억/ -1,145억 / 2025.3Q 45,218억/ 7,077억/ 6,298억 / 2025.2Q 50,016억/ 3,975억/ 3,975억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/584",
-      "collected_at": "2026-08-13 08:46:00"
+      "collected_at": "2026-08-13 08:46:00",
+      "data_warning": ""
     },
     {
       "date": "2026-08-11",
@@ -32662,7 +33316,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 1,090억/ 107억/ 133억 / 2025.4Q 1,033억/ 54억/ 44억 / 2025.3Q 1,063억/ 105억/ 127억 / 2025.2Q 1,060억/ 93억/ 93억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/584",
-      "collected_at": "2026-08-13 08:46:00"
+      "collected_at": "2026-08-13 08:46:00",
+      "data_warning": ""
     },
     {
       "date": "2026-08-11",
@@ -32678,7 +33333,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/584",
-      "collected_at": "2026-08-13 08:46:00"
+      "collected_at": "2026-08-13 08:46:00",
+      "data_warning": ""
     },
     {
       "date": "2026-08-11",
@@ -32694,7 +33350,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 312억/ 59억/ 57억(E) / 2026.1Q 268억/ 35억/ 28억 / 2025.4Q 241억/ 23억/ 19억 / 2025.3Q 204억/ 10억/ 13억 / 2025.2Q 192억/ 29억/ 29억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/584",
-      "collected_at": "2026-08-13 08:46:00"
+      "collected_at": "2026-08-13 08:46:00",
+      "data_warning": ""
     },
     {
       "date": "2026-08-11",
@@ -32710,7 +33367,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 2,000억/ 280억/ 202억(E) / 2026.1Q 1,851억/ 219억/ 196억 / 2025.4Q 1,785억/ 210억/ 155억 / 2025.3Q 1,824억/ 272억/ 223억 / 2025.2Q 1,617억/ 230억/ 230억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/584",
-      "collected_at": "2026-08-13 08:46:00"
+      "collected_at": "2026-08-13 08:46:00",
+      "data_warning": ""
     },
     {
       "date": "2026-08-11",
@@ -32726,7 +33384,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/584",
-      "collected_at": "2026-08-13 08:46:00"
+      "collected_at": "2026-08-13 08:46:00",
+      "data_warning": ""
     },
     {
       "date": "2026-08-11",
@@ -32742,7 +33401,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 425억/ 89억/ 77억 / 2025.4Q 412억/ 69억/ 74억 / 2025.3Q 395억/ 62억/ 48억 / 2025.2Q 392억/ 58억/ 58억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/584",
-      "collected_at": "2026-08-13 08:46:00"
+      "collected_at": "2026-08-13 08:46:00",
+      "data_warning": ""
     },
     {
       "date": "2026-08-11",
@@ -32758,7 +33418,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 111억/ 19억/ 16억 / 2025.4Q 86억/ 6억/ 7억 / 2025.3Q 86억/ 12억/ 8억 / 2025.2Q 85억/ 7억/ 7억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/584",
-      "collected_at": "2026-08-13 08:46:00"
+      "collected_at": "2026-08-13 08:46:00",
+      "data_warning": ""
     },
     {
       "date": "2026-08-11",
@@ -32774,7 +33435,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 8,707억/ 1,219억/ -(E) / 2026.1Q 10,086억/ 1,729억/ 1,306억 / 2025.4Q 9,390억/ 1,492억/ 935억 / 2025.3Q 8,456억/ 1,229억/ 898억 / 2025.2Q 7,955억/ 993억/ 993억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/584",
-      "collected_at": "2026-08-13 08:46:00"
+      "collected_at": "2026-08-13 08:46:00",
+      "data_warning": ""
     },
     {
       "date": "2026-08-11",
@@ -32790,7 +33452,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/584",
-      "collected_at": "2026-08-13 08:46:00"
+      "collected_at": "2026-08-13 08:46:00",
+      "data_warning": ""
     },
     {
       "date": "2026-08-11",
@@ -32806,7 +33469,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 1,264억/ 185억/ -(E) / 2026.1Q 1,291억/ 236억/ 347억 / 2025.4Q 1,306억/ 69억/ 50억 / 2025.3Q 1,135억/ 96억/ 146억 / 2025.2Q 1,141억/ 31억/ 31억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/584",
-      "collected_at": "2026-08-13 08:46:00"
+      "collected_at": "2026-08-13 08:46:00",
+      "data_warning": ""
     },
     {
       "date": "2026-08-11",
@@ -32822,7 +33486,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 11억/ -19억/ -18억 / 2025.4Q 49억/ -2억/ -4억 / 2025.3Q 38억/ -7억/ -6억 / 2025.2Q 7억/ -12억/ -12억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/584",
-      "collected_at": "2026-08-13 08:46:00"
+      "collected_at": "2026-08-13 08:46:00",
+      "data_warning": ""
     },
     {
       "date": "2026-08-11",
@@ -32838,7 +33503,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/584",
-      "collected_at": "2026-08-13 08:46:00"
+      "collected_at": "2026-08-13 08:46:00",
+      "data_warning": ""
     },
     {
       "date": "2026-08-11",
@@ -32854,7 +33520,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 269억/ 61억/ 61억 / 2025.4Q 258억/ 20억/ 18억 / 2025.3Q 287억/ 40억/ 27억 / 2025.2Q 317억/ 30억/ 30억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/584",
-      "collected_at": "2026-08-13 08:46:00"
+      "collected_at": "2026-08-13 08:46:00",
+      "data_warning": ""
     },
     {
       "date": "2026-08-11",
@@ -32870,7 +33537,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 7,747억/ 863억/ 357억(E) / 2026.1Q 7,309억/ 836억/ 303억 / 2025.4Q 7,264억/ 793억/ 281억 / 2025.3Q 7,580억/ 890억/ 387억 / 2025.2Q 7,488억/ 772억/ 772억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/584",
-      "collected_at": "2026-08-13 08:46:00"
+      "collected_at": "2026-08-13 08:46:00",
+      "data_warning": ""
     },
     {
       "date": "2026-08-11",
@@ -32886,7 +33554,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 295억/ 40억/ 36억 / 2025.4Q 284억/ 30억/ 54억 / 2025.3Q 291억/ 36억/ 32억 / 2025.2Q 270억/ 26억/ 26억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/584",
-      "collected_at": "2026-08-13 08:46:00"
+      "collected_at": "2026-08-13 08:46:00",
+      "data_warning": ""
     },
     {
       "date": "2026-08-11",
@@ -32902,7 +33571,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 362억/ 87억/ 86억 / 2025.4Q 364억/ 72억/ 68억 / 2025.3Q 322억/ 68억/ 69억 / 2025.2Q 320억/ 70억/ 70억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/584",
-      "collected_at": "2026-08-13 08:46:00"
+      "collected_at": "2026-08-13 08:46:00",
+      "data_warning": ""
     },
     {
       "date": "2026-08-11",
@@ -32918,7 +33588,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 1,049억/ 110억/ 80억 / 2025.4Q 1,156억/ 63억/ 85억 / 2025.3Q 642억/ 55억/ 35억 / 2025.2Q 617억/ 85억/ 85억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/584",
-      "collected_at": "2026-08-13 08:46:00"
+      "collected_at": "2026-08-13 08:46:00",
+      "data_warning": ""
     },
     {
       "date": "2026-08-11",
@@ -32934,7 +33605,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/584",
-      "collected_at": "2026-08-13 08:46:00"
+      "collected_at": "2026-08-13 08:46:00",
+      "data_warning": ""
     },
     {
       "date": "2026-08-11",
@@ -32950,7 +33622,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 763억/ 67억/ 98억 / 2025.4Q 770억/ 51억/ 35억 / 2025.3Q 747억/ 55억/ 73억 / 2025.2Q 767억/ 30억/ 30억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/584",
-      "collected_at": "2026-08-13 08:46:00"
+      "collected_at": "2026-08-13 08:46:00",
+      "data_warning": ""
     },
     {
       "date": "2026-08-10",
@@ -32966,7 +33639,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 1,090억/ 107억/ 133억 / 2025.4Q 1,033억/ 54억/ 44억 / 2025.3Q 1,063억/ 105억/ 127억 / 2025.2Q 1,060억/ 93억/ 93억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/583",
-      "collected_at": "2026-08-12 08:41:49"
+      "collected_at": "2026-08-12 08:41:49",
+      "data_warning": ""
     },
     {
       "date": "2026-08-10",
@@ -32982,7 +33656,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 1,698억/ 155억/ 168억 / 2025.4Q 1,555억/ 102억/ 108억 / 2025.3Q 1,647억/ 166억/ 136억 / 2025.2Q 1,664억/ 183억/ 183억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/583",
-      "collected_at": "2026-08-12 08:41:49"
+      "collected_at": "2026-08-12 08:41:49",
+      "data_warning": ""
     },
     {
       "date": "2026-08-10",
@@ -32998,7 +33673,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 994억/ 85억/ 55억(E) / 2026.1Q 933억/ 103억/ 91억 / 2025.4Q 740억/ 18억/ -25억 / 2025.3Q 657억/ -12억/ -91억 / 2025.2Q 757억/ 25억/ 25억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/583",
-      "collected_at": "2026-08-12 08:41:49"
+      "collected_at": "2026-08-12 08:41:49",
+      "data_warning": ""
     },
     {
       "date": "2026-08-10",
@@ -33014,7 +33690,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 2,052억/ 164억/ 192억 / 2025.4Q 1,737억/ 74억/ 205억 / 2025.3Q 1,535억/ 32억/ -77억 / 2025.2Q 1,637억/ 99억/ 99억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/583",
-      "collected_at": "2026-08-12 08:41:49"
+      "collected_at": "2026-08-12 08:41:49",
+      "data_warning": ""
     },
     {
       "date": "2026-08-10",
@@ -33030,7 +33707,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/583",
-      "collected_at": "2026-08-12 08:41:49"
+      "collected_at": "2026-08-12 08:41:49",
+      "data_warning": ""
     },
     {
       "date": "2026-08-10",
@@ -33046,7 +33724,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/583",
-      "collected_at": "2026-08-12 08:41:49"
+      "collected_at": "2026-08-12 08:41:49",
+      "data_warning": ""
     },
     {
       "date": "2026-08-10",
@@ -33062,7 +33741,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 111억/ 19억/ 16억 / 2025.4Q 86억/ 6억/ 7억 / 2025.3Q 86억/ 12억/ 8억 / 2025.2Q 85억/ 7억/ 7억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/583",
-      "collected_at": "2026-08-12 08:41:49"
+      "collected_at": "2026-08-12 08:41:49",
+      "data_warning": ""
     },
     {
       "date": "2026-08-10",
@@ -33078,7 +33758,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/583",
-      "collected_at": "2026-08-12 08:41:49"
+      "collected_at": "2026-08-12 08:41:49",
+      "data_warning": ""
     },
     {
       "date": "2026-08-10",
@@ -33094,7 +33775,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 321억/ 95억/ 134억 / 2025.4Q 300억/ 116억/ 125억 / 2025.3Q 221억/ -15억/ 143억 / 2025.2Q 258억/ 13억/ 13억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/583",
-      "collected_at": "2026-08-12 08:41:49"
+      "collected_at": "2026-08-12 08:41:49",
+      "data_warning": ""
     },
     {
       "date": "2026-08-10",
@@ -33110,7 +33792,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 163억/ -25억/ -19억 / 2025.4Q 1,091억/ 114억/ 82억 / 2025.3Q 276억/ -10억/ 10억 / 2025.2Q 294억/ -7억/ -7억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/583",
-      "collected_at": "2026-08-12 08:41:49"
+      "collected_at": "2026-08-12 08:41:49",
+      "data_warning": ""
     },
     {
       "date": "2026-08-10",
@@ -33126,7 +33809,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 111억/ 23억/ 29억 / 2025.4Q 127억/ 12억/ 18억 / 2025.3Q 111억/ 23억/ 25억 / 2025.2Q 155억/ 57억/ 57억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/583",
-      "collected_at": "2026-08-12 08:41:49"
+      "collected_at": "2026-08-12 08:41:49",
+      "data_warning": ""
     },
     {
       "date": "2026-08-10",
@@ -33142,7 +33826,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 73억/ 10억/ 25억 / 2025.4Q 54억/ 10억/ 29억 / 2025.3Q 46억/ 7억/ 53억 / 2025.2Q 53억/ 8억/ 8억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/583",
-      "collected_at": "2026-08-12 08:41:49"
+      "collected_at": "2026-08-12 08:41:49",
+      "data_warning": ""
     },
     {
       "date": "2026-08-10",
@@ -33158,7 +33843,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 356억/ 18억/ 36억 / 2025.4Q 337억/ 33억/ 17억 / 2025.3Q 375억/ 58억/ 125억 / 2025.2Q 393억/ 34억/ 34억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/583",
-      "collected_at": "2026-08-12 08:41:49"
+      "collected_at": "2026-08-12 08:41:49",
+      "data_warning": ""
     },
     {
       "date": "2026-08-10",
@@ -33174,7 +33860,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 7,793억/ 860억/ 354억(E) / 2026.1Q 7,309억/ 836억/ 303억 / 2025.4Q 7,264억/ 793억/ 281억 / 2025.3Q 7,580억/ 890억/ 387억 / 2025.2Q 7,488억/ 772억/ 772억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/583",
-      "collected_at": "2026-08-12 08:41:49"
+      "collected_at": "2026-08-12 08:41:49",
+      "data_warning": ""
     },
     {
       "date": "2026-08-10",
@@ -33190,7 +33877,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 2,156억/ 259억/ -(E) / 2026.1Q 1,485억/ 135억/ 155억 / 2025.4Q 1,551억/ 70억/ 3억 / 2025.3Q 1,514억/ 60억/ 70억 / 2025.2Q 1,633억/ 122억/ 122억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/583",
-      "collected_at": "2026-08-12 08:41:49"
+      "collected_at": "2026-08-12 08:41:49",
+      "data_warning": ""
     },
     {
       "date": "2026-08-10",
@@ -33206,7 +33894,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 362억/ 87억/ 86억 / 2025.4Q 364억/ 72억/ 68억 / 2025.3Q 322억/ 68억/ 69억 / 2025.2Q 320억/ 70억/ 70억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/583",
-      "collected_at": "2026-08-12 08:41:49"
+      "collected_at": "2026-08-12 08:41:49",
+      "data_warning": ""
     },
     {
       "date": "2026-08-10",
@@ -33222,7 +33911,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 31,564억/ 1,007억/ 625억(E) / 2026.1Q 28,549억/ 583억/ 425억 / 2025.4Q 30,260억/ 533억/ -591억 / 2025.3Q 32,054억/ 1,111억/ 903억 / 2025.2Q 29,806억/ 845억/ 845억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/583",
-      "collected_at": "2026-08-12 08:41:49"
+      "collected_at": "2026-08-12 08:41:49",
+      "data_warning": ""
     },
     {
       "date": "2026-08-07",
@@ -33238,7 +33928,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/582",
-      "collected_at": "2026-08-11 08:16:06"
+      "collected_at": "2026-08-11 08:16:06",
+      "data_warning": ""
     },
     {
       "date": "2026-08-07",
@@ -33254,7 +33945,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/582",
-      "collected_at": "2026-08-11 08:16:06"
+      "collected_at": "2026-08-11 08:16:06",
+      "data_warning": ""
     },
     {
       "date": "2026-08-07",
@@ -33270,7 +33962,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/582",
-      "collected_at": "2026-08-11 08:16:06"
+      "collected_at": "2026-08-11 08:16:06",
+      "data_warning": ""
     },
     {
       "date": "2026-08-07",
@@ -33286,7 +33979,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/582",
-      "collected_at": "2026-08-11 08:16:06"
+      "collected_at": "2026-08-11 08:16:06",
+      "data_warning": ""
     },
     {
       "date": "2026-08-07",
@@ -33302,7 +33996,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 242억/ 3억/ 7억 / 2025.4Q 332억/ 60억/ 53억 / 2025.3Q 360억/ 97억/ 82억 / 2025.2Q 276억/ 37억/ 37억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/582",
-      "collected_at": "2026-08-11 08:16:06"
+      "collected_at": "2026-08-11 08:16:06",
+      "data_warning": ""
     },
     {
       "date": "2026-08-07",
@@ -33318,7 +34013,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 370억/ 82억/ 59억(E) / 2026.1Q 311억/ 54억/ 100억 / 2025.4Q 456억/ 130억/ 129억 / 2025.3Q 303억/ 65억/ 106억 / 2025.2Q 325억/ 76억/ 76억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/582",
-      "collected_at": "2026-08-11 08:16:06"
+      "collected_at": "2026-08-11 08:16:06",
+      "data_warning": ""
     },
     {
       "date": "2026-08-07",
@@ -33334,7 +34030,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/582",
-      "collected_at": "2026-08-11 08:16:06"
+      "collected_at": "2026-08-11 08:16:06",
+      "data_warning": ""
     },
     {
       "date": "2026-08-07",
@@ -33350,7 +34047,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 1,049억/ 110억/ 80억 / 2025.4Q 1,156억/ 63억/ 85억 / 2025.3Q 642억/ 55억/ 35억 / 2025.2Q 617억/ 85억/ 85억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/582",
-      "collected_at": "2026-08-11 08:16:06"
+      "collected_at": "2026-08-11 08:16:06",
+      "data_warning": ""
     },
     {
       "date": "2026-08-07",
@@ -33366,7 +34064,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 215억/ -22억/ -12억 / 2025.4Q 363억/ 31억/ 5억 / 2025.3Q 254억/ -2억/ 3억 / 2025.2Q 211억/ -13억/ -13억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/582",
-      "collected_at": "2026-08-11 08:16:06"
+      "collected_at": "2026-08-11 08:16:06",
+      "data_warning": ""
     },
     {
       "date": "2026-08-07",
@@ -33382,7 +34081,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 24,382억/ 769억/ 560억(E) / 2026.1Q 21,204억/ 381억/ 293억 / 2025.4Q 22,924억/ 643억/ 498억 / 2025.3Q 24,622억/ 976억/ 793억 / 2025.2Q 22,901억/ 694억/ 694억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/582",
-      "collected_at": "2026-08-11 08:16:06"
+      "collected_at": "2026-08-11 08:16:06",
+      "data_warning": ""
     },
     {
       "date": "2026-08-06",
@@ -33398,7 +34098,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 5,835억/ 437억/ -(E) / 2026.1Q 6,215억/ 464억/ 362억 / 2025.4Q 5,898억/ -8억/ 4억 / 2025.3Q 6,171억/ 445억/ 375억 / 2025.2Q 5,521억/ 309억/ 309억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/581",
-      "collected_at": "2026-08-10 08:53:21"
+      "collected_at": "2026-08-10 08:53:21",
+      "data_warning": ""
     },
     {
       "date": "2026-08-06",
@@ -33414,7 +34115,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 996억/ 86억/ 55억(E) / 2026.1Q 933억/ 103억/ 91억 / 2025.4Q 740억/ 18억/ -25억 / 2025.3Q 657억/ -12억/ -91억 / 2025.2Q 757억/ 25억/ 25억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/581",
-      "collected_at": "2026-08-10 08:53:21"
+      "collected_at": "2026-08-10 08:53:21",
+      "data_warning": ""
     },
     {
       "date": "2026-08-06",
@@ -33430,7 +34132,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 2,052억/ 164억/ 192억 / 2025.4Q 1,737억/ 74억/ 205억 / 2025.3Q 1,535억/ 32억/ -77억 / 2025.2Q 1,637억/ 99억/ 99억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/581",
-      "collected_at": "2026-08-10 08:53:21"
+      "collected_at": "2026-08-10 08:53:21",
+      "data_warning": ""
     },
     {
       "date": "2026-08-06",
@@ -33446,7 +34149,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 1,458억/ 103억/ 89억 / 2025.4Q 1,403억/ 79억/ 31억 / 2025.3Q 1,509억/ 41억/ 36억 / 2025.2Q 1,560억/ 53억/ 53억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/581",
-      "collected_at": "2026-08-10 08:53:21"
+      "collected_at": "2026-08-10 08:53:21",
+      "data_warning": ""
     },
     {
       "date": "2026-08-06",
@@ -33462,7 +34166,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 321억/ 95억/ 134억 / 2025.4Q 300억/ 116억/ 125억 / 2025.3Q 221억/ -15억/ 143억 / 2025.2Q 258억/ 13억/ 13억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/581",
-      "collected_at": "2026-08-10 08:53:21"
+      "collected_at": "2026-08-10 08:53:21",
+      "data_warning": ""
     },
     {
       "date": "2026-08-06",
@@ -33478,7 +34183,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 673억/ 131억/ 100억(E) / 2026.1Q 684억/ 130억/ 163억 / 2025.4Q 624억/ 95억/ 64억 / 2025.3Q 598억/ 98억/ 94억 / 2025.2Q 562억/ 104억/ 104억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/581",
-      "collected_at": "2026-08-10 08:53:21"
+      "collected_at": "2026-08-10 08:53:21",
+      "data_warning": ""
     },
     {
       "date": "2026-08-06",
@@ -33494,7 +34200,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 989억/ 160억/ 124억 / 2025.4Q 766억/ -59억/ -26억 / 2025.3Q 777억/ 49억/ 34억 / 2025.2Q 768억/ 50억/ 50억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/581",
-      "collected_at": "2026-08-10 08:53:21"
+      "collected_at": "2026-08-10 08:53:21",
+      "data_warning": ""
     },
     {
       "date": "2026-08-06",
@@ -33510,7 +34217,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 369억/ 82억/ 60억(E) / 2026.1Q 311억/ 54억/ 100억 / 2025.4Q 456억/ 130억/ 129억 / 2025.3Q 303억/ 65억/ 106억 / 2025.2Q 325억/ 76억/ 76억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/581",
-      "collected_at": "2026-08-10 08:53:21"
+      "collected_at": "2026-08-10 08:53:21",
+      "data_warning": ""
     },
     {
       "date": "2026-08-06",
@@ -33526,7 +34234,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 1,269억/ 147억/ 118억 / 2025.4Q -1,039억/ 225억/ -663억 / 2025.3Q 1,535억/ -591억/ -482억 / 2025.2Q 1,887억/ -147억/ -147억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/581",
-      "collected_at": "2026-08-10 08:53:21"
+      "collected_at": "2026-08-10 08:53:21",
+      "data_warning": ""
     },
     {
       "date": "2026-08-06",
@@ -33542,7 +34251,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 18억/ 6억/ 16억 / 2025.4Q 6억/ 15억/ 20억 / 2025.3Q 17억/ 2억/ 36억 / 2025.2Q 29억/ 2억/ 2억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/581",
-      "collected_at": "2026-08-10 08:53:21"
+      "collected_at": "2026-08-10 08:53:21",
+      "data_warning": ""
     },
     {
       "date": "2026-08-06",
@@ -33558,7 +34268,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 2,129억/ 265억/ -(E) / 2026.1Q 1,485억/ 135억/ 155억 / 2025.4Q 1,551억/ 70억/ 3억 / 2025.3Q 1,514억/ 60억/ 70억 / 2025.2Q 1,633억/ 122억/ 122억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/581",
-      "collected_at": "2026-08-10 08:53:21"
+      "collected_at": "2026-08-10 08:53:21",
+      "data_warning": ""
     },
     {
       "date": "2026-08-06",
@@ -33574,7 +34285,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 13,039억/ 1,479억/ 901억(E) / 2026.1Q 11,678억/ 1,470억/ 1,034억 / 2025.4Q 11,601억/ 1,456억/ 1,767억 / 2025.3Q 11,137억/ 1,085억/ 915억 / 2025.2Q 12,213억/ 1,752억/ 1,752억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/581",
-      "collected_at": "2026-08-10 08:53:21"
+      "collected_at": "2026-08-10 08:53:21",
+      "data_warning": ""
     },
     {
       "date": "2026-08-06",
@@ -33590,7 +34302,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 15,577억/ 762억/ 425억(E) / 2026.1Q 15,766억/ 1,078억/ 887억 / 2025.4Q 14,728억/ -727억/ -2,512억 / 2025.3Q 15,800억/ 462억/ 234억 / 2025.2Q 16,049억/ 548억/ 548억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/581",
-      "collected_at": "2026-08-10 08:53:21"
+      "collected_at": "2026-08-10 08:53:21",
+      "data_warning": ""
     },
     {
       "date": "2026-08-04",
@@ -33606,7 +34319,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/580",
-      "collected_at": "2026-08-07 08:32:01"
+      "collected_at": "2026-08-07 08:32:01",
+      "data_warning": ""
     },
     {
       "date": "2026-08-04",
@@ -33622,7 +34336,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 321억/ 95억/ 134억 / 2025.4Q 300억/ 116억/ 125억 / 2025.3Q 221억/ -15억/ 143억 / 2025.2Q 258억/ 13억/ 13억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/580",
-      "collected_at": "2026-08-07 08:32:01"
+      "collected_at": "2026-08-07 08:32:01",
+      "data_warning": ""
     },
     {
       "date": "2026-08-04",
@@ -33638,7 +34353,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 163억/ -25억/ -19억 / 2025.4Q 1,091억/ 114억/ 82억 / 2025.3Q 276억/ -10억/ 10억 / 2025.2Q 294억/ -7억/ -7억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/580",
-      "collected_at": "2026-08-07 08:32:01"
+      "collected_at": "2026-08-07 08:32:01",
+      "data_warning": ""
     },
     {
       "date": "2026-08-04",
@@ -33654,7 +34370,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 111억/ 23억/ 29억 / 2025.4Q 127억/ 12억/ 18억 / 2025.3Q 111억/ 23억/ 25억 / 2025.2Q 155억/ 57억/ 57억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/580",
-      "collected_at": "2026-08-07 08:32:01"
+      "collected_at": "2026-08-07 08:32:01",
+      "data_warning": ""
     },
     {
       "date": "2026-08-04",
@@ -33670,7 +34387,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 677억/ 26억/ 22억 / 2025.4Q 645억/ 14억/ -413억 / 2025.3Q 690억/ 32억/ 32억 / 2025.2Q 571억/ 36억/ 36억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/580",
-      "collected_at": "2026-08-07 08:32:01"
+      "collected_at": "2026-08-07 08:32:01",
+      "data_warning": ""
     },
     {
       "date": "2026-08-04",
@@ -33686,7 +34404,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 2,410억/ 10억/ 100억(E) / 2026.1Q 2,030억/ -173억/ -143억 / 2025.4Q 2,193억/ -289억/ -71억 / 2025.3Q 2,038억/ -195억/ -83억 / 2025.2Q 2,116억/ -26억/ -26억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/580",
-      "collected_at": "2026-08-07 08:32:01"
+      "collected_at": "2026-08-07 08:32:01",
+      "data_warning": ""
     },
     {
       "date": "2026-08-04",
@@ -33702,7 +34421,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/580",
-      "collected_at": "2026-08-07 08:32:01"
+      "collected_at": "2026-08-07 08:32:01",
+      "data_warning": ""
     },
     {
       "date": "2026-07-30",
@@ -33718,7 +34438,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 677억/ 26억/ 22억 / 2025.4Q 645억/ 14억/ -413억 / 2025.3Q 690억/ 32억/ 32억 / 2025.2Q 571억/ 36억/ 36억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/579",
-      "collected_at": "2026-08-06 10:01:52"
+      "collected_at": "2026-08-06 10:01:52",
+      "data_warning": ""
     },
     {
       "date": "2026-07-30",
@@ -33734,7 +34455,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 15,577억/ 751억/ 420억(E) / 2026.1Q 15,766억/ 1,078억/ 887억 / 2025.4Q 14,728억/ -727억/ -2,512억 / 2025.3Q 15,800억/ 462억/ 234억 / 2025.2Q 16,049억/ 548억/ 548억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/579",
-      "collected_at": "2026-08-06 10:01:52"
+      "collected_at": "2026-08-06 10:01:52",
+      "data_warning": ""
     },
     {
       "date": "2026-07-29",
@@ -33750,7 +34472,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 1,780억/ 197억/ 159억 / 2025.4Q 1,791억/ 66억/ 80억 / 2025.3Q 1,670억/ 145억/ 116억 / 2025.2Q 1,603억/ 115억/ 115억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/578",
-      "collected_at": "2026-08-05 09:59:46"
+      "collected_at": "2026-08-05 09:59:46",
+      "data_warning": ""
     },
     {
       "date": "2026-07-29",
@@ -33766,7 +34489,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/578",
-      "collected_at": "2026-08-05 09:59:46"
+      "collected_at": "2026-08-05 09:59:46",
+      "data_warning": ""
     },
     {
       "date": "2026-07-29",
@@ -33782,7 +34506,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 1,855억/ 409억/ 313억(E) / 2026.1Q 1,712억/ 451억/ 363억 / 2025.4Q 1,634억/ 255억/ 205억 / 2025.3Q 1,142억/ 167억/ 140억 / 2025.2Q 1,284억/ 292억/ 292억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/578",
-      "collected_at": "2026-08-05 09:59:46"
+      "collected_at": "2026-08-05 09:59:46",
+      "data_warning": ""
     },
     {
       "date": "2026-07-29",
@@ -33798,7 +34523,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/578",
-      "collected_at": "2026-08-05 09:59:46"
+      "collected_at": "2026-08-05 09:59:46",
+      "data_warning": ""
     },
     {
       "date": "2026-07-29",
@@ -33814,7 +34540,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 16,630억/ 3,970억/ 3,386억(E) / 2026.1Q 17,036억/ 3,645억/ 3,782억 / 2025.4Q 17,138억/ 2,429억/ 2,822억 / 2025.3Q 18,269억/ 4,653억/ 4,187억 / 2025.2Q 15,479억/ 3,499억/ 3,499억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/578",
-      "collected_at": "2026-08-05 09:59:46"
+      "collected_at": "2026-08-05 09:59:46",
+      "data_warning": ""
     },
     {
       "date": "2026-07-27",
@@ -33830,7 +34557,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 1,094억/ 45억/ 198억 / 2025.4Q 1,005억/ -10억/ 107억 / 2025.3Q 1,104억/ 33억/ 158억 / 2025.2Q 1,200억/ 52억/ 52억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/577",
-      "collected_at": "2026-08-03 10:52:18"
+      "collected_at": "2026-08-03 10:52:18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-27",
@@ -33846,7 +34574,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 375억/ 56억/ 66억 / 2025.4Q 463억/ 100억/ 97억 / 2025.3Q 307억/ 24억/ 43억 / 2025.2Q 288억/ 23억/ 23억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/577",
-      "collected_at": "2026-08-03 10:52:18"
+      "collected_at": "2026-08-03 10:52:18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-27",
@@ -33862,7 +34591,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 18억/ 6억/ 16억 / 2025.4Q 6억/ 15억/ 20억 / 2025.3Q 17억/ 2억/ 36억 / 2025.2Q 29억/ 2억/ 2억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/577",
-      "collected_at": "2026-08-03 10:52:18"
+      "collected_at": "2026-08-03 10:52:18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-27",
@@ -33878,7 +34608,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 692억/ 35억/ 32억 / 2025.4Q 649억/ 28억/ 28억 / 2025.3Q 642억/ 33억/ 31억 / 2025.2Q 711억/ 29억/ 29억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/577",
-      "collected_at": "2026-08-03 10:52:18"
+      "collected_at": "2026-08-03 10:52:18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-27",
@@ -33894,7 +34625,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 1,826억/ 409억/ 308억(E) / 2026.1Q 1,712억/ 451억/ 363억 / 2025.4Q 1,634억/ 255억/ 205억 / 2025.3Q 1,142억/ 167억/ 140억 / 2025.2Q 1,284억/ 292억/ 292억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/577",
-      "collected_at": "2026-08-03 10:52:18"
+      "collected_at": "2026-08-03 10:52:18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-24",
@@ -33910,7 +34642,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/576",
-      "collected_at": "2026-07-29 10:00:05"
+      "collected_at": "2026-07-29 10:00:05",
+      "data_warning": ""
     },
     {
       "date": "2026-07-24",
@@ -33926,7 +34659,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 692억/ 35억/ 32억 / 2025.4Q 649억/ 28억/ 28억 / 2025.3Q 642억/ 33억/ 31억 / 2025.2Q 711억/ 29억/ 29억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/576",
-      "collected_at": "2026-07-29 10:00:05"
+      "collected_at": "2026-07-29 10:00:05",
+      "data_warning": ""
     },
     {
       "date": "2026-07-24",
@@ -33942,7 +34676,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 467억/ 44억/ 35억(E) / 2026.1Q 438억/ 37억/ 27억 / 2025.4Q 450억/ 47억/ 34억 / 2025.3Q 455억/ 45억/ 37억 / 2025.2Q 449억/ 42억/ 42억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/576",
-      "collected_at": "2026-07-29 10:00:05"
+      "collected_at": "2026-07-29 10:00:05",
+      "data_warning": ""
     },
     {
       "date": "2026-07-24",
@@ -33958,7 +34693,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/576",
-      "collected_at": "2026-07-29 10:00:05"
+      "collected_at": "2026-07-29 10:00:05",
+      "data_warning": ""
     },
     {
       "date": "2026-07-24",
@@ -33974,7 +34710,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 763억/ 67억/ 98억 / 2025.4Q 770억/ 51억/ 35억 / 2025.3Q 747억/ 55억/ 73억 / 2025.2Q 767억/ 30억/ 30억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/576",
-      "collected_at": "2026-07-29 10:00:05"
+      "collected_at": "2026-07-29 10:00:05",
+      "data_warning": ""
     },
     {
       "date": "2026-07-23",
@@ -33990,7 +34727,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 57,196억/ 5,376억/ 3,259억(E) / 2026.1Q 53,139억/ 5,070억/ 3,724억 / 2025.4Q 54,562억/ 5,468억/ 911억 / 2025.3Q 54,127억/ 5,860억/ 3,896억 / 2025.2Q 53,697억/ 3,536억/ 3,536억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/575",
-      "collected_at": "2026-07-28 09:58:32"
+      "collected_at": "2026-07-28 09:58:32",
+      "data_warning": ""
     },
     {
       "date": "2026-07-23",
@@ -34006,7 +34744,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 425억/ 89억/ 77억 / 2025.4Q 412억/ 69억/ 74억 / 2025.3Q 395억/ 62억/ 48억 / 2025.2Q 392억/ 58억/ 58억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/575",
-      "collected_at": "2026-07-28 09:58:32"
+      "collected_at": "2026-07-28 09:58:32",
+      "data_warning": ""
     },
     {
       "date": "2026-07-23",
@@ -34022,7 +34761,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 554억/ 44억/ 123억 / 2025.4Q 660억/ 94억/ 54억 / 2025.3Q 695억/ 128억/ 118억 / 2025.2Q 608억/ 122억/ 122억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/575",
-      "collected_at": "2026-07-28 09:58:32"
+      "collected_at": "2026-07-28 09:58:32",
+      "data_warning": ""
     },
     {
       "date": "2026-07-23",
@@ -34038,7 +34778,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 3,236억/ 90억/ -(E) / 2026.1Q 2,703억/ 113억/ 85억 / 2025.4Q 3,350억/ -25억/ 34억 / 2025.3Q 4,030억/ 284억/ 374억 / 2025.2Q 3,370억/ -27억/ -27억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/575",
-      "collected_at": "2026-07-28 09:58:32"
+      "collected_at": "2026-07-28 09:58:32",
+      "data_warning": ""
     },
     {
       "date": "2026-07-23",
@@ -34054,7 +34795,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 242억/ 3억/ 7억 / 2025.4Q 332억/ 60억/ 53억 / 2025.3Q 360억/ 97억/ 82억 / 2025.2Q 276억/ 37억/ 37억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/575",
-      "collected_at": "2026-07-28 09:58:32"
+      "collected_at": "2026-07-28 09:58:32",
+      "data_warning": ""
     },
     {
       "date": "2026-07-23",
@@ -34070,7 +34812,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/575",
-      "collected_at": "2026-07-28 09:58:32"
+      "collected_at": "2026-07-28 09:58:32",
+      "data_warning": ""
     },
     {
       "date": "2026-07-23",
@@ -34086,7 +34829,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 2,637억/ 186억/ 10억(E) / 2026.1Q 275억/ 49억/ -51억 / 2025.4Q 2,480억/ 412억/ 205억 / 2025.3Q 464억/ 12억/ -51억 / 2025.2Q 653억/ 96억/ 96억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/575",
-      "collected_at": "2026-07-28 09:58:32"
+      "collected_at": "2026-07-28 09:58:32",
+      "data_warning": ""
     },
     {
       "date": "2026-07-23",
@@ -34102,7 +34846,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 68,973억/ 11,159억/ 4,932억(E) / 2026.1Q 68,423억/ 12,586억/ 8,267억 / 2025.4Q 64,873억/ 7,762억/ 2,505억 / 2025.3Q 65,359억/ 8,706억/ 4,077억 / 2025.2Q 59,380억/ 4,846억/ 4,846억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/575",
-      "collected_at": "2026-07-28 09:58:32"
+      "collected_at": "2026-07-28 09:58:32",
+      "data_warning": ""
     },
     {
       "date": "2026-07-23",
@@ -34118,7 +34863,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 567억/ 66억/ 90억 / 2025.4Q 573억/ 59억/ 66억 / 2025.3Q 553억/ 84억/ 59억 / 2025.2Q 616억/ 77억/ 77억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/575",
-      "collected_at": "2026-07-28 09:58:32"
+      "collected_at": "2026-07-28 09:58:32",
+      "data_warning": ""
     },
     {
       "date": "2026-07-22",
@@ -34134,7 +34880,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 3,278억/ 90억/ -(E) / 2026.1Q 2,703억/ 113억/ 85억 / 2025.4Q 3,350억/ -25억/ 34억 / 2025.3Q 4,030억/ 284억/ 374억 / 2025.2Q 3,370억/ -27억/ -27억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/574",
-      "collected_at": "2026-07-24 09:37:58"
+      "collected_at": "2026-07-24 09:37:58",
+      "data_warning": ""
     },
     {
       "date": "2026-07-22",
@@ -34150,7 +34897,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 1,132억/ 112억/ 146억 / 2025.4Q 1,289억/ 138억/ 100억 / 2025.3Q 1,300억/ 92억/ 126억 / 2025.2Q 959억/ 10억/ 10억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/574",
-      "collected_at": "2026-07-24 09:37:58"
+      "collected_at": "2026-07-24 09:37:58",
+      "data_warning": ""
     },
     {
       "date": "2026-07-22",
@@ -34166,7 +34914,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 18억/ 6억/ 16억 / 2025.4Q 6억/ 15억/ 20억 / 2025.3Q 17억/ 2억/ 36억 / 2025.2Q 29억/ 2억/ 2억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/574",
-      "collected_at": "2026-07-24 09:37:58"
+      "collected_at": "2026-07-24 09:37:58",
+      "data_warning": ""
     },
     {
       "date": "2026-07-22",
@@ -34182,7 +34931,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 7,820억/ 864억/ 359억(E) / 2026.1Q 7,309억/ 836억/ 303억 / 2025.4Q 7,264억/ 793억/ 281억 / 2025.3Q 7,580억/ 890억/ 387억 / 2025.2Q 7,488억/ 772억/ 772억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/574",
-      "collected_at": "2026-07-24 09:37:58"
+      "collected_at": "2026-07-24 09:37:58",
+      "data_warning": ""
     },
     {
       "date": "2026-07-22",
@@ -34198,7 +34948,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 2,587억/ 185억/ 10억(E) / 2026.1Q 275억/ 49억/ -51억 / 2025.4Q 2,480억/ 412억/ 205억 / 2025.3Q 464억/ 12억/ -51억 / 2025.2Q 653억/ 96억/ 96억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/574",
-      "collected_at": "2026-07-24 09:37:58"
+      "collected_at": "2026-07-24 09:37:58",
+      "data_warning": ""
     },
     {
       "date": "2026-07-22",
@@ -34214,7 +34965,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/574",
-      "collected_at": "2026-07-24 09:37:58"
+      "collected_at": "2026-07-24 09:37:58",
+      "data_warning": ""
     },
     {
       "date": "2026-07-21",
@@ -34230,7 +34982,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 3,207억/ 89억/ -(E) / 2026.1Q 2,703억/ 113억/ 85억 / 2025.4Q 3,350억/ -25억/ 34억 / 2025.3Q 4,030억/ 284억/ 374억 / 2025.2Q 3,370억/ -27억/ -27억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/573",
-      "collected_at": "2026-07-23 09:40:30"
+      "collected_at": "2026-07-23 09:40:30",
+      "data_warning": ""
     },
     {
       "date": "2026-07-21",
@@ -34246,7 +34999,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 295억/ 40억/ 36억 / 2025.4Q 284억/ 30억/ 54억 / 2025.3Q 291억/ 36억/ 32억 / 2025.2Q 270억/ 26억/ 26억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/573",
-      "collected_at": "2026-07-23 09:40:30"
+      "collected_at": "2026-07-23 09:40:30",
+      "data_warning": ""
     },
     {
       "date": "2026-07-21",
@@ -34262,7 +35016,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 850억/ 107억/ 90억 / 2025.4Q 975억/ 191억/ 166억 / 2025.3Q 806억/ 75억/ 47억 / 2025.2Q 806억/ 80억/ 80억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/573",
-      "collected_at": "2026-07-23 09:40:30"
+      "collected_at": "2026-07-23 09:40:30",
+      "data_warning": ""
     },
     {
       "date": "2026-07-20",
@@ -34278,7 +35033,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 425억/ 89억/ 77억 / 2025.4Q 412억/ 69억/ 74억 / 2025.3Q 395억/ 62억/ 48억 / 2025.2Q 392억/ 58억/ 58억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/572",
-      "collected_at": "2026-07-22 09:41:44"
+      "collected_at": "2026-07-22 09:41:44",
+      "data_warning": ""
     },
     {
       "date": "2026-07-20",
@@ -34294,7 +35050,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 3,194억/ 90억/ -(E) / 2026.1Q 2,703억/ 113억/ 85억 / 2025.4Q 3,350억/ -25억/ 34억 / 2025.3Q 4,030억/ 284억/ 374억 / 2025.2Q 3,370억/ -27억/ -27억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/572",
-      "collected_at": "2026-07-22 09:41:44"
+      "collected_at": "2026-07-22 09:41:44",
+      "data_warning": ""
     },
     {
       "date": "2026-07-20",
@@ -34310,7 +35067,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 18억/ 6억/ 16억 / 2025.4Q 6억/ 15억/ 20억 / 2025.3Q 17억/ 2억/ 36억 / 2025.2Q 29억/ 2억/ 2억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/572",
-      "collected_at": "2026-07-22 09:41:44"
+      "collected_at": "2026-07-22 09:41:44",
+      "data_warning": ""
     },
     {
       "date": "2026-07-20",
@@ -34326,7 +35084,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 850억/ 107억/ 90억 / 2025.4Q 975억/ 191억/ 166억 / 2025.3Q 806억/ 75억/ 47억 / 2025.2Q 806억/ 80억/ 80억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/572",
-      "collected_at": "2026-07-22 09:41:44"
+      "collected_at": "2026-07-22 09:41:44",
+      "data_warning": ""
     },
     {
       "date": "2026-07-16",
@@ -34342,7 +35101,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/571",
-      "collected_at": "2026-07-21 22:01:16"
+      "collected_at": "2026-07-21 22:01:16",
+      "data_warning": ""
     },
     {
       "date": "2026-07-16",
@@ -34358,7 +35118,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 353억/ 36억/ 82억 / 2025.4Q 287억/ 44억/ 11억 / 2025.3Q 270억/ 44억/ 221억 / 2025.2Q 402억/ 218억/ 218억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/571",
-      "collected_at": "2026-07-21 22:01:16"
+      "collected_at": "2026-07-21 22:01:16",
+      "data_warning": ""
     },
     {
       "date": "2026-07-16",
@@ -34374,7 +35135,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 328억/ -27억/ -28억 / 2025.4Q 331억/ -14억/ -33억 / 2025.3Q 326억/ -21억/ -24억 / 2025.2Q 318억/ -16억/ -16억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/571",
-      "collected_at": "2026-07-21 22:01:16"
+      "collected_at": "2026-07-21 22:01:16",
+      "data_warning": ""
     },
     {
       "date": "2026-07-16",
@@ -34390,7 +35152,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 7,735억/ 868억/ 353억(E) / 2026.1Q 7,309억/ 836억/ 303억 / 2025.4Q 7,264억/ 793억/ 281억 / 2025.3Q 7,580억/ 890억/ 387억 / 2025.2Q 7,488억/ 772억/ 772억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/571",
-      "collected_at": "2026-07-21 22:01:16"
+      "collected_at": "2026-07-21 22:01:16",
+      "data_warning": ""
     },
     {
       "date": "2026-07-16",
@@ -34406,7 +35169,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 1,306억/ 112억/ 97억 / 2025.4Q 1,237억/ -40억/ -17억 / 2025.3Q 1,220억/ 14억/ 2억 / 2025.2Q 1,250억/ 6억/ 6억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/571",
-      "collected_at": "2026-07-21 22:01:16"
+      "collected_at": "2026-07-21 22:01:16",
+      "data_warning": ""
     },
     {
       "date": "2026-07-16",
@@ -34422,7 +35186,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/571",
-      "collected_at": "2026-07-21 22:01:16"
+      "collected_at": "2026-07-21 22:01:16",
+      "data_warning": ""
     },
     {
       "date": "2026-07-16",
@@ -34438,7 +35203,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/571",
-      "collected_at": "2026-07-21 22:01:16"
+      "collected_at": "2026-07-21 22:01:16",
+      "data_warning": ""
     },
     {
       "date": "2026-07-15",
@@ -34454,7 +35220,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 777억/ 30억/ 19억 / 2025.4Q 823억/ -3억/ 2억 / 2025.3Q 764억/ 4억/ -12억 / 2025.2Q 787억/ 30억/ 30억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/570",
-      "collected_at": "2026-07-20 10:21:34"
+      "collected_at": "2026-07-20 10:21:34",
+      "data_warning": ""
     },
     {
       "date": "2026-07-15",
@@ -34470,7 +35237,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/570",
-      "collected_at": "2026-07-20 10:21:34"
+      "collected_at": "2026-07-20 10:21:34",
+      "data_warning": ""
     },
     {
       "date": "2026-07-15",
@@ -34486,7 +35254,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/570",
-      "collected_at": "2026-07-20 10:21:34"
+      "collected_at": "2026-07-20 10:21:34",
+      "data_warning": ""
     },
     {
       "date": "2026-07-15",
@@ -34502,7 +35271,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/570",
-      "collected_at": "2026-07-20 10:21:34"
+      "collected_at": "2026-07-20 10:21:34",
+      "data_warning": ""
     },
     {
       "date": "2026-07-15",
@@ -34518,7 +35288,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 314억/ 60억/ 57억(E) / 2026.1Q 268억/ 35억/ 28억 / 2025.4Q 241억/ 23억/ 19억 / 2025.3Q 204억/ 10억/ 13억 / 2025.2Q 192억/ 29억/ 29억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/570",
-      "collected_at": "2026-07-20 10:21:34"
+      "collected_at": "2026-07-20 10:21:34",
+      "data_warning": ""
     },
     {
       "date": "2026-07-15",
@@ -34534,7 +35305,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 989억/ 160억/ 124억 / 2025.4Q 766억/ -59억/ -26억 / 2025.3Q 777억/ 49억/ 34억 / 2025.2Q 768억/ 50억/ 50억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/570",
-      "collected_at": "2026-07-20 10:21:34"
+      "collected_at": "2026-07-20 10:21:34",
+      "data_warning": ""
     },
     {
       "date": "2026-07-15",
@@ -34550,7 +35322,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 73억/ 10억/ 25억 / 2025.4Q 54억/ 10억/ 29억 / 2025.3Q 46억/ 7억/ 53억 / 2025.2Q 53억/ 8억/ 8억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/570",
-      "collected_at": "2026-07-20 10:21:34"
+      "collected_at": "2026-07-20 10:21:34",
+      "data_warning": ""
     },
     {
       "date": "2026-07-15",
@@ -34566,7 +35339,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 353억/ 36억/ 82억 / 2025.4Q 287억/ 44억/ 11억 / 2025.3Q 270억/ 44억/ 221억 / 2025.2Q 402억/ 218억/ 218억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/570",
-      "collected_at": "2026-07-20 10:21:34"
+      "collected_at": "2026-07-20 10:21:34",
+      "data_warning": ""
     },
     {
       "date": "2026-07-15",
@@ -34582,7 +35356,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/570",
-      "collected_at": "2026-07-20 10:21:34"
+      "collected_at": "2026-07-20 10:21:34",
+      "data_warning": ""
     },
     {
       "date": "2026-07-15",
@@ -34598,7 +35373,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/570",
-      "collected_at": "2026-07-20 10:21:34"
+      "collected_at": "2026-07-20 10:21:34",
+      "data_warning": ""
     },
     {
       "date": "2026-07-14",
@@ -34614,7 +35390,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 777억/ 30억/ 19억 / 2025.4Q 823억/ -3억/ 2억 / 2025.3Q 764억/ 4억/ -12억 / 2025.2Q 787억/ 30억/ 30억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-14",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-14",
@@ -34630,7 +35407,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 1,090억/ 107억/ 133억 / 2025.4Q 1,033억/ 54억/ 44억 / 2025.3Q 1,063억/ 105억/ 127억 / 2025.2Q 1,060억/ 93억/ 93억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-14",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-14",
@@ -34646,7 +35424,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-14",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-14",
@@ -34662,7 +35441,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-14",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-14",
@@ -34678,7 +35458,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-14",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-14",
@@ -34694,7 +35475,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-14",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-14",
@@ -34710,7 +35492,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 7,610억/ 865억/ 358억(E) / 2026.1Q 7,309억/ 836억/ 303억 / 2025.4Q 7,264억/ 793억/ 281억 / 2025.3Q 7,580억/ 890억/ 387억 / 2025.2Q 7,488억/ 772억/ 772억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-14",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-14",
@@ -34726,7 +35509,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-14",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-13",
@@ -34742,7 +35526,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 5,786억/ 430억/ -(E) / 2026.1Q 6,215억/ 464억/ 362억 / 2025.4Q 5,898억/ -8억/ 4억 / 2025.3Q 6,171억/ 445억/ 375억 / 2025.2Q 5,521억/ 309억/ 309억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-13",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-13",
@@ -34758,7 +35543,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q -/ 16,769억/ 12,619억(E) / 2026.1Q 290,048억/ 16,536억/ 12,307억 / 2025.4Q 171,488억/ 8,904억/ 5,776억 / 2025.3Q 108,930억/ 14,782억/ 11,358억 / 2025.2Q 239,818억/ 14,933억/ 14,933억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-13",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-13",
@@ -34774,7 +35560,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 990억/ 89억/ 46억(E) / 2026.1Q 933억/ 103억/ 91억 / 2025.4Q 740억/ 18억/ -25억 / 2025.3Q 657억/ -12억/ -91억 / 2025.2Q 757억/ 25억/ 25억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-13",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-13",
@@ -34790,7 +35577,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-13",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-13",
@@ -34806,7 +35594,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 69,168억/ 11,694억/ 4,928억(E) / 2026.1Q 68,423억/ 12,586억/ 8,267억 / 2025.4Q 64,873억/ 7,762억/ 2,505억 / 2025.3Q 65,359억/ 8,706억/ 4,077억 / 2025.2Q 59,380억/ 4,846억/ 4,846억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-13",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-10",
@@ -34822,7 +35611,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-10",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-10",
@@ -34838,7 +35628,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 321억/ 95억/ 134억 / 2025.4Q 300억/ 116억/ 125억 / 2025.3Q 221억/ -15억/ 143억 / 2025.2Q 258억/ 13억/ 13억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-10",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-10",
@@ -34854,7 +35645,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 989억/ 160억/ 124억 / 2025.4Q 766억/ -59억/ -26억 / 2025.3Q 777억/ 49억/ 34억 / 2025.2Q 768억/ 50억/ 50억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-10",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-10",
@@ -34870,7 +35662,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-10",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-10",
@@ -34886,7 +35679,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 12,987억/ 1,463억/ -(E) / 2026.1Q 11,678억/ 1,470억/ 1,034억 / 2025.4Q 11,601억/ 1,456억/ 1,767억 / 2025.3Q 11,137억/ 1,085억/ 915억 / 2025.2Q 12,213억/ 1,752억/ 1,752억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-10",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-10",
@@ -34902,7 +35696,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-10",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-10",
@@ -34918,7 +35713,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q -/ 26,100억/ 18,788억(E) / 2026.1Q 306,296억/ 27,276억/ 19,165억 / 2025.4Q 224,189억/ 17,567억/ 7,388억 / 2025.3Q 149,661억/ 23,350억/ 16,552억 / 2025.2Q 241,229억/ 21,330억/ 21,330억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-10",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-09",
@@ -34934,7 +35730,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 11억/ -19억/ -18억 / 2025.4Q 49억/ -2억/ -4억 / 2025.3Q 38억/ -7억/ -6억 / 2025.2Q 7억/ -12억/ -12억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-09",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-09",
@@ -34950,7 +35747,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 315억/ -11억/ -9억 / 2025.4Q 421억/ 44억/ 36억 / 2025.3Q 233억/ -4억/ -2억 / 2025.2Q 226억/ 3억/ 3억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-09",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-08",
@@ -34966,7 +35764,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 5,870억/ 3억/ -175억 / 2025.4Q 5,705억/ -733억/ -1,099억 / 2025.3Q 5,803억/ -261억/ -406억 / 2025.2Q 6,170억/ -90억/ -90억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-08",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-08",
@@ -34982,7 +35781,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 11억/ -19억/ -18억 / 2025.4Q 49억/ -2억/ -4억 / 2025.3Q 38억/ -7억/ -6억 / 2025.2Q 7억/ -12억/ -12억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-08",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-08",
@@ -34998,7 +35798,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-08",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-08",
@@ -35014,7 +35815,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 595억/ -58억/ -58억 / 2025.4Q 957억/ 68억/ 2억 / 2025.3Q 575억/ -28억/ -25억 / 2025.2Q 701억/ 7억/ 7억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-08",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-08",
@@ -35030,7 +35832,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-08",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-07",
@@ -35046,7 +35849,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 3,200억/ 90억/ 110억(E) / 2026.1Q 2,703억/ 113억/ 85억 / 2025.4Q 3,350억/ -25억/ 34억 / 2025.3Q 4,030억/ 284억/ 374억 / 2025.2Q 3,370억/ -27억/ -27억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-07",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-07",
@@ -35062,7 +35866,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-07",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-07",
@@ -35078,7 +35883,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 173억/ 7억/ 132억 / 2025.4Q 158억/ 4억/ 499억 / 2025.3Q 102억/ -9억/ -4억 / 2025.2Q 202억/ -28억/ -28억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-07",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-07",
@@ -35094,7 +35900,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 1,049억/ 110억/ 80억 / 2025.4Q 1,156억/ 63억/ 85억 / 2025.3Q 642억/ 55억/ 35억 / 2025.2Q 617억/ 85억/ 85억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-07",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-07",
@@ -35110,7 +35917,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-07",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-07",
@@ -35126,7 +35934,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-07",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-06",
@@ -35142,7 +35951,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 2,078억/ 388억/ 257억 / 2025.4Q 1,782억/ 193억/ 78억 / 2025.3Q 1,688억/ 226억/ 108억 / 2025.2Q 1,507억/ 156억/ 156억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-06",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-06",
@@ -35158,7 +35968,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-06",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-06",
@@ -35174,7 +35985,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-06",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-06",
@@ -35190,7 +36002,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 276억/ 15억/ 58억 / 2025.4Q 283억/ 31억/ 52억 / 2025.3Q 343억/ 70억/ 113억 / 2025.2Q 359억/ 88억/ 88억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-06",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-06",
@@ -35206,7 +36019,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 745억/ 54억/ 61억 / 2025.4Q 939억/ 38억/ 56억 / 2025.3Q 972억/ 45억/ 83억 / 2025.2Q 1,054억/ 43억/ 43억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-06",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-06",
@@ -35222,7 +36036,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-06",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-06",
@@ -35238,7 +36053,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-06",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-06",
@@ -35254,7 +36070,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-06",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-06",
@@ -35270,7 +36087,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-06",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-06",
@@ -35286,7 +36104,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q -/ 24,923억/ 17,619억(E) / 2026.1Q 306,296억/ 27,276억/ 19,165억 / 2025.4Q 224,189억/ 17,567억/ 7,388억 / 2025.3Q 149,661억/ 23,350억/ 16,552억 / 2025.2Q 241,229억/ 21,330억/ 21,330억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-06",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-06",
@@ -35302,7 +36121,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 763억/ 67억/ 98억 / 2025.4Q 770억/ 51억/ 35억 / 2025.3Q 747억/ 55억/ 73억 / 2025.2Q 767억/ 30억/ 30억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-06",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-03",
@@ -35318,7 +36138,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-03",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-03",
@@ -35334,7 +36155,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 1,780억/ 197억/ 159억 / 2025.4Q 1,791억/ 66억/ 80억 / 2025.3Q 1,670억/ 145억/ 116억 / 2025.2Q 1,603억/ 115억/ 115억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-03",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-03",
@@ -35350,7 +36172,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 219억/ -7억/ 0억(E) / 2026.1Q 128억/ -19억/ -14억 / 2025.4Q 403억/ 41억/ 56억 / 2025.3Q 99억/ -49억/ -50억 / 2025.2Q 251억/ 16억/ 16억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-03",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-03",
@@ -35366,7 +36189,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q -/ 21,803억/ 16,430억(E) / 2026.1Q 148,145억/ 21,545억/ 16,491억 / 2025.4Q 158,271억/ 11,103억/ 5,380억 / 2025.3Q 95,148억/ 19,546억/ 14,522억 / 2025.2Q 232,240억/ 20,143억/ 20,143억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-03",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-03",
@@ -35382,7 +36206,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 489억/ 11억/ 5억 / 2025.4Q 396억/ -31억/ -123억 / 2025.3Q 392억/ 29억/ 7억 / 2025.2Q 358억/ 36억/ 36억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-03",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-03",
@@ -35398,7 +36223,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 290억/ 0억/ 25억 / 2025.4Q 285억/ -16억/ -8억 / 2025.3Q 227억/ -78억/ -50억 / 2025.2Q 243억/ -58억/ -58억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-03",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-03",
@@ -35414,7 +36240,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-03",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-02",
@@ -35430,7 +36257,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 8,321억/ 933억/ 669억(E) / 2026.1Q 7,280억/ 789억/ 600억 / 2025.4Q 6,555억/ 478억/ 609억 / 2025.3Q 6,830억/ 583억/ 424억 / 2025.2Q 7,308억/ 735억/ 735억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-02",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-02",
@@ -35446,7 +36274,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-02",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-02",
@@ -35462,7 +36291,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 176억/ 4억/ 8억 / 2025.4Q 233억/ 27억/ 87억 / 2025.3Q 203억/ 8억/ 9억 / 2025.2Q 154억/ 3억/ 3억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-02",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-02",
@@ -35478,7 +36308,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 821억/ 22억/ 36억 / 2025.4Q 901억/ 60억/ 4억 / 2025.3Q 876억/ 2억/ 2억 / 2025.2Q 983억/ 26억/ 26억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-02",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-02",
@@ -35494,7 +36325,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 7,636억/ 278억/ 197억 / 2025.4Q 6,137억/ 79억/ 31억 / 2025.3Q 6,494억/ 261억/ 187억 / 2025.2Q 6,433억/ 232억/ 232억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-02",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-01",
@@ -35510,7 +36342,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 3,414억/ 223억/ 260억 / 2025.4Q 3,074억/ 97억/ 84억 / 2025.3Q 2,517억/ 121억/ 79억 / 2025.2Q 2,900억/ 201억/ 201억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-01",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-01",
@@ -35526,7 +36359,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 449억/ -5억/ -8억 / 2025.4Q 479억/ -17억/ -28억 / 2025.3Q 508억/ 5억/ -5억 / 2025.2Q 542억/ 22억/ 22억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-01",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-01",
@@ -35542,7 +36376,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 518억/ 185억/ 207억(E) / 2026.1Q 280억/ 92억/ 201억 / 2025.4Q 514억/ 142억/ 198억 / 2025.3Q 906억/ 412억/ 389억 / 2025.2Q 347억/ 84억/ 84억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-01",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-01",
@@ -35558,7 +36393,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 1,635억/ 457억/ 387억(E) / 2026.1Q 1,566억/ 472억/ 410억 / 2025.4Q 1,427억/ 219억/ 194억 / 2025.3Q 1,041억/ 234억/ 206억 / 2025.2Q 1,085억/ 206억/ 206억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-01",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-01",
@@ -35574,7 +36410,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 1,320억/ 365억/ -(E) / 2026.1Q 1,507억/ 420억/ 400억 / 2025.4Q 1,239억/ 198억/ 219억 / 2025.3Q 1,044억/ 115억/ 118억 / 2025.2Q 1,176억/ 148억/ 148억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-01",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-01",
@@ -35590,7 +36427,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-01",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-01",
@@ -35606,7 +36444,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-01",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-01",
@@ -35622,7 +36461,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-01",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-01",
@@ -35638,7 +36478,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 1,202억/ 245억/ -(E) / 2026.1Q 1,019억/ 188억/ 228억 / 2025.4Q 999억/ 175억/ 169억 / 2025.3Q 623억/ 52억/ 86억 / 2025.2Q 1,049억/ 197억/ 197억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-01",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-01",
@@ -35654,7 +36495,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 2,452억/ 269억/ 288억(E) / 2026.1Q 1,649억/ 107억/ 221억 / 2025.4Q 2,750억/ 172억/ 328억 / 2025.3Q 2,684억/ 275억/ 283억 / 2025.2Q 2,422억/ 365억/ 365억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-01",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-01",
@@ -35670,7 +36512,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 4,607억/ 432억/ 260억(E) / 2026.1Q 4,224억/ 137억/ 144억 / 2025.4Q 3,934억/ 103억/ -1,168억 / 2025.3Q 3,728억/ 124억/ 67억 / 2025.2Q 3,408억/ 55억/ 55억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-01",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-01",
@@ -35686,7 +36529,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-01",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-01",
@@ -35702,7 +36546,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 927억/ 285억/ 228억(E) / 2026.1Q 889억/ 301억/ 256억 / 2025.4Q 508억/ 93억/ 112억 / 2025.3Q 364억/ 90억/ 113억 / 2025.2Q 392억/ 44억/ 44억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-01",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-01",
@@ -35718,7 +36563,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 2,623억/ 71억/ 90억 / 2025.4Q 3,708억/ 69억/ 113억 / 2025.3Q 1,353억/ 19억/ 27억 / 2025.2Q 1,288억/ 22억/ 22억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-01",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-01",
@@ -35734,7 +36580,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 157억/ 10억/ 14억 / 2025.4Q 152억/ 5억/ -33억 / 2025.3Q 122억/ -9억/ -6억 / 2025.2Q 165억/ -17억/ -17억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-01",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-01",
@@ -35750,7 +36597,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 176억/ 4억/ 8억 / 2025.4Q 233억/ 27억/ 87억 / 2025.3Q 203억/ 8억/ 9억 / 2025.2Q 154억/ 3억/ 3억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-01",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-07-01",
@@ -35766,7 +36614,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 5,406억/ 175억/ 140억(E) / 2026.1Q 4,534억/ 121억/ 108억 / 2025.4Q 4,959억/ 98억/ 435억 / 2025.3Q 5,234억/ 154억/ 76억 / 2025.2Q 5,312억/ 162억/ 162억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-07-01",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-30",
@@ -35782,7 +36631,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-30",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-30",
@@ -35798,7 +36648,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 518억/ 183억/ 202억(E) / 2026.1Q 280억/ 92억/ 201억 / 2025.4Q 514억/ 142억/ 198억 / 2025.3Q 906억/ 412억/ 389억 / 2025.2Q 347억/ 84억/ 84억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-30",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-30",
@@ -35814,7 +36665,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 1,654억/ 468억/ 383억(E) / 2026.1Q 1,566억/ 472억/ 410억 / 2025.4Q 1,427억/ 219억/ 194억 / 2025.3Q 1,041억/ 234억/ 206억 / 2025.2Q 1,085억/ 206억/ 206억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-30",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-30",
@@ -35830,7 +36682,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 1,099억/ 259억/ 248억(E) / 2026.1Q 972억/ 222억/ 246억 / 2025.4Q 1,170억/ 128억/ 101억 / 2025.3Q 676억/ 84억/ 121억 / 2025.2Q 821억/ 204억/ 204억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-30",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-30",
@@ -35846,7 +36699,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-30",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-30",
@@ -35862,7 +36716,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 680억/ 121억/ 92억(E) / 2026.1Q 684억/ 130억/ 163억 / 2025.4Q 624억/ 95억/ 64억 / 2025.3Q 598억/ 98억/ 94억 / 2025.2Q 562억/ 104억/ 104억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-30",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-30",
@@ -35878,7 +36733,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-30",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-30",
@@ -35894,7 +36750,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 4,644억/ 428억/ 258억(E) / 2026.1Q 4,224억/ 137억/ 144억 / 2025.4Q 3,934억/ 103억/ -1,168억 / 2025.3Q 3,728억/ 124억/ 67억 / 2025.2Q 3,408억/ 55억/ 55억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-30",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-30",
@@ -35910,7 +36767,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 1,988억/ 110억/ -(E) / 2026.1Q 2,459억/ 158억/ 132억 / 2025.4Q 1,992억/ 128억/ 108억 / 2025.3Q 1,638억/ 76억/ 62억 / 2025.2Q 1,783억/ 98억/ 98억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-30",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-30",
@@ -35926,7 +36784,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-30",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-30",
@@ -35942,7 +36801,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 207억/ 49억/ 59억 / 2025.4Q 166억/ 18억/ 23억 / 2025.3Q 226억/ 60억/ 64억 / 2025.2Q 68억/ 10억/ 10억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-30",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-30",
@@ -35958,7 +36818,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 157억/ 10억/ 14억 / 2025.4Q 152억/ 5억/ -33억 / 2025.3Q 122억/ -9억/ -6억 / 2025.2Q 165억/ -17억/ -17억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-30",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-30",
@@ -35974,7 +36835,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 178억/ 38억/ -(E) / 2026.1Q 60억/ -10억/ 6억 / 2025.4Q 317억/ 111억/ 123억 / 2025.3Q 72억/ 9억/ 21억 / 2025.2Q 89억/ 20억/ 20억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-30",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-30",
@@ -35990,7 +36852,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 108억/ 0억/ 27억 / 2025.4Q 116억/ 1억/ -22억 / 2025.3Q 114억/ -4억/ 0억 / 2025.2Q 98억/ -10억/ -10억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-30",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-30",
@@ -36006,7 +36869,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 5,470억/ 175억/ 140억(E) / 2026.1Q 4,534억/ 121억/ 108억 / 2025.4Q 4,959억/ 98억/ 435억 / 2025.3Q 5,234억/ 154억/ 76억 / 2025.2Q 5,312억/ 162억/ 162억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-30",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-30",
@@ -36022,7 +36886,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 695억/ 26억/ 16억 / 2025.4Q 787억/ 6억/ -32억 / 2025.3Q 1,006억/ 97억/ 81억 / 2025.2Q 1,049억/ 151억/ 151억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-30",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-29",
@@ -36038,7 +36903,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 677억/ 122억/ 95억(E) / 2026.1Q 684억/ 130억/ 163억 / 2025.4Q 624억/ 95억/ 64억 / 2025.3Q 598억/ 98억/ 94억 / 2025.2Q 562억/ 104억/ 104억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-29",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-29",
@@ -36054,7 +36920,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 1,486억/ -37억/ -59억 / 2025.4Q 1,444억/ -52억/ -113억 / 2025.3Q 1,480억/ 40억/ 14억 / 2025.2Q 1,435억/ 57억/ 57억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-29",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-29",
@@ -36070,7 +36937,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 157억/ 10억/ 14억 / 2025.4Q 152억/ 5억/ -33억 / 2025.3Q 122억/ -9억/ -6억 / 2025.2Q 165억/ -17억/ -17억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-29",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-29",
@@ -36086,7 +36954,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 176억/ 4억/ 8억 / 2025.4Q 233억/ 27억/ 87억 / 2025.3Q 203억/ 8억/ 9억 / 2025.2Q 154억/ 3억/ 3억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-29",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-29",
@@ -36102,7 +36971,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 20억/ -5억/ -2억 / 2025.4Q 56억/ 23억/ 29억 / 2025.3Q 28억/ 0억/ 10억 / 2025.2Q 63억/ 21억/ 21억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-29",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-29",
@@ -36118,7 +36988,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 177억/ 38억/ -(E) / 2026.1Q 60억/ -10억/ 6억 / 2025.4Q 317억/ 111억/ 123억 / 2025.3Q 72억/ 9억/ 21억 / 2025.2Q 89억/ 20억/ 20억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-29",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-29",
@@ -36134,7 +37005,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 5,481억/ 175억/ 141억(E) / 2026.1Q 4,534억/ 121억/ 108억 / 2025.4Q 4,959억/ 98억/ 435억 / 2025.3Q 5,234억/ 154억/ 76억 / 2025.2Q 5,312억/ 162억/ 162억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-29",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-29",
@@ -36150,7 +37022,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 215억/ -22억/ -12억 / 2025.4Q 363억/ 31억/ 5억 / 2025.3Q 254억/ -2억/ 3억 / 2025.2Q 211억/ -13억/ -13억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-29",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-26",
@@ -36166,7 +37039,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-26",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-26",
@@ -36182,7 +37056,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-26",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-26",
@@ -36198,7 +37073,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 198억/ 21억/ 30억 / 2025.4Q 165억/ 14억/ 30억 / 2025.3Q 166억/ 20억/ 21억 / 2025.2Q 191억/ 22억/ 22억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-26",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-26",
@@ -36214,7 +37090,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 907억/ 10억/ 24억 / 2025.4Q 1,113억/ 17억/ 17억 / 2025.3Q 1,044억/ 40억/ 62억 / 2025.2Q 990억/ 42억/ 42억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-26",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-26",
@@ -36230,7 +37107,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 18억/ 6억/ 16억 / 2025.4Q 6억/ 15억/ 20억 / 2025.3Q 17억/ 2억/ 36억 / 2025.2Q 29억/ 2억/ 2억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-26",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-26",
@@ -36246,7 +37124,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-26",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-26",
@@ -36262,7 +37141,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-26",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-26",
@@ -36278,7 +37158,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 5,389억/ 175억/ 141억(E) / 2026.1Q 4,534억/ 121억/ 108억 / 2025.4Q 4,959억/ 98억/ 435억 / 2025.3Q 5,234억/ 154억/ 76억 / 2025.2Q 5,312억/ 162억/ 162억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-26",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-26",
@@ -36294,7 +37175,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 487억/ 157억/ 134억 / 2025.4Q 528억/ 177억/ 152억 / 2025.3Q 414억/ 101억/ 85억 / 2025.2Q 445억/ 118억/ 118억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-26",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-25",
@@ -36310,7 +37192,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-25",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-25",
@@ -36326,7 +37209,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-25",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-25",
@@ -36342,7 +37226,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-25",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-25",
@@ -36358,7 +37243,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 20억/ -5억/ -2억 / 2025.4Q 56억/ 23억/ 29억 / 2025.3Q 28억/ 0억/ 10억 / 2025.2Q 63억/ 21억/ 21억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-25",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-25",
@@ -36374,7 +37260,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-25",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-25",
@@ -36390,7 +37277,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 5,438억/ 174억/ 140억(E) / 2026.1Q 4,534억/ 121억/ 108억 / 2025.4Q 4,959억/ 98억/ 435억 / 2025.3Q 5,234억/ 154억/ 76억 / 2025.2Q 5,312억/ 162억/ 162억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-25",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-25",
@@ -36406,7 +37294,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-25",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-25",
@@ -36422,7 +37311,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-25",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-25",
@@ -36438,7 +37328,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 353,217억/ 22,014억/ 19,445억(E) / 2026.1Q 367,513억/ 36,731억/ 99,063억 / 2025.4Q 302,901억/ 3,917억/ -36,923억 / 2025.3Q 310,414억/ 8,274억/ 26,800억 / 2025.2Q 301,420억/ 1,996억/ 1,996억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-25",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-24",
@@ -36454,7 +37345,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 235억/ 12억/ 12억 / 2025.4Q 221억/ 2억/ 10억 / 2025.3Q 246억/ 11억/ 6억 / 2025.2Q 227억/ 15억/ 15억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-24",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-24",
@@ -36470,7 +37362,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 176억/ 4억/ 8억 / 2025.4Q 233억/ 27억/ 87억 / 2025.3Q 203억/ 8억/ 9억 / 2025.2Q 154억/ 3억/ 3억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-24",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-24",
@@ -36486,7 +37379,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 175억/ 0억/ 11억 / 2025.4Q 146억/ -12억/ -9억 / 2025.3Q 188억/ 2억/ 32억 / 2025.2Q 169억/ 1억/ 1억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-24",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-24",
@@ -36502,7 +37396,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 487억/ 157억/ 134억 / 2025.4Q 528억/ 177억/ 152억 / 2025.3Q 414억/ 101억/ 85억 / 2025.2Q 445억/ 118억/ 118억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-24",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-23",
@@ -36518,7 +37413,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 1,084억/ 40억/ 34억 / 2025.4Q 1,125억/ 17억/ 18억 / 2025.3Q 1,085억/ 27억/ 19억 / 2025.2Q 1,144억/ 46억/ 46억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-23",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-23",
@@ -36534,7 +37430,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 115억/ 3억/ 6억 / 2025.4Q 128억/ -3억/ 1억 / 2025.3Q 135억/ -4억/ -14억 / 2025.2Q 110억/ -6억/ -6억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-23",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-23",
@@ -36550,7 +37447,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 460억/ 5억/ 7억 / 2025.4Q 447억/ 2억/ 7억 / 2025.3Q 436억/ -1억/ 3억 / 2025.2Q 468억/ -4억/ -4억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-23",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-23",
@@ -36566,7 +37464,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 235억/ 12억/ 12억 / 2025.4Q 221억/ 2억/ 10억 / 2025.3Q 246억/ 11억/ 6억 / 2025.2Q 227억/ 15억/ 15억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-23",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-23",
@@ -36582,7 +37481,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 760억/ 42억/ 71억 / 2025.4Q 806억/ 47억/ 78억 / 2025.3Q 883억/ 30억/ 70억 / 2025.2Q 855억/ 52억/ 52억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-23",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-23",
@@ -36598,7 +37498,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 214억/ 29억/ 27억 / 2025.4Q 211억/ 14억/ 20억 / 2025.3Q 206억/ 27억/ 20억 / 2025.2Q 197억/ 27억/ 27억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-23",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-22",
@@ -36614,7 +37515,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 113억/ -42억/ -61억 / 2025.4Q 60억/ -2억/ -80억 / 2025.3Q 19억/ -14억/ -22억 / 2025.2Q 14억/ -18억/ -18억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-22",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-22",
@@ -36630,7 +37532,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-22",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-22",
@@ -36646,7 +37549,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 5,843억/ 844억/ 482억(E) / 2026.1Q 5,077억/ 720억/ 728억 / 2025.4Q 4,501억/ 473억/ 361억 / 2025.3Q 4,324억/ 384억/ 218억 / 2025.2Q 3,402억/ 302억/ 302억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-22",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-22",
@@ -36662,7 +37566,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-22",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-22",
@@ -36678,7 +37583,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-22",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-22",
@@ -36694,7 +37600,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 1,805억/ 671억/ 781억 / 2025.4Q 918억/ 139억/ 151억 / 2025.3Q 1,110억/ 139억/ 227억 / 2025.2Q 511억/ 43억/ 43억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-22",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-22",
@@ -36710,7 +37617,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-22",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-22",
@@ -36726,7 +37634,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-22",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-22",
@@ -36742,7 +37651,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-22",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-22",
@@ -36758,7 +37668,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-22",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-22",
@@ -36774,7 +37685,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 167억/ 34억/ -(E) / 2026.1Q 60억/ -10억/ 6억 / 2025.4Q 317억/ 111억/ 123억 / 2025.3Q 72억/ 9억/ 21억 / 2025.2Q 89억/ 20억/ 20억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-22",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-22",
@@ -36790,7 +37702,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 215억/ -22억/ -12억 / 2025.4Q 363억/ 31억/ 5억 / 2025.3Q 254억/ -2억/ 3억 / 2025.2Q 211억/ -13억/ -13억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-22",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-22",
@@ -36806,7 +37719,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 828,251억/ 620,986억/ 483,417억(E) / 2026.1Q 525,763억/ 376,103억/ 403,459억 / 2025.4Q 328,267억/ 191,696억/ 152,460억 / 2025.3Q 244,489억/ 113,834억/ 125,975억 / 2025.2Q 222,320억/ 92,129억/ 92,129억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-22",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-22",
@@ -36822,7 +37736,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 3,840억/ 92,605억/ 97,799억(E) / 2026.1Q 86,314억/ 82,783억/ 83,747억 / 2025.4Q 33,747억/ 30,985억/ 32,769억 / 2025.3Q 30,747억/ 26,455억/ 24,824억 / 2025.2Q 18,883억/ 14,011억/ 14,011억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-22",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-22",
@@ -36838,7 +37753,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-22",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-22",
@@ -36854,7 +37770,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 214억/ 29억/ 27억 / 2025.4Q 211억/ 14억/ 20억 / 2025.3Q 206억/ 27억/ 20억 / 2025.2Q 197억/ 27억/ 27억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-22",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-19",
@@ -36870,7 +37787,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 113억/ -42억/ -61억 / 2025.4Q 60억/ -2억/ -80억 / 2025.3Q 19억/ -14억/ -22억 / 2025.2Q 14억/ -18억/ -18억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-19",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-19",
@@ -36886,7 +37804,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 149억/ 21억/ 18억 / 2025.4Q 131억/ 11억/ 11억 / 2025.3Q 156억/ 14억/ 11억 / 2025.2Q 127억/ 12억/ 12억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-19",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-19",
@@ -36902,7 +37821,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 1,805억/ 671억/ 781억 / 2025.4Q 918억/ 139억/ 151억 / 2025.3Q 1,110억/ 139억/ 227억 / 2025.2Q 511억/ 43억/ 43억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-19",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-19",
@@ -36918,7 +37838,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-19",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-19",
@@ -36934,7 +37855,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 2,078억/ 388억/ 257억 / 2025.4Q 1,782억/ 193억/ 78억 / 2025.3Q 1,688억/ 226억/ 108억 / 2025.2Q 1,507억/ 156억/ 156억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-19",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-19",
@@ -36950,7 +37872,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-19",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-19",
@@ -36966,7 +37889,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 392억/ 21억/ 35억 / 2025.4Q 345억/ 6억/ -74억 / 2025.3Q 354억/ 11억/ 27억 / 2025.2Q 395억/ 43억/ 43억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-19",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-19",
@@ -36982,7 +37906,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q -/ 8,115억/ 5,954억(E) / 2026.1Q 66,763억/ 8,611억/ 6,352억 / 2025.4Q 60,830억/ 3,913억/ 2,344억 / 2025.3Q 62,564억/ 6,641억/ 5,385억 / 2025.2Q 69,208억/ 8,115억/ 8,115억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-19",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-19",
@@ -36998,7 +37923,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-19",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-19",
@@ -37014,7 +37940,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q -/ 10,587억/ 7,581억(E) / 2026.1Q 147,194억/ 13,578억/ 12,403억 / 2025.4Q 103,308억/ 953억/ 2,195억 / 2025.3Q 95,573억/ 8,158억/ 7,609억 / 2025.2Q 111,733억/ 9,154억/ 9,154억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-19",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-19",
@@ -37030,7 +37957,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 108,730억/ 8,729억/ 7,091억(E) / 2026.1Q 104,658억/ 7,204억/ 10,859억 / 2025.4Q 108,324억/ 8,223억/ 15,583억 / 2025.3Q 101,510억/ 9,934억/ 8,846억 / 2025.2Q 100,221억/ 7,526억/ 7,526억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-19",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-19",
@@ -37046,7 +37974,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-19",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-19",
@@ -37062,7 +37991,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-19",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-19",
@@ -37078,7 +38008,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 176억/ 4억/ 8억 / 2025.4Q 233억/ 27억/ 87억 / 2025.3Q 203억/ 8억/ 9억 / 2025.2Q 154억/ 3억/ 3억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-19",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-19",
@@ -37094,7 +38025,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 125억/ -8억/ -20억 / 2025.4Q 193억/ 27억/ 2억 / 2025.3Q 217억/ 27억/ 9억 / 2025.2Q 193억/ 28억/ 28억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-19",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-19",
@@ -37110,7 +38042,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-19",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-19",
@@ -37126,7 +38059,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 3,801억/ 92,138억/ 100,281억(E) / 2026.1Q 86,314억/ 82,783억/ 83,747억 / 2025.4Q 33,747억/ 30,985억/ 32,769억 / 2025.3Q 30,747억/ 26,455억/ 24,824억 / 2025.2Q 18,883억/ 14,011억/ 14,011억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-19",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-19",
@@ -37142,7 +38076,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 349,716억/ 18,914억/ 19,214억(E) / 2026.1Q 367,513억/ 36,731억/ 99,063억 / 2025.4Q 302,901억/ 3,917억/ -36,923억 / 2025.3Q 310,414억/ 8,274억/ 26,800억 / 2025.2Q 301,420억/ 1,996억/ 1,996억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-19",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-19",
@@ -37158,7 +38093,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-19",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-18",
@@ -37174,7 +38110,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 63억/ 5억/ 6억 / 2025.4Q 68억/ 2억/ 14억 / 2025.3Q 82억/ 13억/ 14억 / 2025.2Q 110억/ 20억/ 20억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-18",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-18",
@@ -37190,7 +38127,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 449억/ -5억/ -8억 / 2025.4Q 479억/ -17억/ -28억 / 2025.3Q 508억/ 5억/ -5억 / 2025.2Q 542억/ 22억/ 22억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-18",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-18",
@@ -37206,7 +38144,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-18",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-18",
@@ -37222,7 +38161,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 219억/ -7억/ 0억(E) / 2026.1Q 128억/ -19억/ -14억 / 2025.4Q 403억/ 41억/ 56억 / 2025.3Q 99억/ -49억/ -50억 / 2025.2Q 251억/ 16억/ 16억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-18",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-18",
@@ -37238,7 +38178,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 2,078억/ 388억/ 257억 / 2025.4Q 1,782억/ 193억/ 78억 / 2025.3Q 1,688억/ 226억/ 108억 / 2025.2Q 1,507억/ 156억/ 156억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-18",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-18",
@@ -37254,7 +38195,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 301억/ 40억/ -(E) / 2026.1Q 275억/ 31억/ 32억 / 2025.4Q 195억/ -24억/ 33억 / 2025.3Q 187억/ 11억/ 2억 / 2025.2Q 238억/ 28억/ 28억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-18",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-18",
@@ -37270,7 +38212,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-18",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-18",
@@ -37286,7 +38229,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-18",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-18",
@@ -37302,7 +38246,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 210억/ 25억/ 28억(E) / 2026.1Q 170억/ 8억/ 9억 / 2025.4Q 217억/ 27억/ 27억 / 2025.3Q 228억/ 33억/ 30억 / 2025.2Q 184억/ 13억/ 13억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-18",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-18",
@@ -37318,7 +38263,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 603억/ 8억/ 17억(E) / 2026.1Q 610억/ 6억/ 5억 / 2025.4Q 536억/ -4억/ -15억 / 2025.3Q 567억/ 8억/ 0억 / 2025.2Q 594억/ 13억/ 13억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-18",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-18",
@@ -37334,7 +38280,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 115억/ 3억/ 6억 / 2025.4Q 128억/ -3억/ 1억 / 2025.3Q 135억/ -4억/ -14억 / 2025.2Q 110억/ -6억/ -6억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-18",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-18",
@@ -37350,7 +38297,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 729억/ 47억/ 52억 / 2025.4Q 708억/ -2억/ 16억 / 2025.3Q 725억/ 27억/ 41억 / 2025.2Q 788억/ 56억/ 56억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-18",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-18",
@@ -37366,7 +38314,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-18",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-18",
@@ -37382,7 +38331,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 32,499억/ 3,787억/ 3,154억(E) / 2026.1Q 32,091억/ 2,806억/ 2,527억 / 2025.4Q 29,021억/ 2,395억/ 2,273억 / 2025.3Q 28,890억/ 2,603억/ 2,249억 / 2025.2Q 27,846억/ 2,130억/ 2,130억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-18",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-18",
@@ -37398,7 +38348,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 125억/ -8억/ -20억 / 2025.4Q 193억/ 27억/ 2억 / 2025.3Q 217억/ 27억/ 9억 / 2025.2Q 193억/ 28억/ 28억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-18",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-18",
@@ -37414,7 +38365,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 829,075억/ 624,132억/ 469,532억(E) / 2026.1Q 525,763억/ 376,103억/ 403,459억 / 2025.4Q 328,267억/ 191,696억/ 152,460억 / 2025.3Q 244,489억/ 113,834억/ 125,975억 / 2025.2Q 222,320억/ 92,129억/ 92,129억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-18",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-18",
@@ -37430,7 +38382,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 3,889억/ 94,474억/ 99,388억(E) / 2026.1Q 86,314억/ 82,783억/ 83,747억 / 2025.4Q 33,747억/ 30,985억/ 32,769억 / 2025.3Q 30,747억/ 26,455억/ 24,824억 / 2025.2Q 18,883억/ 14,011억/ 14,011억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-18",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-18",
@@ -37446,7 +38399,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 214억/ 29억/ 27억 / 2025.4Q 211억/ 14억/ 20억 / 2025.3Q 206억/ 27억/ 20억 / 2025.2Q 197억/ 27억/ 27억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-18",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-17",
@@ -37462,7 +38416,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 1,213억/ 122억/ 101억 / 2025.4Q 1,045억/ 42억/ 35억 / 2025.3Q 876억/ 3억/ 5억 / 2025.2Q 985억/ 54억/ 54억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-17",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-17",
@@ -37478,7 +38433,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 5,590억/ 307억/ 275억(E) / 2026.1Q 5,056억/ 170억/ 283억 / 2025.4Q 5,124억/ 339억/ 194억 / 2025.3Q 4,859억/ 116억/ 180억 / 2025.2Q 4,908억/ 265억/ 265억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-17",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-17",
@@ -37494,7 +38450,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 47,161억/ 3,245억/ 2,364억 / 2025.4Q 43,065억/ -1,279억/ -1,145억 / 2025.3Q 45,218억/ 7,077억/ 6,298억 / 2025.2Q 50,016억/ 3,975억/ 3,975억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-17",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-17",
@@ -37510,7 +38467,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 10,314억/ 785억/ 528억(E) / 2026.1Q 9,501억/ 988억/ 649억 / 2025.4Q 10,417억/ 1,059억/ -489억 / 2025.3Q 10,103억/ 727억/ 477억 / 2025.2Q 10,803억/ 869억/ 869억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-17",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-17",
@@ -37526,7 +38484,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-17",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-17",
@@ -37542,7 +38501,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 3,160억/ 141억/ 117억 / 2025.4Q 2,895억/ -293억/ -371억 / 2025.3Q 3,316억/ 177억/ 128억 / 2025.2Q 2,936억/ 128억/ 128억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-17",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-17",
@@ -37558,7 +38518,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-17",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-17",
@@ -37574,7 +38535,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-17",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-17",
@@ -37590,7 +38552,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 2,078억/ 388억/ 257억 / 2025.4Q 1,782억/ 193억/ 78억 / 2025.3Q 1,688억/ 226억/ 108억 / 2025.2Q 1,507억/ 156억/ 156억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-17",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-17",
@@ -37606,7 +38569,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 275억/ 31억/ 32억 / 2025.4Q 195억/ -24억/ 33억 / 2025.3Q 187억/ 11억/ 2억 / 2025.2Q 238억/ 28억/ 28억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-17",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-17",
@@ -37622,7 +38586,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-17",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-17",
@@ -37638,7 +38603,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-17",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-17",
@@ -37654,7 +38620,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 115억/ 3억/ 6억 / 2025.4Q 128억/ -3억/ 1억 / 2025.3Q 135억/ -4억/ -14억 / 2025.2Q 110억/ -6억/ -6억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-17",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-17",
@@ -37670,7 +38637,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 574억/ 15억/ 19억 / 2025.4Q 582억/ 21억/ 25억 / 2025.3Q 531억/ 10억/ 14억 / 2025.2Q 544억/ 19억/ 19억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-17",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-17",
@@ -37686,7 +38654,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 375억/ 56억/ 66억 / 2025.4Q 463억/ 100억/ 97억 / 2025.3Q 307억/ 24억/ 43억 / 2025.2Q 288억/ 23억/ 23억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-17",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-17",
@@ -37702,7 +38671,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-17",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-17",
@@ -37718,7 +38688,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 1억/ -111억/ -101억 / 2025.4Q 10억/ -104억/ 19억 / 2025.3Q 10억/ -62억/ -58억 / 2025.2Q 9억/ -81억/ -81억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-17",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-17",
@@ -37734,7 +38705,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 125억/ -8억/ -20억 / 2025.4Q 193억/ 27억/ 2억 / 2025.3Q 217억/ 27억/ 9억 / 2025.2Q 193억/ 28억/ 28억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-17",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-17",
@@ -37750,7 +38722,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 812,265억/ 619,762억/ 463,005억(E) / 2026.1Q 525,763억/ 376,103억/ 403,459억 / 2025.4Q 328,267억/ 191,696억/ 152,460억 / 2025.3Q 244,489억/ 113,834억/ 125,975억 / 2025.2Q 222,320억/ 92,129억/ 92,129억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-17",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-17",
@@ -37766,7 +38739,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 3,882억/ 93,073억/ 99,984억(E) / 2026.1Q 86,314억/ 82,783억/ 83,747억 / 2025.4Q 33,747억/ 30,985억/ 32,769억 / 2025.3Q 30,747억/ 26,455억/ 24,824억 / 2025.2Q 18,883억/ 14,011억/ 14,011억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-17",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-17",
@@ -37782,7 +38756,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 358,477억/ 23,515억/ 19,523억(E) / 2026.1Q 367,513억/ 36,731억/ 99,063억 / 2025.4Q 302,901억/ 3,917억/ -36,923억 / 2025.3Q 310,414억/ 8,274억/ 26,800억 / 2025.2Q 301,420억/ 1,996억/ 1,996억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-17",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-16",
@@ -37798,7 +38773,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 1,213억/ 122억/ 101억 / 2025.4Q 1,045억/ 42억/ 35억 / 2025.3Q 876억/ 3억/ 5억 / 2025.2Q 985억/ 54억/ 54억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-16",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-16",
@@ -37814,7 +38790,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 10,429억/ 784억/ 525억(E) / 2026.1Q 9,501억/ 988억/ 649억 / 2025.4Q 10,417억/ 1,059억/ -489억 / 2025.3Q 10,103억/ 727억/ 477억 / 2025.2Q 10,803억/ 869억/ 869억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-16",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-16",
@@ -37830,7 +38807,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q -/ 16,535억/ 12,458억(E) / 2026.1Q 290,048억/ 16,536억/ 12,307억 / 2025.4Q 171,488억/ 8,904억/ 5,776억 / 2025.3Q 108,930억/ 14,782억/ 11,358억 / 2025.2Q 239,818억/ 14,933억/ 14,933억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-16",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-16",
@@ -37846,7 +38824,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 1,561억/ 348억/ 316억 / 2025.4Q 1,117억/ 217억/ 196억 / 2025.3Q 960억/ 149억/ 150억 / 2025.2Q 975억/ 156억/ 156억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-16",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-16",
@@ -37862,7 +38841,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 665억/ 122억/ 92억(E) / 2026.1Q 684억/ 130억/ 163억 / 2025.4Q 624억/ 95억/ 64억 / 2025.3Q 598억/ 98억/ 94억 / 2025.2Q 562억/ 104억/ 104억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-16",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-16",
@@ -37878,7 +38858,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-16",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-16",
@@ -37894,7 +38875,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 223억/ -8억/ 37억 / 2025.4Q 189억/ -20억/ -42억 / 2025.3Q 178억/ -27억/ -1억 / 2025.2Q 180억/ -35억/ -35억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-16",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-16",
@@ -37910,7 +38892,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 324억/ 20억/ -(E) / 2026.1Q 353억/ 19억/ 26억 / 2025.4Q 342억/ 21억/ 24억 / 2025.3Q 347억/ 24억/ 28억 / 2025.2Q 336억/ 28억/ 28억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-16",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-16",
@@ -37926,7 +38909,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-16",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-16",
@@ -37942,7 +38926,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 18,179억/ 1,420억/ 691억(E) / 2026.1Q 18,471억/ 1,978억/ 1,454억 / 2025.4Q 19,337억/ 1,725억/ -691억 / 2025.3Q 16,361억/ 998억/ 483억 / 2025.2Q 16,938억/ 753억/ 753억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-16",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-16",
@@ -37958,7 +38943,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 27,964억/ 684억/ 534억 / 2025.4Q 12,378억/ 283억/ 55억 / 2025.3Q 12,549억/ 618억/ 498억 / 2025.2Q 16,181억/ 650억/ 650억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-16",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-16",
@@ -37974,7 +38960,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-16",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-16",
@@ -37990,7 +38977,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-16",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-16",
@@ -38006,7 +38994,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 3,886억/ 92,699억/ 100,679억(E) / 2026.1Q 86,314억/ 82,783억/ 83,747억 / 2025.4Q 33,747억/ 30,985억/ 32,769억 / 2025.3Q 30,747억/ 26,455억/ 24,824억 / 2025.2Q 18,883억/ 14,011억/ 14,011억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-16",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-16",
@@ -38022,7 +39011,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 11,591억/ 1,047억/ 876억(E) / 2026.1Q 11,679억/ 1,711억/ 1,354억 / 2025.4Q 14,048억/ 387억/ -1억 / 2025.3Q 10,492억/ 896억/ 542억 / 2025.2Q 9,454억/ 776억/ 776억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-16",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-16",
@@ -38038,7 +39028,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-16",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-16",
@@ -38054,7 +39045,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 24,417억/ 1,031억/ 581억(E) / 2026.1Q 23,117억/ 936억/ 531억 / 2025.4Q 24,616억/ 797억/ 291억 / 2025.3Q 23,213억/ 942억/ 492억 / 2025.2Q 24,009억/ 1,041억/ 1,041억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-16",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-15",
@@ -38070,7 +39062,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 1,502억/ 154억/ 162억(E) / 2026.1Q 1,414억/ 93억/ -72억 / 2025.4Q 1,193억/ 48억/ 126억 / 2025.3Q 1,210억/ 58억/ 144억 / 2025.2Q 1,242억/ 148억/ 148억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-15",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-15",
@@ -38086,7 +39079,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-15",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-15",
@@ -38102,7 +39096,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-15",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-15",
@@ -38118,7 +39113,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 56,699억/ 5,239억/ 3,139억(E) / 2026.1Q 53,139억/ 5,070억/ 3,724억 / 2025.4Q 54,562억/ 5,468억/ 911억 / 2025.3Q 54,127억/ 5,860억/ 3,896억 / 2025.2Q 53,697억/ 3,536억/ 3,536억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-15",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-15",
@@ -38134,7 +39130,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 702억/ 132억/ -(E) / 2026.1Q 524억/ 97억/ -61억 / 2025.4Q 339억/ 6억/ -45억 / 2025.3Q 418억/ 71억/ -67억 / 2025.2Q 489억/ 64억/ 64억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-15",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-15",
@@ -38150,7 +39147,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-15",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-15",
@@ -38166,7 +39164,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 275억/ 31억/ 32억 / 2025.4Q 195억/ -24억/ 33억 / 2025.3Q 187억/ 11억/ 2억 / 2025.2Q 238억/ 28억/ 28억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-15",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-15",
@@ -38182,7 +39181,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 305억/ -19억/ -33억 / 2025.4Q 326억/ 47억/ 76억 / 2025.3Q 284억/ 20억/ 17억 / 2025.2Q 267억/ 9억/ 9억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-15",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-15",
@@ -38198,7 +39198,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-15",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-15",
@@ -38214,7 +39215,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-15",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-15",
@@ -38230,7 +39232,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-15",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-15",
@@ -38246,7 +39249,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 356억/ 18억/ 36억 / 2025.4Q 337억/ 33억/ 17억 / 2025.3Q 375억/ 58억/ 125억 / 2025.2Q 393억/ 34억/ 34억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-15",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-15",
@@ -38262,7 +39266,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-15",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-15",
@@ -38278,7 +39283,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 255억/ 41억/ 49억 / 2025.4Q 245억/ 39억/ 8억 / 2025.3Q 258억/ 47억/ 46억 / 2025.2Q 229억/ 34억/ 34억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-15",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-15",
@@ -38294,7 +39300,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 66,246억/ -2,248억/ -3,005억(E) / 2026.1Q 66,581억/ 5,174억/ 337억 / 2025.4Q 64,961억/ 1,549억/ 183억 / 2025.3Q 60,269억/ 1,575억/ -2,781억 / 2025.2Q 62,107억/ 3,701억/ 3,701억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-15",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-15",
@@ -38310,7 +39317,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 323억/ 59억/ 33억(E) / 2026.1Q 299억/ 50억/ 26억 / 2025.4Q 248억/ 0억/ 36억 / 2025.3Q 277억/ 11억/ -6억 / 2025.2Q 325억/ 46억/ 46억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-15",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-15",
@@ -38326,7 +39334,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-15",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-15",
@@ -38342,7 +39351,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-15",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-15",
@@ -38358,7 +39368,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-15",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-15",
@@ -38374,7 +39385,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 451억/ 234억/ 205억(E) / 2026.1Q 319억/ 161억/ 249억 / 2025.4Q 527억/ 274억/ 233억 / 2025.3Q 320억/ 151억/ 135억 / 2025.2Q 513억/ 286억/ 286억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-15",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-15",
@@ -38390,7 +39402,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 24,860억/ 1,032억/ 583억(E) / 2026.1Q 23,117억/ 936억/ 531억 / 2025.4Q 24,616억/ 797억/ 291억 / 2025.3Q 23,213억/ 942억/ 492억 / 2025.2Q 24,009억/ 1,041억/ 1,041억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-15",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-12",
@@ -38406,7 +39419,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 1,496억/ 151억/ 164억(E) / 2026.1Q 1,414억/ 93억/ -72억 / 2025.4Q 1,193억/ 48억/ 126억 / 2025.3Q 1,210억/ 58억/ 144억 / 2025.2Q 1,242억/ 148억/ 148억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-12",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-12",
@@ -38422,7 +39436,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-12",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-12",
@@ -38438,7 +39453,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 527억/ 185억/ 210억(E) / 2026.1Q 280억/ 92억/ 201억 / 2025.4Q 514억/ 142억/ 198억 / 2025.3Q 906억/ 412억/ 389억 / 2025.2Q 347억/ 84억/ 84억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-12",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-12",
@@ -38454,7 +39470,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 1,611억/ 444억/ 375억(E) / 2026.1Q 1,566억/ 472억/ 410억 / 2025.4Q 1,427억/ 219억/ 194억 / 2025.3Q 1,041억/ 234억/ 206억 / 2025.2Q 1,085억/ 206억/ 206억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-12",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-12",
@@ -38470,7 +39487,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 528억/ 100억/ 98억(E) / 2026.1Q 394억/ 21억/ 51억 / 2025.4Q 568억/ 84억/ 58억 / 2025.3Q 456억/ 86억/ 97억 / 2025.2Q 523억/ 120억/ 120억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-12",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-12",
@@ -38486,7 +39504,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 1,326억/ 363억/ -(E) / 2026.1Q 1,507억/ 420억/ 400억 / 2025.4Q 1,239억/ 198억/ 219억 / 2025.3Q 1,044억/ 115억/ 118억 / 2025.2Q 1,176억/ 148억/ 148억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-12",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-12",
@@ -38502,7 +39521,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-12",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-12",
@@ -38518,7 +39538,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 301억/ 49억/ 47억(E) / 2026.1Q 268억/ 35억/ 28억 / 2025.4Q 241억/ 23억/ 19억 / 2025.3Q 204억/ 10억/ 13억 / 2025.2Q 192억/ 29억/ 29억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-12",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-12",
@@ -38534,7 +39555,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 1,561억/ 348억/ 316억 / 2025.4Q 1,117억/ 217억/ 196억 / 2025.3Q 960억/ 149억/ 150억 / 2025.2Q 975억/ 156억/ 156억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-12",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-12",
@@ -38550,7 +39572,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 1,084억/ 293억/ 241억(E) / 2026.1Q 1,151억/ 298억/ 312억 / 2025.4Q 1,013억/ 144억/ 171억 / 2025.3Q 1,005억/ 260억/ 232억 / 2025.2Q 943억/ 258억/ 258억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-12",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-12",
@@ -38566,7 +39589,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 6,359억/ 254억/ 208억 / 2025.4Q 4,772억/ -34억/ -223억 / 2025.3Q 4,418억/ 64억/ 3억 / 2025.2Q 3,399억/ 39억/ 39억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-12",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-12",
@@ -38582,7 +39606,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 1,213억/ 245억/ -(E) / 2026.1Q 1,019억/ 188억/ 228억 / 2025.4Q 999억/ 175억/ 169억 / 2025.3Q 623억/ 52억/ 86억 / 2025.2Q 1,049억/ 197억/ 197억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-12",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-12",
@@ -38598,7 +39623,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 2,724억/ 277억/ -(E) / 2026.1Q 2,562억/ 219억/ 144억 / 2025.4Q 2,491억/ 184억/ -54억 / 2025.3Q 2,303억/ 80억/ 26억 / 2025.2Q 2,329억/ 141억/ 141억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-12",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-12",
@@ -38614,7 +39640,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 2,448억/ 287억/ 289억(E) / 2026.1Q 1,649억/ 107억/ 221억 / 2025.4Q 2,750억/ 172억/ 328억 / 2025.3Q 2,684억/ 275억/ 283억 / 2025.2Q 2,422억/ 365억/ 365억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-12",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-12",
@@ -38630,7 +39657,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 305억/ -19억/ -33억 / 2025.4Q 326억/ 47억/ 76억 / 2025.3Q 284억/ 20억/ 17억 / 2025.2Q 267억/ 9억/ 9억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-12",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-12",
@@ -38646,7 +39674,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 283억/ 14억/ 12억 / 2025.4Q 136억/ -27억/ -24억 / 2025.3Q 134억/ -9억/ -3억 / 2025.2Q 149억/ -20억/ -20억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-12",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-12",
@@ -38662,7 +39691,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 405억/ 47억/ 40억 / 2025.4Q 291억/ 23억/ -4억 / 2025.3Q 412억/ 62억/ 42억 / 2025.2Q 483억/ 74억/ 74억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-12",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-12",
@@ -38678,7 +39708,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 4,681억/ 428억/ 260억(E) / 2026.1Q 4,224억/ 137억/ 144억 / 2025.4Q 3,934억/ 103억/ -1,168억 / 2025.3Q 3,728억/ 124억/ 67억 / 2025.2Q 3,408억/ 55억/ 55억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-12",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-12",
@@ -38694,7 +39725,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 282억/ 80억/ 79억(E) / 2026.1Q 272억/ 77억/ 78억 / 2025.4Q 227억/ 44억/ 53억 / 2025.3Q 208억/ 54억/ 53억 / 2025.2Q 187억/ 35억/ 35억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-12",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-12",
@@ -38710,7 +39742,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 920억/ 294억/ 234억(E) / 2026.1Q 889억/ 301억/ 256억 / 2025.4Q 508억/ 93억/ 112억 / 2025.3Q 364억/ 90억/ 113억 / 2025.2Q 392억/ 44억/ 44억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-12",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-12",
@@ -38726,7 +39759,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 255억/ 41억/ 49억 / 2025.4Q 245억/ 39억/ 8억 / 2025.3Q 258억/ 47억/ 46억 / 2025.2Q 229억/ 34억/ 34억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-12",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-12",
@@ -38742,7 +39776,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 326억/ 58억/ 34억(E) / 2026.1Q 299억/ 50억/ 26억 / 2025.4Q 248억/ 0억/ 36억 / 2025.3Q 277억/ 11억/ -6억 / 2025.2Q 325억/ 46억/ 46억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-12",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-12",
@@ -38758,7 +39793,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-12",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-12",
@@ -38774,7 +39810,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 16,705억/ 3,800억/ 2,861억(E) / 2026.1Q 17,036억/ 3,645억/ 3,782억 / 2025.4Q 17,138억/ 2,429억/ 2,822억 / 2025.3Q 18,269억/ 4,653억/ 4,187억 / 2025.2Q 15,479억/ 3,499억/ 3,499억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-12",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-12",
@@ -38790,7 +39827,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 447억/ 236억/ 203억(E) / 2026.1Q 319억/ 161억/ 249억 / 2025.4Q 527억/ 274억/ 233억 / 2025.3Q 320억/ 151억/ 135억 / 2025.2Q 513억/ 286억/ 286억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-12",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-11",
@@ -38806,7 +39844,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 1,213억/ 122억/ 101억 / 2025.4Q 1,045억/ 42억/ 35억 / 2025.3Q 876억/ 3억/ 5억 / 2025.2Q 985억/ 54억/ 54억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-11",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-11",
@@ -38822,7 +39861,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 10,440억/ 774억/ 534억(E) / 2026.1Q 9,501억/ 988억/ 649억 / 2025.4Q 10,417억/ 1,059억/ -489억 / 2025.3Q 10,103억/ 727억/ 477억 / 2025.2Q 10,803억/ 869억/ 869억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-11",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-11",
@@ -38838,7 +39878,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-11",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-11",
@@ -38854,7 +39895,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 1,320억/ 364억/ -(E) / 2026.1Q 1,507억/ 420억/ 400억 / 2025.4Q 1,239억/ 198억/ 219억 / 2025.3Q 1,044억/ 115억/ 118억 / 2025.2Q 1,176억/ 148억/ 148억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-11",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-11",
@@ -38870,7 +39912,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 296억/ 50억/ 47억(E) / 2026.1Q 268억/ 35억/ 28억 / 2025.4Q 241억/ 23억/ 19억 / 2025.3Q 204억/ 10억/ 13억 / 2025.2Q 192억/ 29억/ 29억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-11",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-11",
@@ -38886,7 +39929,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 26억/ -8억/ -19억 / 2025.4Q 32억/ -19억/ -21억 / 2025.3Q 29억/ -9억/ -9억 / 2025.2Q 27억/ -15억/ -15억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-11",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-11",
@@ -38902,7 +39946,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 1,716억/ 334억/ -(E) / 2026.1Q 1,571억/ 204억/ 172억 / 2025.4Q 1,641억/ 237억/ 205억 / 2025.3Q 1,591억/ 258억/ 146억 / 2025.2Q 1,460억/ 302억/ 302억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-11",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-11",
@@ -38918,7 +39963,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 4,253억/ 327억/ 261억(E) / 2026.1Q 4,199억/ 264억/ 301억 / 2025.4Q 4,481억/ 361억/ 383억 / 2025.3Q 3,757억/ 133억/ 136억 / 2025.2Q 3,313억/ 62억/ 62억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-11",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-11",
@@ -38934,7 +39980,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-11",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-11",
@@ -38950,7 +39997,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-11",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-11",
@@ -38966,7 +40014,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 1,219억/ 245억/ -(E) / 2026.1Q 1,019억/ 188억/ 228억 / 2025.4Q 999억/ 175억/ 169억 / 2025.3Q 623억/ 52억/ 86억 / 2025.2Q 1,049억/ 197억/ 197억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-11",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-11",
@@ -38982,7 +40031,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 8,510억/ 1,227억/ -(E) / 2026.1Q 10,086억/ 1,729억/ 1,306억 / 2025.4Q 9,390억/ 1,492억/ 935억 / 2025.3Q 8,456억/ 1,229억/ 898억 / 2025.2Q 7,955억/ 993억/ 993억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-11",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-11",
@@ -38998,7 +40048,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 1,307억/ 222억/ -(E) / 2026.1Q 988억/ 181억/ 171억 / 2025.4Q 1,052억/ 71억/ 61억 / 2025.3Q 679억/ 82억/ 45억 / 2025.2Q 613억/ 49억/ 49억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-11",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-11",
@@ -39014,7 +40065,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-11",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-11",
@@ -39030,7 +40082,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-11",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-11",
@@ -39046,7 +40099,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-11",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-11",
@@ -39062,7 +40116,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 919억/ 298억/ 235억(E) / 2026.1Q 889억/ 301억/ 256억 / 2025.4Q 508억/ 93억/ 112억 / 2025.3Q 364억/ 90억/ 113억 / 2025.2Q 392억/ 44억/ 44억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-11",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-11",
@@ -39078,7 +40133,8 @@ window.awakeplusData = {
       "recent_results": "2025.4Q 12,378억/ 283억/ 55억 / 2025.3Q 12,549억/ 618억/ 498억 / 2025.2Q 16,181억/ 650억/ 507억 / 2025.1Q 10,776억/ 394억/ 394억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-11",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-11",
@@ -39094,7 +40150,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 34,390억/ 1,055억/ 311억(E) / 2026.1Q 35,816억/ 2,529억/ 1,439억 / 2025.4Q 35,218억/ 2,277억/ 1,145억 / 2025.3Q 34,101억/ 1,305억/ -487억 / 2025.2Q 33,497억/ 406억/ 406억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-11",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-11",
@@ -39110,7 +40167,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-11",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-11",
@@ -39126,7 +40184,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-11",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-10",
@@ -39142,7 +40201,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 1,493억/ 152억/ 166억(E) / 2026.1Q 1,414억/ 93억/ -72억 / 2025.4Q 1,193억/ 48억/ 126억 / 2025.3Q 1,210억/ 58억/ 144억 / 2025.2Q 1,242억/ 148억/ 148억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-10",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-10",
@@ -39158,7 +40218,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 1,213억/ 122억/ 101억 / 2025.4Q 1,045억/ 42억/ 35억 / 2025.3Q 876억/ 3억/ 5억 / 2025.2Q 985억/ 54억/ 54억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-10",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-10",
@@ -39174,7 +40235,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 619억/ 5억/ -16억 / 2025.4Q 457억/ 0억/ -12억 / 2025.3Q 508억/ 14억/ -9억 / 2025.2Q 501억/ 15억/ 15억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-10",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-10",
@@ -39190,7 +40252,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 519억/ 181억/ 213억(E) / 2026.1Q 280억/ 92억/ 201억 / 2025.4Q 514억/ 142억/ 198억 / 2025.3Q 906억/ 412억/ 389억 / 2025.2Q 347억/ 84억/ 84억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-10",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-10",
@@ -39206,7 +40269,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 1,619억/ 436억/ 379억(E) / 2026.1Q 1,566억/ 472억/ 410억 / 2025.4Q 1,427억/ 219억/ 194억 / 2025.3Q 1,041억/ 234억/ 206억 / 2025.2Q 1,085억/ 206억/ 206억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-10",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-10",
@@ -39222,7 +40286,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 1,096억/ 255억/ 246억(E) / 2026.1Q 972억/ 222억/ 246억 / 2025.4Q 1,170억/ 128억/ 101억 / 2025.3Q 676억/ 84억/ 121억 / 2025.2Q 821억/ 204억/ 204억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-10",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-10",
@@ -39238,7 +40303,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-10",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-10",
@@ -39254,7 +40320,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-10",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-10",
@@ -39270,7 +40337,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 907억/ 298억/ 228억(E) / 2026.1Q 889억/ 301억/ 256억 / 2025.4Q 508억/ 93억/ 112억 / 2025.3Q 364억/ 90억/ 113억 / 2025.2Q 392억/ 44억/ 44억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-10",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-10",
@@ -39286,7 +40354,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 35,172억/ 1,034억/ 289억(E) / 2026.1Q 35,816억/ 2,529억/ 1,439억 / 2025.4Q 35,218억/ 2,277억/ 1,145억 / 2025.3Q 34,101억/ 1,305억/ -487억 / 2025.2Q 33,497억/ 406억/ 406억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-10",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-10",
@@ -39302,7 +40371,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 27억/ -9억/ -7억 / 2025.4Q 81억/ 22억/ 15억 / 2025.3Q 33억/ -3억/ -3억 / 2025.2Q 25억/ -11억/ -11억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-10",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-10",
@@ -39318,7 +40388,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 4,086억/ 965억/ 658억(E) / 2026.1Q 5,609억/ 1,535억/ 1,976억 / 2025.4Q 5,753억/ 1,329억/ 1,548억 / 2025.3Q 4,743억/ 1,280억/ 1,007억 / 2025.2Q 3,789억/ 840억/ 840억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-10",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-09",
@@ -39334,7 +40405,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 1,213억/ 122억/ 101억 / 2025.4Q 1,045억/ 42억/ 35억 / 2025.3Q 876억/ 3억/ 5억 / 2025.2Q 985억/ 54억/ 54억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-09",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-09",
@@ -39350,7 +40422,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 10,387억/ 762억/ 469억(E) / 2026.1Q 9,501억/ 988억/ 649억 / 2025.4Q 10,417억/ 1,059억/ -489억 / 2025.3Q 10,103억/ 727억/ 477억 / 2025.2Q 10,803억/ 869억/ 869억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-09",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-09",
@@ -39366,7 +40439,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-09",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-09",
@@ -39382,7 +40456,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 1,601억/ 445억/ 369억(E) / 2026.1Q 1,566억/ 472억/ 410억 / 2025.4Q 1,427억/ 219억/ 194억 / 2025.3Q 1,041억/ 234억/ 206억 / 2025.2Q 1,085억/ 206억/ 206억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-09",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-09",
@@ -39398,7 +40473,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 1,080억/ 258억/ 248억(E) / 2026.1Q 972억/ 222억/ 246억 / 2025.4Q 1,170억/ 128억/ 101억 / 2025.3Q 676억/ 84억/ 121억 / 2025.2Q 821억/ 204억/ 204억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-09",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-09",
@@ -39414,7 +40490,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-09",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-09",
@@ -39430,7 +40507,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-09",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-09",
@@ -39446,7 +40524,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-09",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-09",
@@ -39462,7 +40541,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-09",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-09",
@@ -39478,7 +40558,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 102억/ -1억/ 4억 / 2025.4Q 89억/ 3억/ 14억 / 2025.3Q 89억/ 1억/ 3억 / 2025.2Q 102억/ 1억/ 1억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-09",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-09",
@@ -39494,7 +40575,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 405억/ 47억/ 40억 / 2025.4Q 291억/ 23억/ -4억 / 2025.3Q 412억/ 62억/ 42억 / 2025.2Q 483억/ 74억/ 74억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-09",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-09",
@@ -39510,7 +40592,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 921억/ 301억/ 232억(E) / 2026.1Q 889억/ 301억/ 256억 / 2025.4Q 508억/ 93억/ 112억 / 2025.3Q 364억/ 90억/ 113억 / 2025.2Q 392억/ 44억/ 44억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-09",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-09",
@@ -39526,7 +40609,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-09",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-09",
@@ -39542,7 +40626,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 34,256억/ 1,021억/ 284억(E) / 2026.1Q 35,816억/ 2,529억/ 1,439억 / 2025.4Q 35,218억/ 2,277억/ 1,145억 / 2025.3Q 34,101억/ 1,305억/ -487억 / 2025.2Q 33,497억/ 406억/ 406억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-09",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-09",
@@ -39558,7 +40643,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 4,328억/ 233억/ 350억 / 2025.4Q 4,054억/ 154억/ 259억 / 2025.3Q 3,900억/ -34억/ -37억 / 2025.2Q 4,217억/ 166억/ 166억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-09",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-08",
@@ -39574,7 +40660,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 1,213억/ 122억/ 101억 / 2025.4Q 1,045억/ 42억/ 35억 / 2025.3Q 876억/ 3억/ 5억 / 2025.2Q 985억/ 54억/ 54억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-08",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-08",
@@ -39590,7 +40677,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-08",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-08",
@@ -39606,7 +40694,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 26억/ -8억/ -19억 / 2025.4Q 32억/ -19억/ -21억 / 2025.3Q 29억/ -9억/ -9억 / 2025.2Q 27억/ -15억/ -15억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-08",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-08",
@@ -39622,7 +40711,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-08",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-08",
@@ -39638,7 +40728,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 15,721억/ 254억/ 109억(E) / 2026.1Q 17,434억/ 334억/ 427억 / 2025.4Q 16,195억/ 44억/ 101억 / 2025.3Q 19,726억/ 224억/ 191억 / 2025.2Q 15,163억/ 430억/ 430억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-08",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-08",
@@ -39654,7 +40745,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-08",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-05",
@@ -39670,7 +40762,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 10,375억/ 755억/ 467억(E) / 2026.1Q 9,501억/ 988억/ 649억 / 2025.4Q 10,417억/ 1,059억/ -489억 / 2025.3Q 10,103억/ 727억/ 477억 / 2025.2Q 10,803억/ 869억/ 869억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-05",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-05",
@@ -39686,7 +40779,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 63억/ 5억/ 6억 / 2025.4Q 68억/ 2억/ 14억 / 2025.3Q 82억/ 13억/ 14억 / 2025.2Q 110억/ 20억/ 20억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-05",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-05",
@@ -39702,7 +40796,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-05",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-05",
@@ -39718,7 +40813,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 51억/ -30억/ -28억 / 2025.4Q 227억/ 18억/ 6억 / 2025.3Q 77억/ -6억/ -5억 / 2025.2Q 53억/ -20억/ -20억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-05",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-05",
@@ -39734,7 +40830,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-05",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-05",
@@ -39750,7 +40847,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 26억/ -8억/ -19억 / 2025.4Q 32억/ -19억/ -21억 / 2025.3Q 29억/ -9억/ -9억 / 2025.2Q 27억/ -15억/ -15억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-05",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-05",
@@ -39766,7 +40864,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 1,709억/ 334억/ -(E) / 2026.1Q 1,571억/ 204억/ 172억 / 2025.4Q 1,641억/ 237억/ 205억 / 2025.3Q 1,591억/ 258억/ 146억 / 2025.2Q 1,460억/ 302억/ 302억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-05",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-05",
@@ -39782,7 +40881,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-05",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-05",
@@ -39798,7 +40898,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q -/ 21,417억/ 15,404억(E) / 2025.4Q 158,271억/ 11,103억/ 5,380억 / 2025.3Q 95,148억/ 19,546억/ 14,522억 / 2025.2Q 232,240억/ 20,143억/ 15,772억 / 2025.1Q 161,160억/ 19,442억/ 19,442억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-05",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-05",
@@ -39814,7 +40915,8 @@ window.awakeplusData = {
       "recent_results": "2025.4Q 12,378억/ 283억/ 55억 / 2025.3Q 12,549억/ 618억/ 498억 / 2025.2Q 16,181억/ 650억/ 507억 / 2025.1Q 10,776억/ 394억/ 394억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-05",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-05",
@@ -39830,7 +40932,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 34,397억/ 1,014억/ 289억(E) / 2026.1Q 35,816억/ 2,529억/ 1,439억 / 2025.4Q 35,218억/ 2,277억/ 1,145억 / 2025.3Q 34,101억/ 1,305억/ -487억 / 2025.2Q 33,497억/ 406억/ 406억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-05",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-05",
@@ -39846,7 +40949,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-05",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-05",
@@ -39862,7 +40966,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-05",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-05",
@@ -39878,7 +40983,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q -/ 24,574억/ 18,026억(E) / 2025.4Q 224,189억/ 17,567억/ 7,388억 / 2025.3Q 149,661억/ 23,350억/ 16,552억 / 2025.2Q 241,229억/ 21,330억/ 17,476억 / 2025.1Q 197,228억/ 22,930억/ 22,930억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-05",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-04",
@@ -39894,7 +41000,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 10,306억/ 750억/ 481억(E) / 2026.1Q 9,501억/ 988억/ 649억 / 2025.4Q 10,417억/ 1,059억/ -489억 / 2025.3Q 10,103억/ 727억/ 477억 / 2025.2Q 10,803억/ 869억/ 869억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-04",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-04",
@@ -39910,7 +41017,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-04",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-04",
@@ -39926,7 +41034,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 26억/ -8억/ -19억 / 2025.4Q 32억/ -19억/ -21억 / 2025.3Q 29억/ -9억/ -9억 / 2025.2Q 27억/ -15억/ -15억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-04",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-04",
@@ -39942,7 +41051,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-04",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-04",
@@ -39958,7 +41068,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-04",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-04",
@@ -39974,7 +41085,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-04",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-04",
@@ -39990,7 +41102,8 @@ window.awakeplusData = {
       "recent_results": "2025.4Q 91억/ 36억/ 21억 / 2025.3Q 41억/ 19억/ 16억 / 2025.2Q 44억/ 26억/ 22억 / 2025.1Q 39억/ 17억/ 17억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-04",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-04",
@@ -40006,7 +41119,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 634억/ 82억/ 63억(E) / 2026.1Q 549억/ -70억/ -12억 / 2025.4Q 523억/ -126억/ -47억 / 2025.3Q 588억/ 34억/ 76억 / 2025.2Q 788억/ 66억/ 66억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-04",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-04",
@@ -40022,7 +41136,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-04",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-04",
@@ -40038,7 +41153,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 1,197억/ 249억/ -(E) / 2026.1Q 1,019억/ 188억/ 228억 / 2025.4Q 999억/ 175억/ 169억 / 2025.3Q 623억/ 52억/ 86억 / 2025.2Q 1,049억/ 197억/ 197억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-04",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-04",
@@ -40054,7 +41170,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-04",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-04",
@@ -40070,7 +41187,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-04",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-04",
@@ -40086,7 +41204,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-04",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-04",
@@ -40102,7 +41221,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 740억/ 89억/ -(E) / 2026.1Q 660억/ 32억/ 3,195억 / 2025.4Q 602억/ 41억/ 859억 / 2025.3Q 556억/ 5억/ 20억 / 2025.2Q 566억/ 13억/ 13억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-04",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-04",
@@ -40118,7 +41238,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q -/ 8,525억/ 6,181억(E) / 2025.4Q 60,830억/ 3,913억/ 2,344억 / 2025.3Q 62,564억/ 6,641억/ 5,385억 / 2025.2Q 69,208억/ 8,115억/ 6,384억 / 2025.1Q 61,058억/ 7,924억/ 7,924억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-04",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-04",
@@ -40134,7 +41255,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 110,958억/ 8,685억/ 7,155억(E) / 2026.1Q 104,658억/ 7,204억/ 10,859억 / 2025.4Q 108,324억/ 8,223억/ 15,583억 / 2025.3Q 101,510억/ 9,934억/ 8,846억 / 2025.2Q 100,221억/ 7,526억/ 7,526억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-04",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-04",
@@ -40150,7 +41272,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 906억/ 295억/ 234억(E) / 2026.1Q 889억/ 301억/ 256억 / 2025.4Q 508억/ 93억/ 112억 / 2025.3Q 364억/ 90억/ 113억 / 2025.2Q 392억/ 44억/ 44억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-04",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-04",
@@ -40166,7 +41289,8 @@ window.awakeplusData = {
       "recent_results": "2025.4Q 12,378억/ 283억/ 55억 / 2025.3Q 12,549억/ 618억/ 498억 / 2025.2Q 16,181억/ 650억/ 507억 / 2025.1Q 10,776억/ 394억/ 394억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-04",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-04",
@@ -40182,7 +41306,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-04",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-04",
@@ -40198,7 +41323,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-04",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-04",
@@ -40214,7 +41340,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-04",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-04",
@@ -40230,7 +41357,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-04",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-02",
@@ -40246,7 +41374,8 @@ window.awakeplusData = {
       "recent_results": "2025.4Q 159억/ 6억/ -2억 / 2025.3Q 242억/ 182억/ 147억 / 2025.2Q 238억/ 111억/ 89억 / 2025.1Q 67억/ 22억/ 22억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-02",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-02",
@@ -40262,7 +41391,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q -/ 8,432억/ 6,131억(E) / 2025.4Q 60,830억/ 3,913억/ 2,344억 / 2025.3Q 62,564억/ 6,641억/ 5,385억 / 2025.2Q 69,208억/ 8,115억/ 6,384억 / 2025.1Q 61,058억/ 7,924억/ 7,924억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-02",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-02",
@@ -40278,7 +41408,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 1,683,583억/ 848,902억/ 697,434억(E) / 2026.1Q 1,338,734억/ 572,328억/ 472,253억 / 2025.4Q 938,374억/ 200,737억/ 196,417억 / 2025.3Q 860,617억/ 121,661억/ 122,257억 / 2025.2Q 745,663억/ 46,761억/ 46,761억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-02",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-02",
@@ -40294,7 +41425,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q -/ 8,961억/ 7,795억(E) / 2025.4Q 103,308억/ 953억/ 2,195억 / 2025.3Q 95,573억/ 8,158억/ 7,609억 / 2025.2Q 111,733억/ 9,154억/ 7,936억 / 2025.1Q 84,099억/ 7,540억/ 7,540억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-02",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-02",
@@ -40310,7 +41442,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-02",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-02",
@@ -40326,7 +41459,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-02",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-02",
@@ -40342,7 +41476,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 251억/ 1억/ 9억 / 2025.4Q 246억/ -14억/ -11억 / 2025.3Q 173억/ -11억/ -5억 / 2025.2Q 197억/ -8억/ -8억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-02",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-02",
@@ -40358,7 +41493,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 153억/ -121억/ -92억 / 2025.4Q 130억/ -164억/ -167억 / 2025.3Q 102억/ -153억/ -129억 / 2025.2Q 45억/ -156억/ -156억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-02",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-02",
@@ -40374,7 +41510,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-02",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-02",
@@ -40390,7 +41527,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 44,330억/ 5,247억/ 3,165억(E) / 2026.1Q 43,923억/ 5,376억/ 3,164억 / 2025.4Q 43,287억/ 1,191억/ 970억 / 2025.3Q 39,781억/ 484억/ -1,667억 / 2025.2Q 43,388억/ 3,383억/ 3,383억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-02",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-02",
@@ -40406,7 +41544,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 3,866억/ 92,325억/ 98,593억(E) / 2026.1Q 86,314억/ 82,783억/ 83,747억 / 2025.4Q 33,747억/ 30,985억/ 32,769억 / 2025.3Q 30,747억/ 26,455억/ 24,824억 / 2025.2Q 18,883억/ 14,011억/ 14,011억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-02",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-02",
@@ -40422,7 +41561,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 6,431억/ 1,284억/ 1,092억(E) / 2026.1Q 5,574억/ 1,133억/ 1,524억 / 2025.4Q 4,042억/ 32억/ -15억 / 2025.3Q 3,600억/ -75억/ 3,474억 / 2025.2Q 3,824억/ 151억/ 151억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-02",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-02",
@@ -40438,7 +41578,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 2,917억/ 100억/ 74억(E) / 2026.1Q 2,554억/ 51억/ 30억 / 2025.4Q 2,995억/ -79억/ -104억 / 2025.3Q 2,985억/ 90억/ 20억 / 2025.2Q 3,541억/ 105억/ 105억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-02",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-02",
@@ -40454,7 +41595,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 223,725억/ 9,946억/ 6,382억(E) / 2026.1Q 237,272억/ 16,737억/ 10,051억 / 2025.4Q 238,522억/ -1,090억/ -7,259억 / 2025.3Q 218,738억/ 6,889억/ 4,611억 / 2025.2Q 207,351억/ 6,394억/ 6,394억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-02",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-01",
@@ -40470,7 +41612,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 500,658억/ 32,575억/ 32,806억(E) / 2026.1Q 459,389억/ 25,147억/ 25,849억 / 2025.4Q 468,386억/ 16,954억/ 11,840억 / 2025.3Q 467,214억/ 25,373억/ 25,482억 / 2025.2Q 482,867억/ 36,016억/ 36,016억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-01",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-01",
@@ -40486,7 +41629,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-01",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-01",
@@ -40502,7 +41646,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 11억/ -19억/ -18억 / 2025.4Q 49억/ -2억/ -4억 / 2025.3Q 38억/ -7억/ -6억 / 2025.2Q 7억/ -12억/ -12억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-01",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-01",
@@ -40518,7 +41663,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 1,132억/ 112억/ 146억 / 2025.4Q 1,289억/ 138억/ 100억 / 2025.3Q 1,300억/ 92억/ 126억 / 2025.2Q 959억/ 10억/ 10억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-01",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-01",
@@ -40534,7 +41680,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q -/ 8,474억/ 6,200억(E) / 2025.4Q 60,830억/ 3,913억/ 2,344억 / 2025.3Q 62,564억/ 6,641억/ 5,385억 / 2025.2Q 69,208억/ 8,115억/ 6,384억 / 2025.1Q 61,058억/ 7,924억/ 7,924억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-01",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-01",
@@ -40550,7 +41697,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 1,665,266억/ 859,191억/ 698,128억(E) / 2026.1Q 1,338,734억/ 572,328억/ 472,253억 / 2025.4Q 938,374억/ 200,737억/ 196,417억 / 2025.3Q 860,617억/ 121,661억/ 122,257억 / 2025.2Q 745,663억/ 46,761억/ 46,761억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-01",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-01",
@@ -40566,7 +41714,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 35,239억/ 2,211억/ 1,894억(E) / 2026.1Q 33,529억/ 783억/ 918억 / 2025.4Q 35,368억/ 2,261억/ 1,879억 / 2025.3Q 33,913억/ 2,323억/ 2,011억 / 2025.2Q 35,120억/ 2,302억/ 2,302억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-01",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-01",
@@ -40582,7 +41731,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q -/ 8,872억/ 7,671억(E) / 2025.4Q 103,308억/ 953억/ 2,195억 / 2025.3Q 95,573억/ 8,158억/ 7,609억 / 2025.2Q 111,733억/ 9,154억/ 7,936억 / 2025.1Q 84,099억/ 7,540억/ 7,540억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-01",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-01",
@@ -40598,7 +41748,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 109,195억/ 8,737억/ 7,013억(E) / 2026.1Q 104,658억/ 7,204억/ 10,859억 / 2025.4Q 108,324억/ 8,223억/ 15,583억 / 2025.3Q 101,510억/ 9,934억/ 8,846억 / 2025.2Q 100,221억/ 7,526억/ 7,526억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-01",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-01",
@@ -40614,7 +41765,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 143억/ 19억/ 20억(E) / 2026.1Q 118억/ -118억/ -99억 / 2025.4Q 116억/ 21억/ 30억 / 2025.3Q 92억/ 2억/ 9억 / 2025.2Q 79억/ 2억/ 2억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-01",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-01",
@@ -40630,7 +41782,8 @@ window.awakeplusData = {
       "recent_results": "2026.1Q 251억/ 1억/ 9억 / 2025.4Q 246억/ -14억/ -11억 / 2025.3Q 173억/ -11억/ -5억 / 2025.2Q 197억/ -8억/ -8억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-01",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-01",
@@ -40646,7 +41799,8 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-01",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-01",
@@ -40662,7 +41816,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 54,632억/ 4,553억/ 2,614억(E) / 2026.1Q 50,603억/ 3,408억/ 1,015억 / 2025.4Q 56,867억/ 2,752억/ -1,064억 / 2025.3Q 44,524억/ 2,313억/ 1,115억 / 2025.2Q 53,464억/ 3,578억/ 3,578억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-01",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-01",
@@ -40678,7 +41833,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 44,418억/ 5,289억/ 3,133억(E) / 2026.1Q 43,923억/ 5,376억/ 3,164억 / 2025.4Q 43,287억/ 1,191억/ 970억 / 2025.3Q 39,781억/ 484억/ -1,667억 / 2025.2Q 43,388억/ 3,383억/ 3,383억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-01",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-01",
@@ -40694,7 +41850,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 6,839억/ 403억/ 309억(E) / 2026.1Q 6,714억/ 263억/ 311억 / 2025.4Q 6,856억/ 552억/ 229억 / 2025.3Q 6,256억/ 276억/ 180억 / 2025.2Q 6,049억/ 219억/ 219억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-01",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-01",
@@ -40710,7 +41867,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 33,697억/ 5,808억/ 5,107억(E) / 2026.1Q 32,411억/ 5,418억/ 2,910억 / 2025.4Q 31,951억/ 6,106억/ 1,630억 / 2025.3Q 31,381억/ 5,706억/ 7,347억 / 2025.2Q 29,151억/ 5,216억/ 5,216억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-01",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-01",
@@ -40726,7 +41884,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 223,049억/ 9,896억/ 6,212억(E) / 2026.1Q 237,272억/ 16,737억/ 10,051억 / 2025.4Q 238,522억/ -1,090억/ -7,259억 / 2025.3Q 218,738억/ 6,889억/ 4,611억 / 2025.2Q 207,351억/ 6,394억/ 6,394억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-01",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-01",
@@ -40742,7 +41901,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 48,304억/ 1,417억/ 1,007억(E) / 2026.1Q 55,348억/ 2,953억/ 2,291억 / 2025.4Q 76,098억/ 3,248억/ 1,359억 / 2025.3Q 53,694억/ 2,037억/ 1,284억 / 2025.2Q 39,346억/ 114억/ 114억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-01",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-01",
@@ -40758,7 +41918,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 39,669억/ 3,146억/ 2,193억(E) / 2026.1Q 38,037억/ 2,723억/ 1,760억 / 2025.4Q 38,484억/ 1,705억/ 806억 / 2025.3Q 40,108억/ 1,617억/ 491억 / 2025.2Q 38,444억/ 3,045억/ 3,045억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-01",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-01",
@@ -40774,7 +41935,8 @@ window.awakeplusData = {
       "recent_results": "2026.2Q 15,647억/ 1,443억/ 1,088억(E) / 2026.1Q 13,150억/ 942억/ 809억 / 2025.4Q 19,357억/ 2,120억/ 1,776억 / 2025.3Q 15,223억/ 1,202억/ 1,052억 / 2025.2Q 14,602억/ 1,408억/ 1,408억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-01",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     },
     {
       "date": "2026-06-01",
@@ -40790,28 +41952,11 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/2026-06-01",
-      "collected_at": "reparsed-local-2026-07-18"
+      "collected_at": "reparsed-local-2026-07-18",
+      "data_warning": ""
     }
   ],
   "posts": [
-    {
-      "source": "sin",
-      "date": "2026-11-26",
-      "time": "",
-      "title": "52주 신고가 돌파종목(2026년 11월 26일) - AWAKEPLUS",
-      "url": "https://www.awakeplus.co.kr/board/sin/648",
-      "row_count": "5",
-      "collected_at": "2026-11-30 20:19:54"
-    },
-    {
-      "source": "allnewhigh",
-      "date": "2026-11-26",
-      "time": "",
-      "title": "52주 신고가 돌파종목(2026년 11월 26일) - AWAKEPLUS",
-      "url": "https://www.awakeplus.co.kr/board/allnewhigh/648",
-      "row_count": "5",
-      "collected_at": "2026-11-30 20:19:54"
-    },
     {
       "source": "sin",
       "date": "2026-11-27",
@@ -40973,6 +42118,24 @@ window.awakeplusData = {
       "url": "https://www.awakeplus.co.kr/board/allnewhigh/657",
       "row_count": "9",
       "collected_at": "2026-12-11 00:19:34"
+    },
+    {
+      "source": "sin",
+      "date": "2026-12-11",
+      "time": "",
+      "title": "52주 신고가 돌파종목(2026년 12월 11일) - AWAKEPLUS",
+      "url": "https://www.awakeplus.co.kr/board/sin/658",
+      "row_count": "2",
+      "collected_at": "2026-12-11 22:06:09"
+    },
+    {
+      "source": "allnewhigh",
+      "date": "2026-12-11",
+      "time": "",
+      "title": "52주 신고가 돌파종목(2026년 12월 11일) - AWAKEPLUS",
+      "url": "https://www.awakeplus.co.kr/board/allnewhigh/658",
+      "row_count": "2",
+      "collected_at": "2026-12-11 22:06:09"
     }
   ],
   "leader_scores": [
@@ -41364,6 +42527,19 @@ window.awakeplusData = {
       "theme": "화장품"
     },
     {
+      "stock": "로보티즈",
+      "score": 47,
+      "sources": [
+        "TOP15",
+        "sin+allnewhigh"
+      ],
+      "signals": [
+        "상승률 10%+",
+        "신고가 2회"
+      ],
+      "theme": "로봇"
+    },
+    {
       "stock": "삼기에너지솔루션즈",
       "score": 47,
       "sources": [
@@ -41377,24 +42553,10 @@ window.awakeplusData = {
         "신고가 3회"
       ],
       "theme": "배터리/2차전지"
-    },
-    {
-      "stock": "인제니아테라퓨틱스(Reg.S)",
-      "score": 47,
-      "sources": [
-        "TOP15",
-        "sin+allnewhigh"
-      ],
-      "signals": [
-        "상승률 10%+",
-        "역사적 신고가",
-        "신고가 7회"
-      ],
-      "theme": "바이오/헬스케어"
     }
   ],
   "market_snapshot": {
-    "generated_at": "2026-12-11 00:19:56",
+    "generated_at": "2026-12-11 22:06:16",
     "source": "Yahoo Finance chart API",
     "items": [
       {
@@ -41402,10 +42564,10 @@ window.awakeplusData = {
         "name": "KOSPI",
         "symbol": "^KS11",
         "kind": "index",
-        "value": 5260.88,
-        "change": -67.53,
-        "change_pct": -1.27,
-        "asof": "2026-12-11 00:00",
+        "value": 5064.32,
+        "change": -286.77,
+        "change_pct": -5.36,
+        "asof": "2026-12-11 09:00",
         "history": [
           {
             "date": "12-11",
@@ -43350,6 +44512,22 @@ window.awakeplusData = {
             "low": 5227.81,
             "close": 5260.88,
             "value": 5260.88
+          },
+          {
+            "date": "12-10",
+            "open": 5424.23,
+            "high": 5445.97,
+            "low": 5292.49,
+            "close": 5351.09,
+            "value": 5351.09
+          },
+          {
+            "date": "12-11",
+            "open": 5139.76,
+            "high": 5192.66,
+            "low": 5064.08,
+            "close": 5064.32,
+            "value": 5064.32
           }
         ]
       },
@@ -43358,10 +44536,10 @@ window.awakeplusData = {
         "name": "KOSDAQ",
         "symbol": "^KQ11",
         "kind": "index",
-        "value": 724.63,
-        "change": -4.9,
-        "change_pct": -0.67,
-        "asof": "2026-12-11 00:00",
+        "value": 707.88,
+        "change": -25.9,
+        "change_pct": -3.53,
+        "asof": "2026-12-11 09:00",
         "history": [
           {
             "date": "12-11",
@@ -45306,6 +46484,22 @@ window.awakeplusData = {
             "low": 715.51,
             "close": 724.63,
             "value": 724.63
+          },
+          {
+            "date": "12-10",
+            "open": 740.9,
+            "high": 746.43,
+            "low": 721.36,
+            "close": 733.78,
+            "value": 733.78
+          },
+          {
+            "date": "12-11",
+            "open": 709.22,
+            "high": 721.08,
+            "low": 702.59,
+            "close": 707.88,
+            "value": 707.88
           }
         ]
       },
@@ -45317,7 +46511,7 @@ window.awakeplusData = {
         "value": 7046.57,
         "change": -211.5,
         "change_pct": -2.91,
-        "asof": "2026-12-10 14:30",
+        "asof": "2026-12-10 23:30",
         "history": [
           {
             "date": "12-11",
@@ -47337,7 +48531,7 @@ window.awakeplusData = {
         "value": 23334.34,
         "change": -729.04,
         "change_pct": -3.03,
-        "asof": "2026-12-10 14:30",
+        "asof": "2026-12-10 23:30",
         "history": [
           {
             "date": "12-11",
@@ -49357,7 +50551,7 @@ window.awakeplusData = {
         "value": 49148.59,
         "change": -1586.58,
         "change_pct": -3.13,
-        "asof": "2026-12-10 14:30",
+        "asof": "2026-12-10 23:30",
         "history": [
           {
             "date": "12-11",
@@ -51374,10 +52568,10 @@ window.awakeplusData = {
         "name": "Nikkei225",
         "symbol": "^N225",
         "kind": "index",
-        "value": 58235.69,
-        "change": -1119.3,
-        "change_pct": -1.89,
-        "asof": "2026-12-11 00:00",
+        "value": 57564.61,
+        "change": -2249.43,
+        "change_pct": -3.76,
+        "asof": "2026-12-11 09:00",
         "history": [
           {
             "date": "12-11",
@@ -53308,12 +54502,20 @@ window.awakeplusData = {
             "value": 59354.99
           },
           {
+            "date": "12-10",
+            "open": 59722.32,
+            "high": 60446.61,
+            "low": 59214.55,
+            "close": 59814.04,
+            "value": 59814.04
+          },
+          {
             "date": "12-11",
             "open": 58816.42,
             "high": 58869.91,
-            "low": 58157.51,
-            "close": 58235.69,
-            "value": 58235.69
+            "low": 57559.83,
+            "close": 57564.61,
+            "value": 57564.61
           }
         ]
       },
@@ -53322,19 +54524,11 @@ window.awakeplusData = {
         "name": "Shanghai",
         "symbol": "000001.SS",
         "kind": "index",
-        "value": 3635.07,
-        "change": -4.52,
-        "change_pct": -0.12,
-        "asof": "2026-12-10 01:30",
+        "value": 3629.1,
+        "change": -23.61,
+        "change_pct": -0.65,
+        "asof": "2026-12-11 10:30",
         "history": [
-          {
-            "date": "12-10",
-            "open": 3901.13,
-            "high": 3906.12,
-            "low": 3876.48,
-            "close": 3900.5,
-            "value": 3900.5
-          },
           {
             "date": "12-11",
             "open": 3903.9,
@@ -55262,6 +56456,22 @@ window.awakeplusData = {
             "low": 3613.72,
             "close": 3635.07,
             "value": 3635.07
+          },
+          {
+            "date": "12-10",
+            "open": 3646.83,
+            "high": 3679.27,
+            "low": 3628.2,
+            "close": 3652.71,
+            "value": 3652.71
+          },
+          {
+            "date": "12-11",
+            "open": 3616.7,
+            "high": 3634.02,
+            "low": 3604.43,
+            "close": 3629.1,
+            "value": 3629.1
           }
         ]
       },
@@ -55270,19 +56480,11 @@ window.awakeplusData = {
         "name": "TAIEX",
         "symbol": "^TWII",
         "kind": "index",
-        "value": 38633.29,
-        "change": -343.52,
-        "change_pct": -0.88,
-        "asof": "2026-12-10 01:00",
+        "value": 36814.39,
+        "change": -2065.73,
+        "change_pct": -5.31,
+        "asof": "2026-12-11 10:00",
         "history": [
-          {
-            "date": "12-10",
-            "open": 28190.76,
-            "high": 28417.09,
-            "low": 28190.76,
-            "close": 28400.73,
-            "value": 28400.73
-          },
           {
             "date": "12-11",
             "open": 28385.23,
@@ -57202,6 +58404,22 @@ window.awakeplusData = {
             "low": 38323.2,
             "close": 38633.29,
             "value": 38633.29
+          },
+          {
+            "date": "12-10",
+            "open": 39108.59,
+            "high": 39600.83,
+            "low": 38738.29,
+            "close": 38880.12,
+            "value": 38880.12
+          },
+          {
+            "date": "12-11",
+            "open": 37758.85,
+            "high": 37758.85,
+            "low": 36743.82,
+            "close": 36814.39,
+            "value": 36814.39
           }
         ]
       },
@@ -57210,10 +58428,10 @@ window.awakeplusData = {
         "name": "USD/KRW",
         "symbol": "KRW=X",
         "kind": "fx",
-        "value": 1330.28,
-        "change": 13.1801,
-        "change_pct": 1.0,
-        "asof": "2026-12-11 00:00",
+        "value": 1325.12,
+        "change": 8.02,
+        "change_pct": 0.61,
+        "asof": "2026-12-11 09:00",
         "history": [
           {
             "date": "12-11",
@@ -57816,7 +59034,7 @@ window.awakeplusData = {
             "value": 1508.36
           },
           {
-            "date": "03-29",
+            "date": "03-30",
             "open": 1509.21,
             "high": 1521.63,
             "low": 1509.21,
@@ -57824,7 +59042,7 @@ window.awakeplusData = {
             "value": 1507.02
           },
           {
-            "date": "03-30",
+            "date": "03-31",
             "open": 1518.28,
             "high": 1536.8199,
             "low": 1518.28,
@@ -57832,7 +59050,7 @@ window.awakeplusData = {
             "value": 1516.13
           },
           {
-            "date": "03-31",
+            "date": "04-01",
             "open": 1508.15,
             "high": 1513.28,
             "low": 1497.12,
@@ -57840,7 +59058,7 @@ window.awakeplusData = {
             "value": 1503.33
           },
           {
-            "date": "04-01",
+            "date": "04-02",
             "open": 1512.03,
             "high": 1523.51,
             "low": 1506.53,
@@ -57848,7 +59066,7 @@ window.awakeplusData = {
             "value": 1512.09
           },
           {
-            "date": "04-02",
+            "date": "04-03",
             "open": 1506.3,
             "high": 1511.4399,
             "low": 1504.3,
@@ -57856,7 +59074,7 @@ window.awakeplusData = {
             "value": 1509.22
           },
           {
-            "date": "04-05",
+            "date": "04-06",
             "open": 1509.65,
             "high": 1511.35,
             "low": 1498.4,
@@ -57864,7 +59082,7 @@ window.awakeplusData = {
             "value": 1509.26
           },
           {
-            "date": "04-06",
+            "date": "04-07",
             "open": 1507.6,
             "high": 1512.5601,
             "low": 1494.2,
@@ -57872,7 +59090,7 @@ window.awakeplusData = {
             "value": 1507.85
           },
           {
-            "date": "04-07",
+            "date": "04-08",
             "open": 1500.05,
             "high": 1500.05,
             "low": 1469.87,
@@ -57880,7 +59098,7 @@ window.awakeplusData = {
             "value": 1499.13
           },
           {
-            "date": "04-08",
+            "date": "04-09",
             "open": 1480.1,
             "high": 1484.4,
             "low": 1470.62,
@@ -57888,7 +59106,7 @@ window.awakeplusData = {
             "value": 1477.6
           },
           {
-            "date": "04-09",
+            "date": "04-10",
             "open": 1474.5,
             "high": 1486.55,
             "low": 1473.73,
@@ -57896,7 +59114,7 @@ window.awakeplusData = {
             "value": 1473.28
           },
           {
-            "date": "04-12",
+            "date": "04-13",
             "open": 1482.16,
             "high": 1496.8,
             "low": 1482.16,
@@ -57904,7 +59122,7 @@ window.awakeplusData = {
             "value": 1482.1801
           },
           {
-            "date": "04-13",
+            "date": "04-14",
             "open": 1477.4301,
             "high": 1485.14,
             "low": 1467.0601,
@@ -57912,7 +59130,7 @@ window.awakeplusData = {
             "value": 1476.84
           },
           {
-            "date": "04-14",
+            "date": "04-15",
             "open": 1470.74,
             "high": 1478.95,
             "low": 1469.24,
@@ -57920,7 +59138,7 @@ window.awakeplusData = {
             "value": 1469.42
           },
           {
-            "date": "04-15",
+            "date": "04-16",
             "open": 1472.8,
             "high": 1479.3199,
             "low": 1466.59,
@@ -57928,7 +59146,7 @@ window.awakeplusData = {
             "value": 1474.0601
           },
           {
-            "date": "04-16",
+            "date": "04-17",
             "open": 1481.75,
             "high": 1485.24,
             "low": 1453.63,
@@ -57936,7 +59154,7 @@ window.awakeplusData = {
             "value": 1477.92
           },
           {
-            "date": "04-19",
+            "date": "04-20",
             "open": 1465.15,
             "high": 1478.64,
             "low": 1464.49,
@@ -57944,7 +59162,7 @@ window.awakeplusData = {
             "value": 1465.15
           },
           {
-            "date": "04-20",
+            "date": "04-21",
             "open": 1471.0699,
             "high": 1479.12,
             "low": 1466.91,
@@ -57952,7 +59170,7 @@ window.awakeplusData = {
             "value": 1469.26
           },
           {
-            "date": "04-21",
+            "date": "04-22",
             "open": 1478.13,
             "high": 1481.9,
             "low": 1473.3199,
@@ -57960,7 +59178,7 @@ window.awakeplusData = {
             "value": 1485.8
           },
           {
-            "date": "04-22",
+            "date": "04-23",
             "open": 1477.0,
             "high": 1484.4,
             "low": 1475.48,
@@ -57968,7 +59186,7 @@ window.awakeplusData = {
             "value": 1477.96
           },
           {
-            "date": "04-23",
+            "date": "04-24",
             "open": 1481.1801,
             "high": 1485.66,
             "low": 1473.54,
@@ -57976,7 +59194,7 @@ window.awakeplusData = {
             "value": 1479.95
           },
           {
-            "date": "04-26",
+            "date": "04-27",
             "open": 1476.41,
             "high": 1477.1,
             "low": 1468.1,
@@ -57984,7 +59202,7 @@ window.awakeplusData = {
             "value": 1474.6899
           },
           {
-            "date": "04-27",
+            "date": "04-28",
             "open": 1473.09,
             "high": 1478.22,
             "low": 1470.6899,
@@ -57992,7 +59210,7 @@ window.awakeplusData = {
             "value": 1473.0
           },
           {
-            "date": "04-28",
+            "date": "04-29",
             "open": 1471.74,
             "high": 1488.1899,
             "low": 1471.14,
@@ -58000,7 +59218,7 @@ window.awakeplusData = {
             "value": 1471.99
           },
           {
-            "date": "04-29",
+            "date": "04-30",
             "open": 1485.29,
             "high": 1487.5699,
             "low": 1471.1801,
@@ -58008,7 +59226,7 @@ window.awakeplusData = {
             "value": 1487.38
           },
           {
-            "date": "04-30",
+            "date": "05-01",
             "open": 1473.45,
             "high": 1476.37,
             "low": 1466.03,
@@ -58016,7 +59234,7 @@ window.awakeplusData = {
             "value": 1474.01
           },
           {
-            "date": "05-03",
+            "date": "05-04",
             "open": 1471.64,
             "high": 1476.25,
             "low": 1463.49,
@@ -58024,7 +59242,7 @@ window.awakeplusData = {
             "value": 1471.73
           },
           {
-            "date": "05-04",
+            "date": "05-05",
             "open": 1476.05,
             "high": 1478.05,
             "low": 1466.17,
@@ -58032,7 +59250,7 @@ window.awakeplusData = {
             "value": 1476.05
           },
           {
-            "date": "05-05",
+            "date": "05-06",
             "open": 1463.35,
             "high": 1472.86,
             "low": 1439.15,
@@ -58040,7 +59258,7 @@ window.awakeplusData = {
             "value": 1473.96
           },
           {
-            "date": "05-06",
+            "date": "05-07",
             "open": 1446.17,
             "high": 1454.63,
             "low": 1445.6,
@@ -58048,7 +59266,7 @@ window.awakeplusData = {
             "value": 1444.45
           },
           {
-            "date": "05-07",
+            "date": "05-08",
             "open": 1457.63,
             "high": 1470.78,
             "low": 1457.02,
@@ -58056,7 +59274,7 @@ window.awakeplusData = {
             "value": 1454.79
           },
           {
-            "date": "05-10",
+            "date": "05-11",
             "open": 1462.21,
             "high": 1476.6899,
             "low": 1462.21,
@@ -58064,7 +59282,7 @@ window.awakeplusData = {
             "value": 1460.55
           },
           {
-            "date": "05-11",
+            "date": "05-12",
             "open": 1474.1801,
             "high": 1493.9399,
             "low": 1474.1801,
@@ -58072,7 +59290,7 @@ window.awakeplusData = {
             "value": 1474.45
           },
           {
-            "date": "05-12",
+            "date": "05-13",
             "open": 1493.1899,
             "high": 1499.79,
             "low": 1486.05,
@@ -58080,7 +59298,7 @@ window.awakeplusData = {
             "value": 1492.99
           },
           {
-            "date": "05-13",
+            "date": "05-14",
             "open": 1489.97,
             "high": 1494.02,
             "low": 1487.64,
@@ -58088,7 +59306,7 @@ window.awakeplusData = {
             "value": 1489.84
           },
           {
-            "date": "05-14",
+            "date": "05-15",
             "open": 1493.55,
             "high": 1505.78,
             "low": 1493.55,
@@ -58096,7 +59314,7 @@ window.awakeplusData = {
             "value": 1493.34
           },
           {
-            "date": "05-17",
+            "date": "05-18",
             "open": 1499.1899,
             "high": 1506.66,
             "low": 1491.88,
@@ -58104,7 +59322,7 @@ window.awakeplusData = {
             "value": 1497.15
           },
           {
-            "date": "05-18",
+            "date": "05-19",
             "open": 1493.12,
             "high": 1512.6801,
             "low": 1493.12,
@@ -58112,7 +59330,7 @@ window.awakeplusData = {
             "value": 1492.3199
           },
           {
-            "date": "05-19",
+            "date": "05-20",
             "open": 1509.36,
             "high": 1513.03,
             "low": 1492.27,
@@ -58120,7 +59338,7 @@ window.awakeplusData = {
             "value": 1507.85
           },
           {
-            "date": "05-20",
+            "date": "05-21",
             "open": 1499.03,
             "high": 1510.8101,
             "low": 1497.72,
@@ -58128,7 +59346,7 @@ window.awakeplusData = {
             "value": 1499.77
           },
           {
-            "date": "05-21",
+            "date": "05-22",
             "open": 1505.85,
             "high": 1519.14,
             "low": 1505.85,
@@ -58136,7 +59354,7 @@ window.awakeplusData = {
             "value": 1504.4
           },
           {
-            "date": "05-24",
+            "date": "05-25",
             "open": 1512.83,
             "high": 1515.46,
             "low": 1504.8,
@@ -58144,7 +59362,7 @@ window.awakeplusData = {
             "value": 1512.83
           },
           {
-            "date": "05-25",
+            "date": "05-26",
             "open": 1513.92,
             "high": 1515.16,
             "low": 1500.16,
@@ -58152,7 +59370,7 @@ window.awakeplusData = {
             "value": 1514.79
           },
           {
-            "date": "05-26",
+            "date": "05-27",
             "open": 1505.6801,
             "high": 1506.29,
             "low": 1493.36,
@@ -58160,7 +59378,7 @@ window.awakeplusData = {
             "value": 1505.4399
           },
           {
-            "date": "05-27",
+            "date": "05-28",
             "open": 1505.1801,
             "high": 1510.6899,
             "low": 1492.63,
@@ -58168,7 +59386,7 @@ window.awakeplusData = {
             "value": 1503.11
           },
           {
-            "date": "05-28",
+            "date": "05-29",
             "open": 1495.61,
             "high": 1510.1801,
             "low": 1495.61,
@@ -58176,7 +59394,7 @@ window.awakeplusData = {
             "value": 1495.29
           },
           {
-            "date": "05-31",
+            "date": "06-01",
             "open": 1507.62,
             "high": 1518.0,
             "low": 1501.95,
@@ -58184,7 +59402,7 @@ window.awakeplusData = {
             "value": 1506.84
           },
           {
-            "date": "06-01",
+            "date": "06-02",
             "open": 1512.03,
             "high": 1519.9301,
             "low": 1509.1801,
@@ -58192,7 +59410,7 @@ window.awakeplusData = {
             "value": 1511.27
           },
           {
-            "date": "06-02",
+            "date": "06-03",
             "open": 1516.9301,
             "high": 1534.55,
             "low": 1514.74,
@@ -58200,7 +59418,7 @@ window.awakeplusData = {
             "value": 1516.6
           },
           {
-            "date": "06-03",
+            "date": "06-04",
             "open": 1529.25,
             "high": 1540.05,
             "low": 1521.0,
@@ -58208,7 +59426,7 @@ window.awakeplusData = {
             "value": 1530.11
           },
           {
-            "date": "06-04",
+            "date": "06-05",
             "open": 1534.08,
             "high": 1556.39,
             "low": 1532.16,
@@ -58216,7 +59434,7 @@ window.awakeplusData = {
             "value": 1533.0699
           },
           {
-            "date": "06-07",
+            "date": "06-08",
             "open": 1554.28,
             "high": 1555.41,
             "low": 1525.11,
@@ -58224,7 +59442,7 @@ window.awakeplusData = {
             "value": 1554.48
           },
           {
-            "date": "06-08",
+            "date": "06-09",
             "open": 1529.96,
             "high": 1532.96,
             "low": 1509.72,
@@ -58232,7 +59450,7 @@ window.awakeplusData = {
             "value": 1528.88
           },
           {
-            "date": "06-09",
+            "date": "06-10",
             "open": 1525.51,
             "high": 1528.29,
             "low": 1514.87,
@@ -58240,7 +59458,7 @@ window.awakeplusData = {
             "value": 1525.8101
           },
           {
-            "date": "06-10",
+            "date": "06-11",
             "open": 1524.25,
             "high": 1533.74,
             "low": 1523.09,
@@ -58248,7 +59466,7 @@ window.awakeplusData = {
             "value": 1525.05
           },
           {
-            "date": "06-11",
+            "date": "06-12",
             "open": 1517.6,
             "high": 1523.61,
             "low": 1513.8199,
@@ -58256,7 +59474,7 @@ window.awakeplusData = {
             "value": 1517.38
           },
           {
-            "date": "06-14",
+            "date": "06-15",
             "open": 1509.24,
             "high": 1515.28,
             "low": 1503.16,
@@ -58264,7 +59482,7 @@ window.awakeplusData = {
             "value": 1509.5
           },
           {
-            "date": "06-15",
+            "date": "06-16",
             "open": 1513.23,
             "high": 1517.1899,
             "low": 1504.15,
@@ -58272,7 +59490,7 @@ window.awakeplusData = {
             "value": 1513.3101
           },
           {
-            "date": "06-16",
+            "date": "06-17",
             "open": 1512.45,
             "high": 1517.49,
             "low": 1509.37,
@@ -58280,7 +59498,7 @@ window.awakeplusData = {
             "value": 1510.96
           },
           {
-            "date": "06-17",
+            "date": "06-18",
             "open": 1524.47,
             "high": 1540.45,
             "low": 1519.21,
@@ -58288,7 +59506,7 @@ window.awakeplusData = {
             "value": 1525.42
           },
           {
-            "date": "06-18",
+            "date": "06-19",
             "open": 1535.23,
             "high": 1540.13,
             "low": 1525.09,
@@ -58296,7 +59514,7 @@ window.awakeplusData = {
             "value": 1537.5601
           },
           {
-            "date": "06-21",
+            "date": "06-22",
             "open": 1530.04,
             "high": 1541.17,
             "low": 1529.55,
@@ -58304,7 +59522,7 @@ window.awakeplusData = {
             "value": 1531.33
           },
           {
-            "date": "06-22",
+            "date": "06-23",
             "open": 1539.54,
             "high": 1541.66,
             "low": 1531.2,
@@ -58312,7 +59530,7 @@ window.awakeplusData = {
             "value": 1539.05
           },
           {
-            "date": "06-23",
+            "date": "06-24",
             "open": 1533.3101,
             "high": 1548.27,
             "low": 1533.3101,
@@ -58320,7 +59538,7 @@ window.awakeplusData = {
             "value": 1535.25
           },
           {
-            "date": "06-24",
+            "date": "06-25",
             "open": 1543.33,
             "high": 1549.08,
             "low": 1537.4399,
@@ -58328,7 +59546,7 @@ window.awakeplusData = {
             "value": 1542.76
           },
           {
-            "date": "06-25",
+            "date": "06-26",
             "open": 1544.9399,
             "high": 1549.83,
             "low": 1531.55,
@@ -58336,7 +59554,7 @@ window.awakeplusData = {
             "value": 1546.48
           },
           {
-            "date": "06-28",
+            "date": "06-29",
             "open": 1535.65,
             "high": 1545.63,
             "low": 1534.74,
@@ -58344,7 +59562,7 @@ window.awakeplusData = {
             "value": 1535.24
           },
           {
-            "date": "06-29",
+            "date": "06-30",
             "open": 1542.42,
             "high": 1554.71,
             "low": 1542.42,
@@ -58352,7 +59570,7 @@ window.awakeplusData = {
             "value": 1541.73
           },
           {
-            "date": "06-30",
+            "date": "07-01",
             "open": 1552.1,
             "high": 1558.88,
             "low": 1549.13,
@@ -58360,7 +59578,7 @@ window.awakeplusData = {
             "value": 1548.61
           },
           {
-            "date": "07-01",
+            "date": "07-02",
             "open": 1551.4,
             "high": 1556.53,
             "low": 1537.1899,
@@ -58368,7 +59586,7 @@ window.awakeplusData = {
             "value": 1551.8101
           },
           {
-            "date": "07-02",
+            "date": "07-03",
             "open": 1544.52,
             "high": 1547.65,
             "low": 1525.38,
@@ -58376,7 +59594,7 @@ window.awakeplusData = {
             "value": 1542.13
           },
           {
-            "date": "07-05",
+            "date": "07-06",
             "open": 1531.58,
             "high": 1536.55,
             "low": 1526.14,
@@ -58384,7 +59602,7 @@ window.awakeplusData = {
             "value": 1531.0
           },
           {
-            "date": "07-06",
+            "date": "07-07",
             "open": 1528.3,
             "high": 1531.5601,
             "low": 1509.86,
@@ -58392,7 +59610,7 @@ window.awakeplusData = {
             "value": 1528.76
           },
           {
-            "date": "07-07",
+            "date": "07-08",
             "open": 1521.05,
             "high": 1521.21,
             "low": 1498.96,
@@ -58400,7 +59618,7 @@ window.awakeplusData = {
             "value": 1519.86
           },
           {
-            "date": "07-08",
+            "date": "07-09",
             "open": 1504.21,
             "high": 1587.7,
             "low": 1497.49,
@@ -58408,7 +59626,7 @@ window.awakeplusData = {
             "value": 1503.35
           },
           {
-            "date": "07-09",
+            "date": "07-10",
             "open": 1507.1,
             "high": 1512.72,
             "low": 1499.15,
@@ -58416,7 +59634,7 @@ window.awakeplusData = {
             "value": 1505.91
           },
           {
-            "date": "07-12",
+            "date": "07-13",
             "open": 1498.05,
             "high": 1508.78,
             "low": 1490.84,
@@ -58424,7 +59642,7 @@ window.awakeplusData = {
             "value": 1498.48
           },
           {
-            "date": "07-13",
+            "date": "07-14",
             "open": 1498.03,
             "high": 1499.08,
             "low": 1485.0601,
@@ -58432,7 +59650,7 @@ window.awakeplusData = {
             "value": 1497.7
           },
           {
-            "date": "07-14",
+            "date": "07-15",
             "open": 1488.9399,
             "high": 1493.8199,
             "low": 1484.65,
@@ -58440,7 +59658,7 @@ window.awakeplusData = {
             "value": 1487.88
           },
           {
-            "date": "07-15",
+            "date": "07-16",
             "open": 1486.15,
             "high": 1488.8,
             "low": 1476.37,
@@ -58448,7 +59666,7 @@ window.awakeplusData = {
             "value": 1486.2
           },
           {
-            "date": "07-16",
+            "date": "07-17",
             "open": 1478.6801,
             "high": 1491.2,
             "low": 1470.0,
@@ -58456,7 +59674,7 @@ window.awakeplusData = {
             "value": 1478.85
           },
           {
-            "date": "07-19",
+            "date": "07-20",
             "open": 1487.7,
             "high": 1489.3,
             "low": 1477.09,
@@ -58464,7 +59682,7 @@ window.awakeplusData = {
             "value": 1487.39
           },
           {
-            "date": "07-20",
+            "date": "07-21",
             "open": 1474.64,
             "high": 1481.5699,
             "low": 1470.6,
@@ -58472,7 +59690,7 @@ window.awakeplusData = {
             "value": 1475.01
           },
           {
-            "date": "07-21",
+            "date": "07-22",
             "open": 1479.91,
             "high": 1484.2,
             "low": 1475.1,
@@ -58480,7 +59698,7 @@ window.awakeplusData = {
             "value": 1479.72
           },
           {
-            "date": "07-22",
+            "date": "07-23",
             "open": 1475.0,
             "high": 1476.89,
             "low": 1465.13,
@@ -58488,7 +59706,7 @@ window.awakeplusData = {
             "value": 1475.63
           },
           {
-            "date": "07-23",
+            "date": "07-24",
             "open": 1474.5699,
             "high": 1474.7,
             "low": 1458.15,
@@ -58496,7 +59714,7 @@ window.awakeplusData = {
             "value": 1474.04
           },
           {
-            "date": "07-26",
+            "date": "07-27",
             "open": 1457.75,
             "high": 1471.73,
             "low": 1457.34,
@@ -58504,7 +59722,7 @@ window.awakeplusData = {
             "value": 1458.01
           },
           {
-            "date": "07-27",
+            "date": "07-28",
             "open": 1466.92,
             "high": 1470.97,
             "low": 1452.22,
@@ -58512,7 +59730,7 @@ window.awakeplusData = {
             "value": 1464.4399
           },
           {
-            "date": "07-28",
+            "date": "07-29",
             "open": 1455.33,
             "high": 1456.35,
             "low": 1441.55,
@@ -58520,7 +59738,7 @@ window.awakeplusData = {
             "value": 1453.16
           },
           {
-            "date": "07-29",
+            "date": "07-30",
             "open": 1441.77,
             "high": 1447.46,
             "low": 1417.9301,
@@ -58528,7 +59746,7 @@ window.awakeplusData = {
             "value": 1442.28
           },
           {
-            "date": "07-30",
+            "date": "07-31",
             "open": 1424.21,
             "high": 1444.5,
             "low": 1424.21,
@@ -58536,7 +59754,7 @@ window.awakeplusData = {
             "value": 1420.6
           },
           {
-            "date": "08-02",
+            "date": "08-03",
             "open": 1435.17,
             "high": 1440.9399,
             "low": 1424.99,
@@ -58544,7 +59762,7 @@ window.awakeplusData = {
             "value": 1435.7
           },
           {
-            "date": "08-03",
+            "date": "08-04",
             "open": 1431.67,
             "high": 1435.85,
             "low": 1420.85,
@@ -58552,7 +59770,7 @@ window.awakeplusData = {
             "value": 1428.5
           },
           {
-            "date": "08-04",
+            "date": "08-05",
             "open": 1430.33,
             "high": 1430.33,
             "low": 1420.15,
@@ -58560,7 +59778,7 @@ window.awakeplusData = {
             "value": 1428.4301
           },
           {
-            "date": "08-05",
+            "date": "08-06",
             "open": 1420.72,
             "high": 1429.3101,
             "low": 1414.47,
@@ -58568,7 +59786,7 @@ window.awakeplusData = {
             "value": 1421.16
           },
           {
-            "date": "08-06",
+            "date": "08-07",
             "open": 1423.24,
             "high": 1424.15,
             "low": 1406.36,
@@ -58576,7 +59794,7 @@ window.awakeplusData = {
             "value": 1422.3
           },
           {
-            "date": "08-09",
+            "date": "08-10",
             "open": 1406.92,
             "high": 1419.53,
             "low": 1406.92,
@@ -58584,7 +59802,7 @@ window.awakeplusData = {
             "value": 1407.0
           },
           {
-            "date": "08-10",
+            "date": "08-11",
             "open": 1418.15,
             "high": 1418.4301,
             "low": 1408.9,
@@ -58592,7 +59810,7 @@ window.awakeplusData = {
             "value": 1417.3101
           },
           {
-            "date": "08-11",
+            "date": "08-12",
             "open": 1412.41,
             "high": 1418.39,
             "low": 1410.65,
@@ -58600,7 +59818,7 @@ window.awakeplusData = {
             "value": 1412.1801
           },
           {
-            "date": "08-12",
+            "date": "08-13",
             "open": 1414.85,
             "high": 1425.48,
             "low": 1410.08,
@@ -58608,7 +59826,7 @@ window.awakeplusData = {
             "value": 1416.46
           },
           {
-            "date": "08-13",
+            "date": "08-14",
             "open": 1416.95,
             "high": 1419.1,
             "low": 1408.41,
@@ -58616,7 +59834,7 @@ window.awakeplusData = {
             "value": 1416.85
           },
           {
-            "date": "08-16",
+            "date": "08-17",
             "open": 1415.4301,
             "high": 1416.05,
             "low": 1408.88,
@@ -58624,7 +59842,7 @@ window.awakeplusData = {
             "value": 1415.37
           },
           {
-            "date": "08-17",
+            "date": "08-18",
             "open": 1414.92,
             "high": 1415.8,
             "low": 1407.25,
@@ -58632,7 +59850,7 @@ window.awakeplusData = {
             "value": 1414.73
           },
           {
-            "date": "08-18",
+            "date": "08-19",
             "open": 1412.11,
             "high": 1412.49,
             "low": 1384.13,
@@ -58640,7 +59858,7 @@ window.awakeplusData = {
             "value": 1413.58
           },
           {
-            "date": "08-19",
+            "date": "08-20",
             "open": 1389.1801,
             "high": 1396.6899,
             "low": 1384.1899,
@@ -58648,7 +59866,7 @@ window.awakeplusData = {
             "value": 1389.4
           },
           {
-            "date": "08-20",
+            "date": "08-21",
             "open": 1389.1899,
             "high": 1389.6801,
             "low": 1379.22,
@@ -58656,7 +59874,7 @@ window.awakeplusData = {
             "value": 1390.79
           },
           {
-            "date": "08-23",
+            "date": "08-24",
             "open": 1383.15,
             "high": 1385.86,
             "low": 1376.49,
@@ -58664,7 +59882,7 @@ window.awakeplusData = {
             "value": 1384.98
           },
           {
-            "date": "08-24",
+            "date": "08-25",
             "open": 1379.11,
             "high": 1386.6801,
             "low": 1378.9,
@@ -58672,7 +59890,7 @@ window.awakeplusData = {
             "value": 1380.76
           },
           {
-            "date": "08-25",
+            "date": "08-26",
             "open": 1381.16,
             "high": 1387.9301,
             "low": 1381.1,
@@ -58680,7 +59898,7 @@ window.awakeplusData = {
             "value": 1381.49
           },
           {
-            "date": "08-26",
+            "date": "08-27",
             "open": 1383.03,
             "high": 1384.77,
             "low": 1376.79,
@@ -58688,7 +59906,7 @@ window.awakeplusData = {
             "value": 1383.49
           },
           {
-            "date": "08-27",
+            "date": "08-28",
             "open": 1381.0,
             "high": 1381.38,
             "low": 1369.74,
@@ -58696,7 +59914,7 @@ window.awakeplusData = {
             "value": 1380.45
           },
           {
-            "date": "08-30",
+            "date": "08-31",
             "open": 1377.62,
             "high": 1379.26,
             "low": 1365.16,
@@ -58704,7 +59922,7 @@ window.awakeplusData = {
             "value": 1377.11
           },
           {
-            "date": "08-31",
+            "date": "09-01",
             "open": 1367.84,
             "high": 1374.72,
             "low": 1363.76,
@@ -58712,7 +59930,7 @@ window.awakeplusData = {
             "value": 1366.62
           },
           {
-            "date": "09-01",
+            "date": "09-02",
             "open": 1373.65,
             "high": 1373.65,
             "low": 1356.7,
@@ -58720,7 +59938,7 @@ window.awakeplusData = {
             "value": 1372.86
           },
           {
-            "date": "09-02",
+            "date": "09-03",
             "open": 1358.7,
             "high": 1362.65,
             "low": 1353.5,
@@ -58728,7 +59946,7 @@ window.awakeplusData = {
             "value": 1358.39
           },
           {
-            "date": "09-03",
+            "date": "09-04",
             "open": 1355.4,
             "high": 1358.24,
             "low": 1343.7,
@@ -58736,7 +59954,7 @@ window.awakeplusData = {
             "value": 1355.41
           },
           {
-            "date": "09-06",
+            "date": "09-07",
             "open": 1345.34,
             "high": 1348.86,
             "low": 1335.12,
@@ -58744,7 +59962,7 @@ window.awakeplusData = {
             "value": 1345.0601
           },
           {
-            "date": "09-07",
+            "date": "09-08",
             "open": 1342.14,
             "high": 1346.7,
             "low": 1335.0,
@@ -58752,7 +59970,7 @@ window.awakeplusData = {
             "value": 1343.5699
           },
           {
-            "date": "09-08",
+            "date": "09-09",
             "open": 1337.7,
             "high": 1341.88,
             "low": 1333.25,
@@ -58760,7 +59978,7 @@ window.awakeplusData = {
             "value": 1339.21
           },
           {
-            "date": "09-09",
+            "date": "09-10",
             "open": 1340.5,
             "high": 1346.65,
             "low": 1335.12,
@@ -58768,7 +59986,7 @@ window.awakeplusData = {
             "value": 1339.17
           },
           {
-            "date": "09-10",
+            "date": "09-11",
             "open": 1348.8,
             "high": 1348.8,
             "low": 1335.61,
@@ -58776,7 +59994,7 @@ window.awakeplusData = {
             "value": 1348.17
           },
           {
-            "date": "09-13",
+            "date": "09-14",
             "open": 1343.71,
             "high": 1349.85,
             "low": 1342.85,
@@ -58784,7 +60002,7 @@ window.awakeplusData = {
             "value": 1344.64
           },
           {
-            "date": "09-14",
+            "date": "09-15",
             "open": 1346.63,
             "high": 1364.55,
             "low": 1344.86,
@@ -58792,7 +60010,7 @@ window.awakeplusData = {
             "value": 1345.61
           },
           {
-            "date": "09-15",
+            "date": "09-16",
             "open": 1364.2,
             "high": 1371.49,
             "low": 1361.22,
@@ -58800,7 +60018,7 @@ window.awakeplusData = {
             "value": 1363.5699
           },
           {
-            "date": "09-16",
+            "date": "09-17",
             "open": 1377.41,
             "high": 1387.9301,
             "low": 1372.71,
@@ -58808,7 +60026,7 @@ window.awakeplusData = {
             "value": 1376.6
           },
           {
-            "date": "09-17",
+            "date": "09-18",
             "open": 1379.59,
             "high": 1389.8,
             "low": 1378.4,
@@ -58816,7 +60034,7 @@ window.awakeplusData = {
             "value": 1379.53
           },
           {
-            "date": "09-20",
+            "date": "09-21",
             "open": 1385.2,
             "high": 1386.1,
             "low": 1369.1,
@@ -58824,7 +60042,7 @@ window.awakeplusData = {
             "value": 1384.86
           },
           {
-            "date": "09-21",
+            "date": "09-22",
             "open": 1373.46,
             "high": 1374.26,
             "low": 1352.6,
@@ -58832,7 +60050,7 @@ window.awakeplusData = {
             "value": 1373.6801
           },
           {
-            "date": "09-22",
+            "date": "09-23",
             "open": 1351.37,
             "high": 1367.96,
             "low": 1345.75,
@@ -58840,7 +60058,7 @@ window.awakeplusData = {
             "value": 1350.36
           },
           {
-            "date": "09-23",
+            "date": "09-24",
             "open": 1365.4301,
             "high": 1376.64,
             "low": 1363.63,
@@ -58848,7 +60066,7 @@ window.awakeplusData = {
             "value": 1362.5
           },
           {
-            "date": "09-24",
+            "date": "09-25",
             "open": 1366.3101,
             "high": 1368.9301,
             "low": 1351.67,
@@ -58856,7 +60074,7 @@ window.awakeplusData = {
             "value": 1367.36
           },
           {
-            "date": "09-27",
+            "date": "09-28",
             "open": 1356.34,
             "high": 1364.99,
             "low": 1355.1801,
@@ -58864,7 +60082,7 @@ window.awakeplusData = {
             "value": 1354.51
           },
           {
-            "date": "09-28",
+            "date": "09-29",
             "open": 1358.91,
             "high": 1361.1801,
             "low": 1352.29,
@@ -58872,7 +60090,7 @@ window.awakeplusData = {
             "value": 1359.5601
           },
           {
-            "date": "09-29",
+            "date": "09-30",
             "open": 1351.1899,
             "high": 1359.21,
             "low": 1349.3,
@@ -58880,7 +60098,7 @@ window.awakeplusData = {
             "value": 1350.5
           },
           {
-            "date": "09-30",
+            "date": "10-01",
             "open": 1358.73,
             "high": 1366.77,
             "low": 1356.1,
@@ -58888,7 +60106,7 @@ window.awakeplusData = {
             "value": 1356.84
           },
           {
-            "date": "10-01",
+            "date": "10-02",
             "open": 1359.95,
             "high": 1365.9,
             "low": 1342.01,
@@ -58896,7 +60114,7 @@ window.awakeplusData = {
             "value": 1360.59
           },
           {
-            "date": "10-04",
+            "date": "10-05",
             "open": 1342.6,
             "high": 1349.37,
             "low": 1338.87,
@@ -58904,7 +60122,7 @@ window.awakeplusData = {
             "value": 1342.5601
           },
           {
-            "date": "10-05",
+            "date": "10-06",
             "open": 1344.29,
             "high": 1346.12,
             "low": 1335.65,
@@ -58912,7 +60130,7 @@ window.awakeplusData = {
             "value": 1343.75
           },
           {
-            "date": "10-06",
+            "date": "10-07",
             "open": 1340.71,
             "high": 1341.13,
             "low": 1335.26,
@@ -58920,7 +60138,7 @@ window.awakeplusData = {
             "value": 1339.74
           },
           {
-            "date": "10-07",
+            "date": "10-08",
             "open": 1339.13,
             "high": 1345.3,
             "low": 1335.39,
@@ -58928,7 +60146,7 @@ window.awakeplusData = {
             "value": 1339.08
           },
           {
-            "date": "10-08",
+            "date": "10-09",
             "open": 1342.04,
             "high": 1345.9,
             "low": 1338.58,
@@ -58936,7 +60154,7 @@ window.awakeplusData = {
             "value": 1342.99
           },
           {
-            "date": "10-11",
+            "date": "10-12",
             "open": 1339.88,
             "high": 1339.88,
             "low": 1329.05,
@@ -58944,7 +60162,7 @@ window.awakeplusData = {
             "value": 1340.84
           },
           {
-            "date": "10-12",
+            "date": "10-13",
             "open": 1335.29,
             "high": 1345.39,
             "low": 1333.09,
@@ -58952,7 +60170,7 @@ window.awakeplusData = {
             "value": 1334.13
           },
           {
-            "date": "10-13",
+            "date": "10-14",
             "open": 1339.91,
             "high": 1343.54,
             "low": 1332.9,
@@ -58960,7 +60178,7 @@ window.awakeplusData = {
             "value": 1340.3101
           },
           {
-            "date": "10-14",
+            "date": "10-15",
             "open": 1339.1899,
             "high": 1352.66,
             "low": 1337.96,
@@ -58968,7 +60186,7 @@ window.awakeplusData = {
             "value": 1339.35
           },
           {
-            "date": "10-15",
+            "date": "10-16",
             "open": 1340.74,
             "high": 1347.59,
             "low": 1327.41,
@@ -58976,7 +60194,7 @@ window.awakeplusData = {
             "value": 1340.95
           },
           {
-            "date": "10-18",
+            "date": "10-19",
             "open": 1333.34,
             "high": 1337.16,
             "low": 1326.83,
@@ -58984,7 +60202,7 @@ window.awakeplusData = {
             "value": 1333.4301
           },
           {
-            "date": "10-19",
+            "date": "10-20",
             "open": 1330.08,
             "high": 1330.08,
             "low": 1323.87,
@@ -58992,7 +60210,7 @@ window.awakeplusData = {
             "value": 1330.0
           },
           {
-            "date": "10-20",
+            "date": "10-21",
             "open": 1324.1899,
             "high": 1329.09,
             "low": 1321.75,
@@ -59000,7 +60218,7 @@ window.awakeplusData = {
             "value": 1323.9399
           },
           {
-            "date": "10-21",
+            "date": "10-22",
             "open": 1326.22,
             "high": 1327.91,
             "low": 1319.52,
@@ -59008,7 +60226,7 @@ window.awakeplusData = {
             "value": 1325.59
           },
           {
-            "date": "10-22",
+            "date": "10-23",
             "open": 1325.8101,
             "high": 1326.52,
             "low": 1320.62,
@@ -59290,10 +60508,10 @@ window.awakeplusData = {
           {
             "date": "12-11",
             "open": 1329.39,
-            "high": 1332.38,
-            "low": 1327.3199,
-            "close": 1330.28,
-            "value": 1330.28
+            "high": 1335.1801,
+            "low": 1320.88,
+            "close": 1325.12,
+            "value": 1325.12
           }
         ]
       },
@@ -59302,10 +60520,10 @@ window.awakeplusData = {
         "name": "JPY/KRW",
         "symbol": "JPYKRW=X",
         "kind": "fx",
-        "value": 8.215,
-        "change": 0.0394,
-        "change_pct": 0.48,
-        "asof": "2026-12-11 00:00",
+        "value": 8.197,
+        "change": 0.0214,
+        "change_pct": 0.26,
+        "asof": "2026-12-11 09:00",
         "history": [
           {
             "date": "12-11",
@@ -59908,7 +61126,7 @@ window.awakeplusData = {
             "value": 9.4439
           },
           {
-            "date": "03-29",
+            "date": "03-30",
             "open": 9.4186,
             "high": 9.5339,
             "low": 9.4186,
@@ -59916,7 +61134,7 @@ window.awakeplusData = {
             "value": 9.4046
           },
           {
-            "date": "03-30",
+            "date": "03-31",
             "open": 9.5036,
             "high": 9.6357,
             "low": 9.4934,
@@ -59924,7 +61142,7 @@ window.awakeplusData = {
             "value": 9.4849
           },
           {
-            "date": "03-31",
+            "date": "04-01",
             "open": 9.5085,
             "high": 9.5384,
             "low": 9.4517,
@@ -59932,7 +61150,7 @@ window.awakeplusData = {
             "value": 9.48
           },
           {
-            "date": "04-01",
+            "date": "04-02",
             "open": 9.5269,
             "high": 9.5626,
             "low": 9.4656,
@@ -59940,7 +61158,7 @@ window.awakeplusData = {
             "value": 9.5272
           },
           {
-            "date": "04-02",
+            "date": "04-03",
             "open": 9.4565,
             "high": 9.4653,
             "low": 9.4192,
@@ -59948,7 +61166,7 @@ window.awakeplusData = {
             "value": 9.4624
           },
           {
-            "date": "04-05",
+            "date": "04-06",
             "open": 9.4516,
             "high": 9.458,
             "low": 9.4047,
@@ -59956,7 +61174,7 @@ window.awakeplusData = {
             "value": 9.4453
           },
           {
-            "date": "04-06",
+            "date": "04-07",
             "open": 9.44,
             "high": 9.4586,
             "low": 9.3597,
@@ -59964,7 +61182,7 @@ window.awakeplusData = {
             "value": 9.4419
           },
           {
-            "date": "04-07",
+            "date": "04-08",
             "open": 9.4533,
             "high": 9.4566,
             "low": 9.2817,
@@ -59972,7 +61190,7 @@ window.awakeplusData = {
             "value": 9.4446
           },
           {
-            "date": "04-08",
+            "date": "04-09",
             "open": 9.3292,
             "high": 9.3439,
             "low": 9.2631,
@@ -59980,7 +61198,7 @@ window.awakeplusData = {
             "value": 9.3133
           },
           {
-            "date": "04-09",
+            "date": "04-10",
             "open": 9.2604,
             "high": 9.33,
             "low": 9.2599,
@@ -59988,7 +61206,7 @@ window.awakeplusData = {
             "value": 9.2593
           },
           {
-            "date": "04-12",
+            "date": "04-13",
             "open": 9.2819,
             "high": 9.3652,
             "low": 9.2783,
@@ -59996,7 +61214,7 @@ window.awakeplusData = {
             "value": 9.2813
           },
           {
-            "date": "04-13",
+            "date": "04-14",
             "open": 9.2832,
             "high": 9.3253,
             "low": 9.2437,
@@ -60004,7 +61222,7 @@ window.awakeplusData = {
             "value": 9.2759
           },
           {
-            "date": "04-14",
+            "date": "04-15",
             "open": 9.2648,
             "high": 9.3092,
             "low": 9.2447,
@@ -60012,7 +61230,7 @@ window.awakeplusData = {
             "value": 9.2532
           },
           {
-            "date": "04-15",
+            "date": "04-16",
             "open": 9.2695,
             "high": 9.2957,
             "low": 9.2545,
@@ -60020,7 +61238,7 @@ window.awakeplusData = {
             "value": 9.2813
           },
           {
-            "date": "04-16",
+            "date": "04-17",
             "open": 9.302,
             "high": 9.319,
             "low": 9.2199,
@@ -60028,7 +61246,7 @@ window.awakeplusData = {
             "value": 9.2833
           },
           {
-            "date": "04-19",
+            "date": "04-20",
             "open": 9.2049,
             "high": 9.3004,
             "low": 9.2049,
@@ -60036,7 +61254,7 @@ window.awakeplusData = {
             "value": 9.2052
           },
           {
-            "date": "04-20",
+            "date": "04-21",
             "open": 9.2493,
             "high": 9.2809,
             "low": 9.2172,
@@ -60044,7 +61262,7 @@ window.awakeplusData = {
             "value": 9.249
           },
           {
-            "date": "04-21",
+            "date": "04-22",
             "open": 9.2762,
             "high": 9.2988,
             "low": 9.2535,
@@ -60052,7 +61270,7 @@ window.awakeplusData = {
             "value": 9.3228
           },
           {
-            "date": "04-22",
+            "date": "04-23",
             "open": 9.2595,
             "high": 9.3054,
             "low": 9.2544,
@@ -60060,7 +61278,7 @@ window.awakeplusData = {
             "value": 9.2669
           },
           {
-            "date": "04-23",
+            "date": "04-24",
             "open": 9.2733,
             "high": 9.3033,
             "low": 9.2535,
@@ -60068,7 +61286,7 @@ window.awakeplusData = {
             "value": 9.2629
           },
           {
-            "date": "04-26",
+            "date": "04-27",
             "open": 9.2408,
             "high": 9.2572,
             "low": 9.2187,
@@ -60076,7 +61294,7 @@ window.awakeplusData = {
             "value": 9.2407
           },
           {
-            "date": "04-27",
+            "date": "04-28",
             "open": 9.2431,
             "high": 9.2663,
             "low": 9.2206,
@@ -60084,7 +61302,7 @@ window.awakeplusData = {
             "value": 9.2428
           },
           {
-            "date": "04-28",
+            "date": "04-29",
             "open": 9.2276,
             "high": 9.2856,
             "low": 9.2183,
@@ -60092,7 +61310,7 @@ window.awakeplusData = {
             "value": 9.2258
           },
           {
-            "date": "04-29",
+            "date": "04-30",
             "open": 9.285,
             "high": 9.4651,
             "low": 9.2204,
@@ -60100,7 +61318,7 @@ window.awakeplusData = {
             "value": 9.285
           },
           {
-            "date": "04-30",
+            "date": "05-01",
             "open": 9.3885,
             "high": 9.4627,
             "low": 9.3585,
@@ -60108,7 +61326,7 @@ window.awakeplusData = {
             "value": 9.3893
           },
           {
-            "date": "05-03",
+            "date": "05-04",
             "open": 9.3806,
             "high": 9.4248,
             "low": 9.3332,
@@ -60116,7 +61334,7 @@ window.awakeplusData = {
             "value": 9.3827
           },
           {
-            "date": "05-04",
+            "date": "05-05",
             "open": 9.3889,
             "high": 9.3981,
             "low": 9.2929,
@@ -60124,7 +61342,7 @@ window.awakeplusData = {
             "value": 9.3898
           },
           {
-            "date": "05-05",
+            "date": "05-06",
             "open": 9.347,
             "high": 9.3783,
             "low": 9.2238,
@@ -60132,7 +61350,7 @@ window.awakeplusData = {
             "value": 9.3463
           },
           {
-            "date": "05-06",
+            "date": "05-07",
             "open": 9.2287,
             "high": 9.3001,
             "low": 9.2287,
@@ -60140,7 +61358,7 @@ window.awakeplusData = {
             "value": 9.2299
           },
           {
-            "date": "05-07",
+            "date": "05-08",
             "open": 9.2753,
             "high": 9.3817,
             "low": 9.2753,
@@ -60148,7 +61366,7 @@ window.awakeplusData = {
             "value": 9.2756
           },
           {
-            "date": "05-10",
+            "date": "05-11",
             "open": 9.3157,
             "high": 9.3981,
             "low": 9.3157,
@@ -60156,7 +61374,7 @@ window.awakeplusData = {
             "value": 9.3102
           },
           {
-            "date": "05-11",
+            "date": "05-12",
             "open": 9.3737,
             "high": 9.4712,
             "low": 9.3737,
@@ -60164,7 +61382,7 @@ window.awakeplusData = {
             "value": 9.3711
           },
           {
-            "date": "05-12",
+            "date": "05-13",
             "open": 9.4707,
             "high": 9.5099,
             "low": 9.4201,
@@ -60172,7 +61390,7 @@ window.awakeplusData = {
             "value": 9.4708
           },
           {
-            "date": "05-13",
+            "date": "05-14",
             "open": 9.4385,
             "high": 9.4635,
             "low": 9.421,
@@ -60180,7 +61398,7 @@ window.awakeplusData = {
             "value": 9.4372
           },
           {
-            "date": "05-14",
+            "date": "05-15",
             "open": 9.4289,
             "high": 9.4979,
             "low": 9.4249,
@@ -60188,7 +61406,7 @@ window.awakeplusData = {
             "value": 9.4318
           },
           {
-            "date": "05-17",
+            "date": "05-18",
             "open": 9.4354,
             "high": 9.4817,
             "low": 9.3955,
@@ -60196,7 +61414,7 @@ window.awakeplusData = {
             "value": 9.4263
           },
           {
-            "date": "05-18",
+            "date": "05-19",
             "open": 9.395,
             "high": 9.5022,
             "low": 9.395,
@@ -60204,7 +61422,7 @@ window.awakeplusData = {
             "value": 9.3903
           },
           {
-            "date": "05-19",
+            "date": "05-20",
             "open": 9.4887,
             "high": 9.5126,
             "low": 9.4031,
@@ -60212,7 +61430,7 @@ window.awakeplusData = {
             "value": 9.4805
           },
           {
-            "date": "05-20",
+            "date": "05-21",
             "open": 9.4346,
             "high": 9.4859,
             "low": 9.4271,
@@ -60220,7 +61438,7 @@ window.awakeplusData = {
             "value": 9.4407
           },
           {
-            "date": "05-21",
+            "date": "05-22",
             "open": 9.4601,
             "high": 9.5486,
             "low": 9.4601,
@@ -60228,7 +61446,7 @@ window.awakeplusData = {
             "value": 9.4555
           },
           {
-            "date": "05-24",
+            "date": "05-25",
             "open": 9.5173,
             "high": 9.536,
             "low": 9.4785,
@@ -60236,7 +61454,7 @@ window.awakeplusData = {
             "value": 9.5172
           },
           {
-            "date": "05-25",
+            "date": "05-26",
             "open": 9.5245,
             "high": 9.5304,
             "low": 9.4245,
@@ -60244,7 +61462,7 @@ window.awakeplusData = {
             "value": 9.5294
           },
           {
-            "date": "05-26",
+            "date": "05-27",
             "open": 9.4567,
             "high": 9.46,
             "low": 9.3676,
@@ -60252,7 +61470,7 @@ window.awakeplusData = {
             "value": 9.4574
           },
           {
-            "date": "05-27",
+            "date": "05-28",
             "open": 9.4343,
             "high": 9.4662,
             "low": 9.3739,
@@ -60260,7 +61478,7 @@ window.awakeplusData = {
             "value": 9.4147
           },
           {
-            "date": "05-28",
+            "date": "05-29",
             "open": 9.3896,
             "high": 9.4803,
             "low": 9.3896,
@@ -60268,7 +61486,7 @@ window.awakeplusData = {
             "value": 9.3831
           },
           {
-            "date": "05-31",
+            "date": "06-01",
             "open": 9.4545,
             "high": 9.519,
             "low": 9.4164,
@@ -60276,7 +61494,7 @@ window.awakeplusData = {
             "value": 9.4554
           },
           {
-            "date": "06-01",
+            "date": "06-02",
             "open": 9.4736,
             "high": 9.5163,
             "low": 9.4555,
@@ -60284,7 +61502,7 @@ window.awakeplusData = {
             "value": 9.4658
           },
           {
-            "date": "06-02",
+            "date": "06-03",
             "open": 9.4851,
             "high": 9.5998,
             "low": 9.4712,
@@ -60292,7 +61510,7 @@ window.awakeplusData = {
             "value": 9.4805
           },
           {
-            "date": "06-03",
+            "date": "06-04",
             "open": 9.57,
             "high": 9.6321,
             "low": 9.5195,
@@ -60300,7 +61518,7 @@ window.awakeplusData = {
             "value": 9.5656
           },
           {
-            "date": "06-04",
+            "date": "06-05",
             "open": 9.5884,
             "high": 9.7146,
             "low": 9.5766,
@@ -60308,7 +61526,7 @@ window.awakeplusData = {
             "value": 9.5799
           },
           {
-            "date": "06-07",
+            "date": "06-08",
             "open": 9.7027,
             "high": 9.7027,
             "low": 9.5277,
@@ -60316,7 +61534,7 @@ window.awakeplusData = {
             "value": 9.6932
           },
           {
-            "date": "06-08",
+            "date": "06-09",
             "open": 9.5506,
             "high": 9.5727,
             "low": 9.4209,
@@ -60324,7 +61542,7 @@ window.awakeplusData = {
             "value": 9.5426
           },
           {
-            "date": "06-09",
+            "date": "06-10",
             "open": 9.5115,
             "high": 9.5293,
             "low": 9.4467,
@@ -60332,7 +61550,7 @@ window.awakeplusData = {
             "value": 9.513
           },
           {
-            "date": "06-10",
+            "date": "06-11",
             "open": 9.4956,
             "high": 9.5503,
             "low": 9.4918,
@@ -60340,7 +61558,7 @@ window.awakeplusData = {
             "value": 9.4998
           },
           {
-            "date": "06-11",
+            "date": "06-12",
             "open": 9.4764,
             "high": 9.5012,
             "low": 9.4561,
@@ -60348,7 +61566,7 @@ window.awakeplusData = {
             "value": 9.4786
           },
           {
-            "date": "06-14",
+            "date": "06-15",
             "open": 9.4382,
             "high": 9.464,
             "low": 9.4023,
@@ -60356,7 +61574,7 @@ window.awakeplusData = {
             "value": 9.4368
           },
           {
-            "date": "06-15",
+            "date": "06-16",
             "open": 9.4279,
             "high": 9.4663,
             "low": 9.3857,
@@ -60364,7 +61582,7 @@ window.awakeplusData = {
             "value": 9.43
           },
           {
-            "date": "06-16",
+            "date": "06-17",
             "open": 9.4284,
             "high": 9.4664,
             "low": 9.4067,
@@ -60372,7 +61590,7 @@ window.awakeplusData = {
             "value": 9.4184
           },
           {
-            "date": "06-17",
+            "date": "06-18",
             "open": 9.4985,
             "high": 9.5705,
             "low": 9.4606,
@@ -60380,7 +61598,7 @@ window.awakeplusData = {
             "value": 9.4999
           },
           {
-            "date": "06-18",
+            "date": "06-19",
             "open": 9.5259,
             "high": 9.5623,
             "low": 9.4562,
@@ -60388,7 +61606,7 @@ window.awakeplusData = {
             "value": 9.5314
           },
           {
-            "date": "06-21",
+            "date": "06-22",
             "open": 9.4784,
             "high": 9.5329,
             "low": 9.471,
@@ -60396,7 +61614,7 @@ window.awakeplusData = {
             "value": 9.4854
           },
           {
-            "date": "06-22",
+            "date": "06-23",
             "open": 9.5324,
             "high": 9.5407,
             "low": 9.4819,
@@ -60404,7 +61622,7 @@ window.awakeplusData = {
             "value": 9.5248
           },
           {
-            "date": "06-23",
+            "date": "06-24",
             "open": 9.4918,
             "high": 9.5732,
             "low": 9.4879,
@@ -60412,7 +61630,7 @@ window.awakeplusData = {
             "value": 9.5005
           },
           {
-            "date": "06-24",
+            "date": "06-25",
             "open": 9.5434,
             "high": 9.5778,
             "low": 9.5077,
@@ -60420,7 +61638,7 @@ window.awakeplusData = {
             "value": 9.5377
           },
           {
-            "date": "06-25",
+            "date": "06-26",
             "open": 9.5525,
             "high": 9.587,
             "low": 9.4718,
@@ -60428,7 +61646,7 @@ window.awakeplusData = {
             "value": 9.5569
           },
           {
-            "date": "06-28",
+            "date": "06-29",
             "open": 9.4926,
             "high": 9.5529,
             "low": 9.4895,
@@ -60436,7 +61654,7 @@ window.awakeplusData = {
             "value": 9.4853
           },
           {
-            "date": "06-29",
+            "date": "06-30",
             "open": 9.5267,
             "high": 9.5831,
             "low": 9.5172,
@@ -60444,7 +61662,7 @@ window.awakeplusData = {
             "value": 9.5205
           },
           {
-            "date": "06-30",
+            "date": "07-01",
             "open": 9.5424,
             "high": 9.5861,
             "low": 9.5233,
@@ -60452,7 +61670,7 @@ window.awakeplusData = {
             "value": 9.5215
           },
           {
-            "date": "07-01",
+            "date": "07-02",
             "open": 9.5452,
             "high": 9.6113,
             "low": 9.5362,
@@ -60460,7 +61678,7 @@ window.awakeplusData = {
             "value": 9.5536
           },
           {
-            "date": "07-02",
+            "date": "07-03",
             "open": 9.5441,
             "high": 9.593,
             "low": 9.4842,
@@ -60468,7 +61686,7 @@ window.awakeplusData = {
             "value": 9.5616
           },
           {
-            "date": "07-05",
+            "date": "07-06",
             "open": 9.4831,
             "high": 9.5092,
             "low": 9.4224,
@@ -60476,7 +61694,7 @@ window.awakeplusData = {
             "value": 9.4778
           },
           {
-            "date": "07-06",
+            "date": "07-07",
             "open": 9.4218,
             "high": 9.4448,
             "low": 9.3327,
@@ -60484,7 +61702,7 @@ window.awakeplusData = {
             "value": 9.4284
           },
           {
-            "date": "07-07",
+            "date": "07-08",
             "open": 9.3679,
             "high": 9.3701,
             "low": 9.2383,
@@ -60492,7 +61710,7 @@ window.awakeplusData = {
             "value": 9.3623
           },
           {
-            "date": "07-08",
+            "date": "07-09",
             "open": 9.2547,
             "high": 9.7726,
             "low": 9.2181,
@@ -60500,7 +61718,7 @@ window.awakeplusData = {
             "value": 9.2495
           },
           {
-            "date": "07-09",
+            "date": "07-10",
             "open": 9.2843,
             "high": 9.358,
             "low": 9.2725,
@@ -60508,7 +61726,7 @@ window.awakeplusData = {
             "value": 9.2749
           },
           {
-            "date": "07-12",
+            "date": "07-13",
             "open": 9.2548,
             "high": 9.3076,
             "low": 9.1844,
@@ -60516,7 +61734,7 @@ window.awakeplusData = {
             "value": 9.2572
           },
           {
-            "date": "07-13",
+            "date": "07-14",
             "open": 9.2196,
             "high": 9.229,
             "low": 9.1586,
@@ -60524,7 +61742,7 @@ window.awakeplusData = {
             "value": 9.2203
           },
           {
-            "date": "07-14",
+            "date": "07-15",
             "open": 9.1736,
             "high": 9.2052,
             "low": 9.1507,
@@ -60532,7 +61750,7 @@ window.awakeplusData = {
             "value": 9.1756
           },
           {
-            "date": "07-15",
+            "date": "07-16",
             "open": 9.1676,
             "high": 9.1826,
             "low": 9.0959,
@@ -60540,7 +61758,7 @@ window.awakeplusData = {
             "value": 9.1721
           },
           {
-            "date": "07-16",
+            "date": "07-17",
             "open": 9.1037,
             "high": 9.179,
             "low": 9.0458,
@@ -60548,7 +61766,7 @@ window.awakeplusData = {
             "value": 9.1064
           },
           {
-            "date": "07-19",
+            "date": "07-20",
             "open": 9.1534,
             "high": 9.1643,
             "low": 9.085,
@@ -60556,7 +61774,7 @@ window.awakeplusData = {
             "value": 9.1519
           },
           {
-            "date": "07-20",
+            "date": "07-21",
             "open": 9.0756,
             "high": 9.1054,
             "low": 9.0518,
@@ -60564,7 +61782,7 @@ window.awakeplusData = {
             "value": 9.0775
           },
           {
-            "date": "07-21",
+            "date": "07-22",
             "open": 9.0693,
             "high": 9.0958,
             "low": 9.0424,
@@ -60572,7 +61790,7 @@ window.awakeplusData = {
             "value": 9.0675
           },
           {
-            "date": "07-22",
+            "date": "07-23",
             "open": 9.0485,
             "high": 9.0549,
             "low": 8.9801,
@@ -60580,7 +61798,7 @@ window.awakeplusData = {
             "value": 9.0475
           },
           {
-            "date": "07-23",
+            "date": "07-24",
             "open": 8.9966,
             "high": 8.9991,
             "low": 8.9104,
@@ -60588,7 +61806,7 @@ window.awakeplusData = {
             "value": 8.9971
           },
           {
-            "date": "07-26",
+            "date": "07-27",
             "open": 8.9125,
             "high": 9.0003,
             "low": 8.909,
@@ -60596,7 +61814,7 @@ window.awakeplusData = {
             "value": 8.9109
           },
           {
-            "date": "07-27",
+            "date": "07-28",
             "open": 8.947,
             "high": 8.9791,
             "low": 8.8728,
@@ -60604,7 +61822,7 @@ window.awakeplusData = {
             "value": 8.9416
           },
           {
-            "date": "07-28",
+            "date": "07-29",
             "open": 8.8699,
             "high": 8.8882,
             "low": 8.8189,
@@ -60612,7 +61830,7 @@ window.awakeplusData = {
             "value": 8.8679
           },
           {
-            "date": "07-29",
+            "date": "07-30",
             "open": 8.8302,
             "high": 9.0074,
             "low": 8.7691,
@@ -60620,7 +61838,7 @@ window.awakeplusData = {
             "value": 8.8313
           },
           {
-            "date": "07-30",
+            "date": "07-31",
             "open": 8.8908,
             "high": 9.0476,
             "low": 8.8884,
@@ -60628,7 +61846,7 @@ window.awakeplusData = {
             "value": 8.8678
           },
           {
-            "date": "08-02",
+            "date": "08-03",
             "open": 9.1055,
             "high": 9.2072,
             "low": 9.0704,
@@ -60636,7 +61854,7 @@ window.awakeplusData = {
             "value": 9.1086
           },
           {
-            "date": "08-03",
+            "date": "08-04",
             "open": 9.0679,
             "high": 9.1011,
             "low": 9.0129,
@@ -60644,7 +61862,7 @@ window.awakeplusData = {
             "value": 9.0669
           },
           {
-            "date": "08-04",
+            "date": "08-05",
             "open": 9.0593,
             "high": 9.0657,
             "low": 9.0104,
@@ -60652,7 +61870,7 @@ window.awakeplusData = {
             "value": 9.0569
           },
           {
-            "date": "08-05",
+            "date": "08-06",
             "open": 9.0107,
             "high": 9.0525,
             "low": 8.9705,
@@ -60660,7 +61878,7 @@ window.awakeplusData = {
             "value": 9.0155
           },
           {
-            "date": "08-06",
+            "date": "08-07",
             "open": 8.9817,
             "high": 8.9893,
             "low": 8.919,
@@ -60668,7 +61886,7 @@ window.awakeplusData = {
             "value": 8.979
           },
           {
-            "date": "08-09",
+            "date": "08-10",
             "open": 8.9097,
             "high": 8.9581,
             "low": 8.9094,
@@ -60676,7 +61894,7 @@ window.awakeplusData = {
             "value": 8.9119
           },
           {
-            "date": "08-10",
+            "date": "08-11",
             "open": 8.9104,
             "high": 8.9118,
             "low": 8.8482,
@@ -60684,7 +61902,7 @@ window.awakeplusData = {
             "value": 8.9049
           },
           {
-            "date": "08-11",
+            "date": "08-12",
             "open": 8.8661,
             "high": 8.9148,
             "low": 8.8543,
@@ -60692,7 +61910,7 @@ window.awakeplusData = {
             "value": 8.8664
           },
           {
-            "date": "08-12",
+            "date": "08-13",
             "open": 8.8854,
             "high": 8.9443,
             "low": 8.851,
@@ -60700,7 +61918,7 @@ window.awakeplusData = {
             "value": 8.8888
           },
           {
-            "date": "08-13",
+            "date": "08-14",
             "open": 8.8873,
             "high": 8.9091,
             "low": 8.8531,
@@ -60708,7 +61926,7 @@ window.awakeplusData = {
             "value": 8.8868
           },
           {
-            "date": "08-16",
+            "date": "08-17",
             "open": 8.891,
             "high": 8.902,
             "low": 8.8517,
@@ -60716,7 +61934,7 @@ window.awakeplusData = {
             "value": 8.8891
           },
           {
-            "date": "08-17",
+            "date": "08-18",
             "open": 8.8763,
             "high": 8.8826,
             "low": 8.8124,
@@ -60724,7 +61942,7 @@ window.awakeplusData = {
             "value": 8.8791
           },
           {
-            "date": "08-18",
+            "date": "08-19",
             "open": 8.8585,
             "high": 8.8585,
             "low": 8.7202,
@@ -60732,7 +61950,7 @@ window.awakeplusData = {
             "value": 8.8589
           },
           {
-            "date": "08-19",
+            "date": "08-20",
             "open": 8.7789,
             "high": 8.8086,
             "low": 8.7442,
@@ -60740,7 +61958,7 @@ window.awakeplusData = {
             "value": 8.7782
           },
           {
-            "date": "08-20",
+            "date": "08-21",
             "open": 8.744,
             "high": 8.744,
             "low": 8.6784,
@@ -60748,7 +61966,7 @@ window.awakeplusData = {
             "value": 8.7546
           },
           {
-            "date": "08-23",
+            "date": "08-24",
             "open": 8.7155,
             "high": 8.7155,
             "low": 8.6615,
@@ -60756,7 +61974,7 @@ window.awakeplusData = {
             "value": 8.7149
           },
           {
-            "date": "08-24",
+            "date": "08-25",
             "open": 8.6759,
             "high": 8.7021,
             "low": 8.6634,
@@ -60764,7 +61982,7 @@ window.awakeplusData = {
             "value": 8.6766
           },
           {
-            "date": "08-25",
+            "date": "08-26",
             "open": 8.6774,
             "high": 8.7289,
             "low": 8.6756,
@@ -60772,7 +61990,7 @@ window.awakeplusData = {
             "value": 8.6717
           },
           {
-            "date": "08-26",
+            "date": "08-27",
             "open": 8.6883,
             "high": 8.6993,
             "low": 8.6409,
@@ -60780,7 +61998,7 @@ window.awakeplusData = {
             "value": 8.6876
           },
           {
-            "date": "08-27",
+            "date": "08-28",
             "open": 8.6674,
             "high": 8.6696,
             "low": 8.5824,
@@ -60788,7 +62006,7 @@ window.awakeplusData = {
             "value": 8.6649
           },
           {
-            "date": "08-30",
+            "date": "08-31",
             "open": 8.6,
             "high": 8.6196,
             "low": 8.5496,
@@ -60796,7 +62014,7 @@ window.awakeplusData = {
             "value": 8.6006
           },
           {
-            "date": "08-31",
+            "date": "09-01",
             "open": 8.5543,
             "high": 8.5917,
             "low": 8.5393,
@@ -60804,7 +62022,7 @@ window.awakeplusData = {
             "value": 8.5545
           },
           {
-            "date": "09-01",
+            "date": "09-02",
             "open": 8.5656,
             "high": 8.5742,
             "low": 8.5223,
@@ -60812,7 +62030,7 @@ window.awakeplusData = {
             "value": 8.5651
           },
           {
-            "date": "09-02",
+            "date": "09-03",
             "open": 8.5488,
             "high": 8.7304,
             "low": 8.5483,
@@ -60820,7 +62038,7 @@ window.awakeplusData = {
             "value": 8.547
           },
           {
-            "date": "09-03",
+            "date": "09-04",
             "open": 8.7086,
             "high": 8.7247,
             "low": 8.6126,
@@ -60828,7 +62046,7 @@ window.awakeplusData = {
             "value": 8.7078
           },
           {
-            "date": "09-06",
+            "date": "09-07",
             "open": 8.6105,
             "high": 8.7298,
             "low": 8.5618,
@@ -60836,7 +62054,7 @@ window.awakeplusData = {
             "value": 8.612
           },
           {
-            "date": "09-07",
+            "date": "09-08",
             "open": 8.7346,
             "high": 8.7554,
             "low": 8.6875,
@@ -60844,7 +62062,7 @@ window.awakeplusData = {
             "value": 8.7324
           },
           {
-            "date": "09-08",
+            "date": "09-09",
             "open": 8.725,
             "high": 8.7397,
             "low": 8.6894,
@@ -60852,7 +62070,7 @@ window.awakeplusData = {
             "value": 8.7259
           },
           {
-            "date": "09-09",
+            "date": "09-10",
             "open": 8.7229,
             "high": 8.7462,
             "low": 8.6931,
@@ -60860,7 +62078,7 @@ window.awakeplusData = {
             "value": 8.7178
           },
           {
-            "date": "09-10",
+            "date": "09-11",
             "open": 8.7279,
             "high": 8.743,
             "low": 8.6944,
@@ -60868,7 +62086,7 @@ window.awakeplusData = {
             "value": 8.7273
           },
           {
-            "date": "09-13",
+            "date": "09-14",
             "open": 8.7631,
             "high": 8.7726,
             "low": 8.6829,
@@ -60876,7 +62094,7 @@ window.awakeplusData = {
             "value": 8.7623
           },
           {
-            "date": "09-14",
+            "date": "09-15",
             "open": 8.7164,
             "high": 8.7969,
             "low": 8.7054,
@@ -60884,7 +62102,7 @@ window.awakeplusData = {
             "value": 8.7128
           },
           {
-            "date": "09-15",
+            "date": "09-16",
             "open": 8.7811,
             "high": 8.8314,
             "low": 8.7645,
@@ -60892,7 +62110,7 @@ window.awakeplusData = {
             "value": 8.7799
           },
           {
-            "date": "09-16",
+            "date": "09-17",
             "open": 8.8274,
             "high": 8.9054,
             "low": 8.8037,
@@ -60900,7 +62118,7 @@ window.awakeplusData = {
             "value": 8.8229
           },
           {
-            "date": "09-17",
+            "date": "09-18",
             "open": 8.8375,
             "high": 8.8701,
             "low": 8.7607,
@@ -60908,7 +62126,7 @@ window.awakeplusData = {
             "value": 8.8353
           },
           {
-            "date": "09-20",
+            "date": "09-21",
             "open": 8.8203,
             "high": 8.8452,
             "low": 8.7104,
@@ -60916,7 +62134,7 @@ window.awakeplusData = {
             "value": 8.818
           },
           {
-            "date": "09-21",
+            "date": "09-22",
             "open": 8.7298,
             "high": 8.732,
             "low": 8.5905,
@@ -60924,7 +62142,7 @@ window.awakeplusData = {
             "value": 8.7272
           },
           {
-            "date": "09-22",
+            "date": "09-23",
             "open": 8.5794,
             "high": 8.6612,
             "low": 8.5451,
@@ -60932,7 +62150,7 @@ window.awakeplusData = {
             "value": 8.575
           },
           {
-            "date": "09-23",
+            "date": "09-24",
             "open": 8.6209,
             "high": 8.7059,
             "low": 8.5992,
@@ -60940,7 +62158,7 @@ window.awakeplusData = {
             "value": 8.6158
           },
           {
-            "date": "09-24",
+            "date": "09-25",
             "open": 8.6011,
             "high": 8.6381,
             "low": 8.5585,
@@ -60948,7 +62166,7 @@ window.awakeplusData = {
             "value": 8.6159
           },
           {
-            "date": "09-27",
+            "date": "09-28",
             "open": 8.6049,
             "high": 8.6784,
             "low": 8.5924,
@@ -60956,7 +62174,7 @@ window.awakeplusData = {
             "value": 8.6023
           },
           {
-            "date": "09-28",
+            "date": "09-29",
             "open": 8.64,
             "high": 8.6512,
             "low": 8.5931,
@@ -60964,7 +62182,7 @@ window.awakeplusData = {
             "value": 8.6346
           },
           {
-            "date": "09-29",
+            "date": "09-30",
             "open": 8.5821,
             "high": 8.6753,
             "low": 8.5821,
@@ -60972,7 +62190,7 @@ window.awakeplusData = {
             "value": 8.5831
           },
           {
-            "date": "09-30",
+            "date": "10-01",
             "open": 8.6031,
             "high": 8.6676,
             "low": 8.5677,
@@ -60980,7 +62198,7 @@ window.awakeplusData = {
             "value": 8.611
           },
           {
-            "date": "10-01",
+            "date": "10-02",
             "open": 8.6172,
             "high": 8.6443,
             "low": 8.5165,
@@ -60988,7 +62206,7 @@ window.awakeplusData = {
             "value": 8.6146
           },
           {
-            "date": "10-04",
+            "date": "10-05",
             "open": 8.5115,
             "high": 8.5417,
             "low": 8.4699,
@@ -60996,7 +62214,7 @@ window.awakeplusData = {
             "value": 8.5114
           },
           {
-            "date": "10-05",
+            "date": "10-06",
             "open": 8.508,
             "high": 8.5221,
             "low": 8.446,
@@ -61004,7 +62222,7 @@ window.awakeplusData = {
             "value": 8.5077
           },
           {
-            "date": "10-06",
+            "date": "10-07",
             "open": 8.4635,
             "high": 8.4719,
             "low": 8.4321,
@@ -61012,7 +62230,7 @@ window.awakeplusData = {
             "value": 8.4632
           },
           {
-            "date": "10-07",
+            "date": "10-08",
             "open": 8.4741,
             "high": 8.5032,
             "low": 8.4389,
@@ -61020,7 +62238,7 @@ window.awakeplusData = {
             "value": 8.4774
           },
           {
-            "date": "10-08",
+            "date": "10-09",
             "open": 8.4979,
             "high": 8.516,
             "low": 8.4547,
@@ -61028,7 +62246,7 @@ window.awakeplusData = {
             "value": 8.4954
           },
           {
-            "date": "10-11",
+            "date": "10-12",
             "open": 8.4759,
             "high": 8.4759,
             "low": 8.3857,
@@ -61036,7 +62254,7 @@ window.awakeplusData = {
             "value": 8.4753
           },
           {
-            "date": "10-12",
+            "date": "10-13",
             "open": 8.4191,
             "high": 8.5008,
             "low": 8.4137,
@@ -61044,7 +62262,7 @@ window.awakeplusData = {
             "value": 8.4141
           },
           {
-            "date": "10-13",
+            "date": "10-14",
             "open": 8.4613,
             "high": 8.4672,
             "low": 8.4135,
@@ -61052,7 +62270,7 @@ window.awakeplusData = {
             "value": 8.4653
           },
           {
-            "date": "10-14",
+            "date": "10-15",
             "open": 8.4778,
             "high": 8.5805,
             "low": 8.4739,
@@ -61060,7 +62278,7 @@ window.awakeplusData = {
             "value": 8.4805
           },
           {
-            "date": "10-15",
+            "date": "10-16",
             "open": 8.4776,
             "high": 8.5219,
             "low": 8.4069,
@@ -61068,7 +62286,7 @@ window.awakeplusData = {
             "value": 8.4774
           },
           {
-            "date": "10-18",
+            "date": "10-19",
             "open": 8.4497,
             "high": 8.4718,
             "low": 8.3839,
@@ -61076,7 +62294,7 @@ window.awakeplusData = {
             "value": 8.4498
           },
           {
-            "date": "10-19",
+            "date": "10-20",
             "open": 8.3924,
             "high": 8.4055,
             "low": 8.3555,
@@ -61084,7 +62302,7 @@ window.awakeplusData = {
             "value": 8.3908
           },
           {
-            "date": "10-20",
+            "date": "10-21",
             "open": 8.3647,
             "high": 8.4062,
             "low": 8.3509,
@@ -61092,7 +62310,7 @@ window.awakeplusData = {
             "value": 8.3597
           },
           {
-            "date": "10-21",
+            "date": "10-22",
             "open": 8.3889,
             "high": 8.4469,
             "low": 8.3723,
@@ -61100,7 +62318,7 @@ window.awakeplusData = {
             "value": 8.3822
           },
           {
-            "date": "10-22",
+            "date": "10-23",
             "open": 8.4693,
             "high": 8.489,
             "low": 8.4173,
@@ -61382,10 +62600,10 @@ window.awakeplusData = {
           {
             "date": "12-11",
             "open": 8.198,
-            "high": 8.228,
-            "low": 8.192,
-            "close": 8.215,
-            "value": 8.215
+            "high": 8.24,
+            "low": 8.183,
+            "close": 8.197,
+            "value": 8.197
           }
         ]
       },
@@ -61394,18 +62612,18 @@ window.awakeplusData = {
         "name": "CNY/KRW",
         "symbol": "CNYKRW=X",
         "kind": "fx",
-        "value": 199.264,
+        "value": 198.303,
         "change": 0.0,
         "change_pct": 0.0,
-        "asof": "2026-12-10 22:53",
+        "asof": "2026-12-11 22:03",
         "history": [
           {
-            "date": "12-10",
-            "open": 197.532,
-            "high": 199.45,
-            "low": 197.07,
-            "close": 199.264,
-            "value": 199.264
+            "date": "12-11",
+            "open": 199.555,
+            "high": 199.904,
+            "low": 198.018,
+            "close": 198.303,
+            "value": 198.303
           }
         ]
       }
@@ -61417,9 +62635,9 @@ window.awakeplusData = {
     "range_end": "",
     "todaytop15_date": "2026-12-11",
     "todaytop15_count": 1515,
-    "newhigh_date": "2026-12-10",
-    "newhigh_count": 1129,
-    "newhigh_raw_count": 2258,
-    "post_count": 238
+    "newhigh_date": "2026-12-11",
+    "newhigh_count": 1131,
+    "newhigh_raw_count": 2262,
+    "post_count": 240
   }
 };

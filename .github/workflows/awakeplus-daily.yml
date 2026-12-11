@@ -1,10 +1,16 @@
 name: AWAKEPLUS Daily Update
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - scripts/awakeplus_collect.py
+      - tests/test_awakeplus_collect.py
+      - .github/workflows/awakeplus-daily.yml
   workflow_dispatch:
   schedule:
-    # 16:20 KST on Korean market weekdays.
-    - cron: "20 7 * * 1-5"
+    # 17:20, 20:20 and 23:20 KST: revisit delayed or revised posts.
+    - cron: "20 8,11,14 * * 1-5"
 
 permissions:
   contents: write
@@ -32,9 +38,13 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Test collector
+        run: python -m unittest discover -s tests -p 'test_awakeplus*.py'
+
       - name: Collect AWAKEPLUS data
         env:
           AWAKEPLUS_COOKIE: ${{ secrets.AWAKEPLUS_COOKIE }}
+          TZ: Asia/Seoul
         run: |
           python scripts/awakeplus_collect.py --root . --latest-count 3 --board-pages 3
 

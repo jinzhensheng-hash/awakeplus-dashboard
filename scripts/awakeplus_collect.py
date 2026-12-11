@@ -104,7 +104,7 @@ def fetch(url: str, timeout: int = 25) -> str:
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AWAKEPLUS-Dashboard/1.0",
         "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
     }
-    cookie = os.environ.get("AWAKEPLUS_COOKIE", "").strip()
+    cookie = os.environ.get("AWAKEPLUS_COOKIE", "").strip() if urllib.parse.urlparse(url).hostname == "www.awakeplus.co.kr" else ""
     if cookie:
         headers["Cookie"] = cookie
     request = urllib.request.Request(
@@ -162,7 +162,7 @@ def append_unique_csv(
     for row in rows:
         merged[tuple(row.get(field, "") for field in key_fields)] = row
 
-    fieldnames = list(rows[0].keys())
+    fieldnames = list(dict.fromkeys(field for row in merged.values() for field in row))
     with path.open("w", encoding="utf-8-sig", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=fieldnames)
         writer.writeheader()
@@ -443,7 +443,11 @@ def parse_newhigh_detail(content: str, source: str, url: str, collected_at: str)
             if line.startswith("\u2757"):
                 row["newhigh_type"] = row["newhigh_type"] or line.replace("\u2757\ufe0f", "").replace("\u2757", "").strip()
             elif line.startswith("\uac70\ub798\ub300\uae08"):
-                row["trading_value"] = line.split(":", 1)[-1].strip()
+                detail_value = line.split(":", 1)[-1].strip()
+                if row["trading_value"] and row["trading_value"] != detail_value:
+                    row["data_warning"] = f"거래대금 원문 불일치: 요약 {row['trading_value']}, 상세 {detail_value}"
+                else:
+                    row["trading_value"] = detail_value
             elif line.startswith("\uc2dc\uac00\ucd1d\uc561"):
                 row["market_cap"] = line.split(":", 1)[-1].strip()
             elif "\ud604\uc7ac\uac00" in line:
@@ -689,6 +693,8 @@ def collect(root: Path, latest_count: int, start_date: date | None = None, end_d
             today_html = fetch(f"{SOURCES['todaytop15']}?date={target_date}")
         today_rows, today_meta = parse_top15(today_html, collected_at)
         today_date = str(today_meta["date"])
+        if not today_rows or today_date != target_date:
+            raise RuntimeError(f"Invalid TOP15 response: expected {target_date}, got {today_date}, rows={len(today_rows)}")
         if start_date or end_date:
             if not in_date_range(today_date, start_date, end_date):
                 continue
@@ -718,15 +724,20 @@ def collect(root: Path, latest_count: int, start_date: date | None = None, end_d
             if link.href not in seen_links:
                 seen_links.add(link.href)
                 deduped_links.append(link)
+        deduped_links.sort(key=lambda link: (extract_date_from_text(link.text), int(link.href.rstrip('/').rsplit('/', 1)[-1])), reverse=True)
         links = deduped_links[:latest_count] if latest_count and not (start_date or end_date) else deduped_links
+        if not links:
+            raise RuntimeError(f"{source}: no matching posts found; check board access and markup")
         for link in links:
             time.sleep(0.5)
             try:
                 detail_html = fetch(link.href)
             except urllib.error.URLError as exc:
-                print(f"WARN: failed to fetch {link.href}: {exc}", file=sys.stderr)
-                continue
+                raise RuntimeError(f"Failed to fetch published post {link.href}") from exc
             detail_rows, meta = parse_newhigh_detail(detail_html, source, link.href, collected_at)
+            expected_date = extract_date_from_text(link.text)
+            if not detail_rows or (expected_date and meta.get("date") != expected_date):
+                raise RuntimeError(f"Invalid or empty published post: {link.href}; expected {expected_date}, got {meta}")
             detail_date = meta.get("date") or board_date
             write_text(root / "awakeplus" / "raw" / source / f"{detail_date}.html", detail_html)
             append_unique_csv(
@@ -748,7 +759,8 @@ def collect(root: Path, latest_count: int, start_date: date | None = None, end_d
             )
 
     append_unique_csv(root / "awakeplus" / "data" / "posts.csv", post_rows, ["source", "url"])
-    write_dashboard_data(root, start_date, end_date)
+    # A backfill must not hide the rest of the accumulated history.
+    write_dashboard_data(root)
     print(
         json.dumps(
             {
