@@ -1,5 +1,5 @@
 window.awakeplusData = {
-  "generated_at": "2026-12-11 22:06:12",
+  "generated_at": "2026-12-11 22:07:22",
   "todaytop15": [
     {
       "date": "2026-12-11",
@@ -14,7 +14,7 @@ window.awakeplusData = {
       "special_signal": "",
       "reason": "대형 AI 모델의 경량화 성공과 효율적인 AI 추론 기술을 통한 사업 확장 기대감. / 중동 지역 법인 설립으로 글로벌 시장 진출 가속화 전망.",
       "source": "todaytop15",
-      "collected_at": "2026-12-11 22:06:09"
+      "collected_at": "2026-12-11 22:07:08"
     },
     {
       "date": "2026-12-11",
@@ -29,7 +29,7 @@ window.awakeplusData = {
       "special_signal": "",
       "reason": "휴머노이드 로봇 ‘AI 사피엔스’의 소프트웨어 전면 개방 및 글로벌 표준화를 목표로 한 오픈 생태계 구축 기대감. / 북미 시장에서의 로봇 부품 수출 증가와 관련된 수혜 전망.",
       "source": "todaytop15",
-      "collected_at": "2026-12-11 22:06:09"
+      "collected_at": "2026-12-11 22:07:08"
     },
     {
       "date": "2026-12-11",
@@ -44,7 +44,7 @@ window.awakeplusData = {
       "special_signal": "",
       "reason": "국내 유일의 시뮬레이터급 시험장비 제조 역량을 바탕으로 한 국산화 및 수입대체 기대감. / 자동차, 철도, 우주항공 등 다양한 산업 분야를 아우르는 폭넓은 포트폴리오 보유에 따른 성장 전망.",
       "source": "todaytop15",
-      "collected_at": "2026-12-11 22:06:09"
+      "collected_at": "2026-12-11 22:07:08"
     },
     {
       "date": "2026-12-11",
@@ -59,7 +59,7 @@ window.awakeplusData = {
       "special_signal": "",
       "reason": "RFHIC의 GaN 트랜지스터 매출 확대 및 방산 분야의 수주 증가에 따른 성장 기대감. / 스페이스X 및 방산 분야에서의 수혜 기대감.",
       "source": "todaytop15",
-      "collected_at": "2026-12-11 22:06:09"
+      "collected_at": "2026-12-11 22:07:08"
     },
     {
       "date": "2026-12-11",
@@ -74,7 +74,7 @@ window.awakeplusData = {
       "special_signal": "",
       "reason": "미국 인디애나에 신규 법인 설립을 통한 북미 시장 확장 기대감. / 자동차 내외장 부품 생산 전문성에 기반한 글로벌 경쟁력 강화 전망.",
       "source": "todaytop15",
-      "collected_at": "2026-12-11 22:06:09"
+      "collected_at": "2026-12-11 22:07:08"
     },
     {
       "date": "2026-12-11",
@@ -89,7 +89,7 @@ window.awakeplusData = {
       "special_signal": "52주 신고가",
       "reason": "차세대 항공기 도입 완료와 추가 도입 계획에 따른 성장 기대감. / 일본 및 중국 노선 확대에 따른 국제선 수익성 강화 전망.",
       "source": "todaytop15",
-      "collected_at": "2026-12-11 22:06:09"
+      "collected_at": "2026-12-11 22:07:08"
     },
     {
       "date": "2026-12-11",
@@ -104,7 +104,7 @@ window.awakeplusData = {
       "special_signal": "",
       "reason": "데이터 기반 로봇 자동화 플랫폼과 AI 솔루션을 통한 사업 확장 기대감 / 미국 법인 설립에 따른 글로벌 시장 진출 호재",
       "source": "todaytop15",
-      "collected_at": "2026-12-11 22:06:09"
+      "collected_at": "2026-12-11 22:07:08"
     },
     {
       "date": "2026-12-11",
@@ -119,7 +119,7 @@ window.awakeplusData = {
       "special_signal": "",
       "reason": "O2O 결제 연계와 클라우드 POS 솔루션 등 혁신 서비스 제공에 따른 시장 기대감. / 최근 자기주식매입 결정으로 인한 주주가치 제고 기대감.",
       "source": "todaytop15",
-      "collected_at": "2026-12-11 22:06:09"
+      "collected_at": "2026-12-11 22:07:08"
     },
     {
       "date": "2026-12-11",
@@ -134,7 +134,7 @@ window.awakeplusData = {
       "special_signal": "",
       "reason": "로봇·드론 AI 두뇌 공급 검토 및 피지컬 AI 강세에 따른 주가 상승 기대감. / AI·로봇주 강세 지속과 CES 기대감에 따른 시장 주목.",
       "source": "todaytop15",
-      "collected_at": "2026-12-11 22:06:09"
+      "collected_at": "2026-12-11 22:07:08"
     },
     {
       "date": "2026-12-11",
@@ -149,7 +149,7 @@ window.awakeplusData = {
       "special_signal": "",
       "reason": "보스턴다이나믹스와의 계약 가능성에 대한 기대감. / 현대차그룹 공급망 확대에 따른 장기 성장 기대감.",
       "source": "todaytop15",
-      "collected_at": "2026-12-11 22:06:09"
+      "collected_at": "2026-12-11 22:07:08"
     },
     {
       "date": "2026-12-11",
@@ -164,7 +164,7 @@ window.awakeplusData = {
       "special_signal": "",
       "reason": "CES 2027에서 대기업의 휴머노이드 기술 공개 기대감 확산. / AI 및 로봇 관련주 강세 속에서 주목받는 성장 가능성.",
       "source": "todaytop15",
-      "collected_at": "2026-12-11 22:06:09"
+      "collected_at": "2026-12-11 22:07:08"
     },
     {
       "date": "2026-12-11",
@@ -179,7 +179,7 @@ window.awakeplusData = {
       "special_signal": "",
       "reason": "CES에서의 로봇주 기대감이 상승 요인. / 서보모터와 액추에이터 기술 부각에 따른 매수세 유입.",
       "source": "todaytop15",
-      "collected_at": "2026-12-11 22:06:09"
+      "collected_at": "2026-12-11 22:07:08"
     },
     {
       "date": "2026-12-11",
@@ -194,7 +194,7 @@ window.awakeplusData = {
       "special_signal": "",
       "reason": "로봇 테마 동반 강세와 모듈화 플랫폼 전문기업으로서의 부각. / CES 기대감 속 AI·로봇주 강세 지속 전망.",
       "source": "todaytop15",
-      "collected_at": "2026-12-11 22:06:09"
+      "collected_at": "2026-12-11 22:07:08"
     },
     {
       "date": "2026-12-11",
@@ -209,7 +209,7 @@ window.awakeplusData = {
       "special_signal": "",
       "reason": "미국 휴머노이드 로봇 기업의 양산 공급업체로 선정된 점이 주가 상승 요인으로 작용. / 로봇 부품 시장에서의 경쟁력 강화 및 글로벌 확장을 통한 성장 기대감.",
       "source": "todaytop15",
-      "collected_at": "2026-12-11 22:06:09"
+      "collected_at": "2026-12-11 22:07:08"
     },
     {
       "date": "2026-12-11",
@@ -224,7 +224,7 @@ window.awakeplusData = {
       "special_signal": "",
       "reason": "AI 보안 기술에 대한 기대감 증대 / 공모가 3배 돌파에 따른 시장의 긍정적 반응",
       "source": "todaytop15",
-      "collected_at": "2026-12-11 22:06:09"
+      "collected_at": "2026-12-11 22:07:08"
     },
     {
       "date": "2026-12-09",
@@ -22742,7 +22742,7 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/658",
-      "collected_at": "2026-12-11 22:06:09",
+      "collected_at": "2026-12-11 22:07:08",
       "data_warning": ""
     },
     {
@@ -22759,7 +22759,7 @@ window.awakeplusData = {
       "recent_results": "2026.4Q 5,213억/ 155억/ 116억(E) / 2026.3Q 4,977억/ 559억/ 1,959억 / 2026.2Q 4,618억/ -450억/ -435억 / 2026.1Q 5,162억/ 690억/ 167억 / 2025.4Q 4,746억/ 178억/ -136억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/658",
-      "collected_at": "2026-12-11 22:06:09",
+      "collected_at": "2026-12-11 22:07:08",
       "data_warning": "거래대금 원문 불일치: 요약 193억, 상세 1.9조"
     },
     {
@@ -22769,15 +22769,15 @@ window.awakeplusData = {
       "category": "보안",
       "newhigh_type": "역사적",
       "change_pct": "+7.8",
-      "trading_value": "42.3조",
+      "trading_value": "4,229억",
       "market_cap": "6,546억",
       "current_price": "72,100원",
       "investment_point": "시장점유율 49.6% 달성에 따른 정보보안 솔루션의 경쟁력 강화 기대감. / 외국인 수급 부각으로 인한 투자 매력도 상승.",
       "recent_results": "2026.4Q 197억/ 41억/ 37억(E) / 2026.3Q 138억/ 38억/ 31억 / 2026.2Q 132억/ 26억/ 27억 / 2026.1Q 117억/ 17억/ 20억 / 2025.4Q 172억/ 48억/ 43억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/657",
-      "collected_at": "2026-12-11 00:19:34",
-      "data_warning": ""
+      "collected_at": "2026-12-11 22:07:08",
+      "data_warning": "거래대금 원문 불일치: 요약 4,229억, 상세 42.3조"
     },
     {
       "date": "2026-12-10",
@@ -22793,7 +22793,7 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 218억/ 10억/ -7억 / 2026.2Q 235억/ 24억/ 29억 / 2026.1Q 233억/ 32억/ 38억 / 2025.4Q 189억/ 5억/ 14억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/657",
-      "collected_at": "2026-12-11 00:19:34",
+      "collected_at": "2026-12-11 22:07:08",
       "data_warning": ""
     },
     {
@@ -22810,7 +22810,7 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 510억/ 18억/ 5억 / 2026.2Q 473억/ 19억/ 36억 / 2026.1Q 381억/ 14억/ 18억 / 2025.4Q 879억/ 45억/ 39억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/657",
-      "collected_at": "2026-12-11 00:19:34",
+      "collected_at": "2026-12-11 22:07:08",
       "data_warning": ""
     },
     {
@@ -22820,15 +22820,15 @@ window.awakeplusData = {
       "category": "보안",
       "newhigh_type": "역사적",
       "change_pct": "+10.4",
-      "trading_value": "21.0조",
+      "trading_value": "2,097억",
       "market_cap": "2.4조",
       "current_price": "213,500원",
       "investment_point": "AI 보안 플랫폼 'AI 플러스'의 첫 출시로 인한 보안 솔루션 강화 기대감. / '2000만불 수출의 탑' 수상으로 인한 글로벌 시장 경쟁력 강화 전망.",
       "recent_results": "2026.4Q 954억/ 244억/ 232억(E) / 2026.3Q 795억/ 109억/ 76억 / 2026.2Q 713억/ 54억/ 64억 / 2026.1Q 591억/ 19억/ 40억 / 2025.4Q 836억/ 209억/ 227억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/657",
-      "collected_at": "2026-12-11 00:19:34",
-      "data_warning": ""
+      "collected_at": "2026-12-11 22:07:08",
+      "data_warning": "거래대금 원문 불일치: 요약 2,097억, 상세 21.0조"
     },
     {
       "date": "2026-12-10",
@@ -22844,7 +22844,7 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/657",
-      "collected_at": "2026-12-11 00:19:34",
+      "collected_at": "2026-12-11 22:07:08",
       "data_warning": ""
     },
     {
@@ -22854,15 +22854,15 @@ window.awakeplusData = {
       "category": "보안",
       "newhigh_type": "역사적 / 52주 최대거래",
       "change_pct": "+20.8",
-      "trading_value": "4.0조",
+      "trading_value": "398억",
       "market_cap": "1,409억",
       "current_price": "10,820원",
       "investment_point": "뚜렷한 공시 없이 장중 급등세를 보이며 투자자 관심 집중. / 디지털 혁신 사업 강화와 공공 사업 수주 성과에 대한 기대감.",
       "recent_results": "2026.4Q 2,097억/ 115억/ 106억(E) / 2026.3Q 1,338억/ 122억/ 114억 / 2026.2Q 1,388억/ 83억/ 52억 / 2026.1Q 1,359억/ 70억/ 112억 / 2025.4Q 1,951억/ 102억/ 192억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/657",
-      "collected_at": "2026-12-11 00:19:34",
-      "data_warning": ""
+      "collected_at": "2026-12-11 22:07:08",
+      "data_warning": "거래대금 원문 불일치: 요약 398억, 상세 4.0조"
     },
     {
       "date": "2026-12-10",
@@ -22878,7 +22878,7 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 253억/ 18억/ 33억 / 2026.2Q 263억/ 36억/ 40억 / 2026.1Q 252억/ 8억/ 8억 / 2025.4Q 304억/ 32억/ -3억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/657",
-      "collected_at": "2026-12-11 00:19:34",
+      "collected_at": "2026-12-11 22:07:08",
       "data_warning": ""
     },
     {
@@ -22888,15 +22888,15 @@ window.awakeplusData = {
       "category": "로봇",
       "newhigh_type": "역사적 / 52주 최대거래",
       "change_pct": "+24.7",
-      "trading_value": "36.0조",
+      "trading_value": "3,604억",
       "market_cap": "2.7조",
       "current_price": "83,300원",
       "investment_point": "대기업 로봇 공급망 경쟁 속에서의 시장 확대 기대감. / 코스닥 시장에서의 강세 흐름에 의한 주목.",
       "recent_results": "2026.4Q 240억/ -40억/ (E) / 2026.3Q 234억/ -61억/ -85억 / 2026.2Q 210억/ -54억/ -70억 / 2026.1Q 188억/ -25억/ -27억 / 2025.4Q 214억/ -13억/ 44억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/657",
-      "collected_at": "2026-12-11 00:19:34",
-      "data_warning": ""
+      "collected_at": "2026-12-11 22:07:08",
+      "data_warning": "거래대금 원문 불일치: 요약 3,604억, 상세 36.0조"
     },
     {
       "date": "2026-12-10",
@@ -22912,7 +22912,7 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/657",
-      "collected_at": "2026-12-11 00:19:34",
+      "collected_at": "2026-12-11 22:07:08",
       "data_warning": ""
     },
     {
@@ -22922,15 +22922,15 @@ window.awakeplusData = {
       "category": "가상자산/STO",
       "newhigh_type": "52주",
       "change_pct": "+19.5",
-      "trading_value": "12.7조",
+      "trading_value": "1,273억",
       "market_cap": "977억",
       "current_price": "5,300원",
       "investment_point": "NHN페이코의 대규모 개인정보 유출 사건으로 보안주에 대한 관심이 급증하며 상승 기대감. / 인증 기술과 AI를 결합한 디지털 신원확인 플랫폼 전환 추진으로 인한 사업 확장 전망.",
       "recent_results": "2026.3Q 109억/ 26억/ 21억 / 2026.2Q 105억/ 16억/ 12억 / 2026.1Q 110억/ 25억/ 23억 / 2025.4Q 92억/ 16억/ 7억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/656",
-      "collected_at": "2026-12-11 00:19:34",
-      "data_warning": ""
+      "collected_at": "2026-12-11 22:07:08",
+      "data_warning": "거래대금 원문 불일치: 요약 1,273억, 상세 12.7조"
     },
     {
       "date": "2026-12-09",
@@ -22946,7 +22946,7 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 2,410억/ 118억/ 156억 / 2026.2Q 2,390억/ 163억/ 466억 / 2026.1Q 2,052억/ 164억/ 192억 / 2025.4Q 1,737억/ 74억/ 205억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/656",
-      "collected_at": "2026-12-11 00:19:34",
+      "collected_at": "2026-12-11 22:07:08",
       "data_warning": ""
     },
     {
@@ -22963,7 +22963,7 @@ window.awakeplusData = {
       "recent_results": "",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/656",
-      "collected_at": "2026-12-11 00:19:34",
+      "collected_at": "2026-12-11 22:07:08",
       "data_warning": ""
     },
     {
@@ -22980,7 +22980,7 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 51억/ 12억/ -12억 / 2026.2Q 48억/ 11억/ 39억 / 2026.1Q 40억/ 2억/ 8억 / 2025.4Q 77억/ 32억/ 24억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/656",
-      "collected_at": "2026-12-11 00:19:34",
+      "collected_at": "2026-12-11 22:07:08",
       "data_warning": ""
     },
     {
@@ -22990,15 +22990,15 @@ window.awakeplusData = {
       "category": "보안",
       "newhigh_type": "역사적",
       "change_pct": "+5.3",
-      "trading_value": "9.0조",
+      "trading_value": "896억",
       "market_cap": "1,457억",
       "current_price": "13,250원",
       "investment_point": "SIEM 솔루션 'SPiDER ExD'를 통한 시장점유율 1위 유지 및 AI, SOAR, OT 보안 서비스 다각화 기대감. / 주요 종속회사 파이오링크의 하드웨어 솔루션 기술력 보유에 따른 성장 가능성.",
       "recent_results": "2026.3Q 471억/ 17억/ 9억 / 2026.2Q 459억/ 0억/ 16억 / 2026.1Q 389억/ -32억/ -26억 / 2025.4Q 672억/ 148억/ 20억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/656",
-      "collected_at": "2026-12-11 00:19:34",
-      "data_warning": ""
+      "collected_at": "2026-12-11 22:07:08",
+      "data_warning": "거래대금 원문 불일치: 요약 896억, 상세 9.0조"
     },
     {
       "date": "2026-12-09",
@@ -23007,15 +23007,15 @@ window.awakeplusData = {
       "category": "로봇",
       "newhigh_type": "역사적",
       "change_pct": "+19.7",
-      "trading_value": "41.0조",
+      "trading_value": "4,098억",
       "market_cap": "2,500억",
       "current_price": "20,700원",
       "investment_point": "일본 SE사에 관절형 토크센서 양산품 공급 시작에 따른 기대감. / 고정밀 구현 지능형 보정 알고리즘 기술 및 소형 경량화 고강성 센서 설계 기술 확보에 의한 경쟁력 강화 전망.",
       "recent_results": "2026.3Q 42억/ -6억/ -5억 / 2026.2Q 45억/ -3억/ -3억 / 2025.4Q 49억/ -4억/ -207억 / 2025.3Q 38억/ -4억/ -5억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/656",
-      "collected_at": "2026-12-11 00:19:34",
-      "data_warning": ""
+      "collected_at": "2026-12-11 22:07:08",
+      "data_warning": "거래대금 원문 불일치: 요약 4,098억, 상세 41.0조"
     },
     {
       "date": "2026-12-09",
@@ -23031,7 +23031,7 @@ window.awakeplusData = {
       "recent_results": "2026.3Q 177억/ 7억/ -19억 / 2026.2Q 174억/ 32억/ 37억 / 2026.1Q 148억/ 4억/ 19억 / 2025.4Q 163억/ 33억/ -30억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/656",
-      "collected_at": "2026-12-11 00:19:34",
+      "collected_at": "2026-12-11 22:07:08",
       "data_warning": ""
     },
     {
@@ -23041,15 +23041,15 @@ window.awakeplusData = {
       "category": "보안",
       "newhigh_type": "52주 / 52주 최대거래",
       "change_pct": "+25.5",
-      "trading_value": "2.0조",
+      "trading_value": "204억",
       "market_cap": "1,167억",
       "current_price": "8,960원",
       "investment_point": "초거대 AI 기반 군 지휘통제체계 개발 참여로 인한 기술력 강화 기대감. / 3분기 누적 영업이익 급증에 따른 수익성 개선 전망.",
       "recent_results": "2026.4Q 2,093억/ 115억/ 105억(E) / 2026.3Q 1,338억/ 122억/ 114억 / 2026.2Q 1,388억/ 83억/ 52억 / 2026.1Q 1,359억/ 70억/ 112억 / 2025.4Q 1,951억/ 102억/ 192억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/656",
-      "collected_at": "2026-12-11 00:19:34",
-      "data_warning": ""
+      "collected_at": "2026-12-11 22:07:08",
+      "data_warning": "거래대금 원문 불일치: 요약 204억, 상세 2.0조"
     },
     {
       "date": "2026-12-09",
@@ -23065,7 +23065,7 @@ window.awakeplusData = {
       "recent_results": "2026.4Q 15,429억/ 218억/ 111억(E) / 2026.3Q 11,189억/ 429억/ 299억 / 2026.2Q 11,573억/ 281억/ 322억 / 2026.1Q 18,095억/ 1,102억/ 1,021억 / 2025.4Q 14,463억/ 107억/ 29억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/656",
-      "collected_at": "2026-12-11 00:19:34",
+      "collected_at": "2026-12-11 22:07:08",
       "data_warning": ""
     },
     {
@@ -23082,7 +23082,7 @@ window.awakeplusData = {
       "recent_results": "2026.4Q 10,816억/ 320억/ 137억(E) / 2026.3Q 11,739억/ 899억/ 519억 / 2026.2Q 11,557억/ 647억/ 361억 / 2026.1Q 10,273억/ 358억/ 167억 / 2025.4Q 10,198억/ -105억/ -170억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/656",
-      "collected_at": "2026-12-11 00:19:34",
+      "collected_at": "2026-12-11 22:07:08",
       "data_warning": ""
     },
     {
@@ -23099,7 +23099,7 @@ window.awakeplusData = {
       "recent_results": "2026.4Q 8,439억/ 524억/ (E) / 2026.3Q 7,986억/ 505억/ 58억 / 2026.2Q 8,401억/ 690억/ 388억 / 2026.1Q 6,707억/ 408억/ 224억 / 2025.4Q 8,231억/ 481억/ 346억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/656",
-      "collected_at": "2026-12-11 00:19:34",
+      "collected_at": "2026-12-11 22:07:08",
       "data_warning": ""
     },
     {
@@ -23116,7 +23116,7 @@ window.awakeplusData = {
       "recent_results": "2026.4Q 36,852억/ 9,129억/ 9,714억(E) / 2026.3Q 41,271억/ 13,946억/ 15,352억 / 2026.2Q 34,020억/ 3,541억/ 4,114억 / 2026.1Q 27,187억/ 2,691억/ 3,536억 / 2025.4Q 27,076억/ 3,173억/ 3,639억",
       "source": "sin+allnewhigh",
       "detail_url": "https://www.awakeplus.co.kr/board/sin/656",
-      "collected_at": "2026-12-11 00:19:34",
+      "collected_at": "2026-12-11 22:07:08",
       "data_warning": ""
     },
     {
@@ -42090,7 +42090,7 @@ window.awakeplusData = {
       "title": "52주 신고가 돌파종목(2026년 12월 09일) - AWAKEPLUS",
       "url": "https://www.awakeplus.co.kr/board/sin/656",
       "row_count": "13",
-      "collected_at": "2026-12-11 00:19:34"
+      "collected_at": "2026-12-11 22:07:08"
     },
     {
       "source": "allnewhigh",
@@ -42099,7 +42099,7 @@ window.awakeplusData = {
       "title": "52주 신고가 돌파종목(2026년 12월 09일) - AWAKEPLUS",
       "url": "https://www.awakeplus.co.kr/board/allnewhigh/656",
       "row_count": "13",
-      "collected_at": "2026-12-11 00:19:34"
+      "collected_at": "2026-12-11 22:07:08"
     },
     {
       "source": "sin",
@@ -42108,7 +42108,7 @@ window.awakeplusData = {
       "title": "52주 신고가 돌파종목(2026년 12월 10일) - AWAKEPLUS",
       "url": "https://www.awakeplus.co.kr/board/sin/657",
       "row_count": "9",
-      "collected_at": "2026-12-11 00:19:34"
+      "collected_at": "2026-12-11 22:07:08"
     },
     {
       "source": "allnewhigh",
@@ -42117,7 +42117,7 @@ window.awakeplusData = {
       "title": "52주 신고가 돌파종목(2026년 12월 10일) - AWAKEPLUS",
       "url": "https://www.awakeplus.co.kr/board/allnewhigh/657",
       "row_count": "9",
-      "collected_at": "2026-12-11 00:19:34"
+      "collected_at": "2026-12-11 22:07:08"
     },
     {
       "source": "sin",
@@ -42126,7 +42126,7 @@ window.awakeplusData = {
       "title": "52주 신고가 돌파종목(2026년 12월 11일) - AWAKEPLUS",
       "url": "https://www.awakeplus.co.kr/board/sin/658",
       "row_count": "2",
-      "collected_at": "2026-12-11 22:06:09"
+      "collected_at": "2026-12-11 22:07:08"
     },
     {
       "source": "allnewhigh",
@@ -42135,7 +42135,7 @@ window.awakeplusData = {
       "title": "52주 신고가 돌파종목(2026년 12월 11일) - AWAKEPLUS",
       "url": "https://www.awakeplus.co.kr/board/allnewhigh/658",
       "row_count": "2",
-      "collected_at": "2026-12-11 22:06:09"
+      "collected_at": "2026-12-11 22:07:08"
     }
   ],
   "leader_scores": [
@@ -42556,7 +42556,7 @@ window.awakeplusData = {
     }
   ],
   "market_snapshot": {
-    "generated_at": "2026-12-11 22:06:16",
+    "generated_at": "2026-12-11 22:07:23",
     "source": "Yahoo Finance chart API",
     "items": [
       {
@@ -58428,8 +58428,8 @@ window.awakeplusData = {
         "name": "USD/KRW",
         "symbol": "KRW=X",
         "kind": "fx",
-        "value": 1325.12,
-        "change": 8.02,
+        "value": 1325.1899,
+        "change": 8.09,
         "change_pct": 0.61,
         "asof": "2026-12-11 09:00",
         "history": [
@@ -60510,8 +60510,8 @@ window.awakeplusData = {
             "open": 1329.39,
             "high": 1335.1801,
             "low": 1320.88,
-            "close": 1325.12,
-            "value": 1325.12
+            "close": 1325.1899,
+            "value": 1325.1899
           }
         ]
       },
