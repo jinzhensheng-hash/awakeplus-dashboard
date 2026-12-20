@@ -12,7 +12,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from dataclasses import dataclass
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 from html.parser import HTMLParser
 from pathlib import Path
 
@@ -162,11 +162,13 @@ def append_unique_csv(
     for row in rows:
         merged[tuple(row.get(field, "") for field in key_fields)] = row
 
-    fieldnames = list(dict.fromkeys(field for row in merged.values() for field in row))
+    # Keep CSV history ordered by date ascending so backfills land in the right place.
+    ordered_rows = sorted(merged.values(), key=lambda row: row.get("date", "") or "")
+    fieldnames = list(dict.fromkeys(field for row in ordered_rows for field in row))
     with path.open("w", encoding="utf-8-sig", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=fieldnames)
         writer.writeheader()
-        writer.writerows(merged.values())
+        writer.writerows(ordered_rows)
 
 
 def parse_date_from_lines(lines: list[str]) -> tuple[str, str]:
@@ -617,6 +619,59 @@ def build_leader_scores(today_rows: list[dict[str, str]], newhigh_rows: list[dic
     return sorted(result, key=lambda row: (-int(row["score"]), str(row["stock"])))[:30]
 
 
+RECENT_DAYS = 90
+INLINE_DATA_PATTERN = re.compile(r"\s*<script>\s*window\.awakeplusData\s*=\s*[\s\S]*?</script>", re.IGNORECASE)
+
+
+def build_recent_payload(
+    payload: dict[str, object],
+    days: int = RECENT_DAYS,
+    raw_newhigh_rows: list[dict[str, str]] | None = None,
+) -> dict[str, object]:
+    today_rows = list(payload.get("todaytop15", []) or [])
+    newhigh_rows = list(payload.get("newhigh", []) or [])
+    all_dates = sorted({row.get("date", "") for row in [*today_rows, *newhigh_rows] if row.get("date")})
+    latest = all_dates[-1] if all_dates else ""
+    cutoff = ""
+    if latest:
+        cutoff = (datetime.strptime(latest, "%Y-%m-%d").date() - timedelta(days=max(1, days) - 1)).isoformat()
+    recent_today = [row for row in today_rows if not cutoff or row.get("date", "") >= cutoff]
+    recent_newhigh = [row for row in newhigh_rows if not cutoff or row.get("date", "") >= cutoff]
+    recent_dates = sorted({row.get("date", "") for row in [*recent_today, *recent_newhigh] if row.get("date")})
+    if raw_newhigh_rows is None:
+        raw_recent_count = len(recent_newhigh)
+    else:
+        raw_recent_count = len([row for row in raw_newhigh_rows if not cutoff or row.get("date", "") >= cutoff])
+    recent_posts = [row for row in (payload.get("posts", []) or []) if not cutoff or row.get("date", "") >= cutoff]
+    summary = dict(payload.get("summary", {}) or {})
+    summary.update(
+        {
+            "scope": "recent",
+            "recent_days": days,
+            "range_start": recent_dates[0] if recent_dates else "",
+            "range_end": recent_dates[-1] if recent_dates else "",
+            "todaytop15_count": len(recent_today),
+            "newhigh_count": len(recent_newhigh),
+            "newhigh_raw_count": raw_recent_count,
+            "full_range_start": all_dates[0] if all_dates else "",
+            "full_range_end": latest,
+            "full_todaytop15_count": len(today_rows),
+            "full_newhigh_count": len(newhigh_rows),
+        }
+    )
+    return {
+        "generated_at": payload.get("generated_at", ""),
+        "scope": "recent",
+        "recent_days": days,
+        "todaytop15": recent_today,
+        "newhigh": recent_newhigh,
+        "posts": recent_posts[-20:],
+        "leader_scores": build_leader_scores(recent_today, recent_newhigh),
+        "market_snapshot": payload.get("market_snapshot", {}),
+        "summary": summary,
+    }
+
+
 def write_dashboard_data(root: Path, start_date: date | None = None, end_date: date | None = None) -> None:
     today_rows = read_csv_rows(root / "awakeplus" / "data" / "todaytop15.csv")
     newhigh_rows = read_csv_rows(root / "awakeplus" / "data" / "newhigh.csv")
@@ -627,22 +682,28 @@ def write_dashboard_data(root: Path, start_date: date | None = None, end_date: d
         posts = [row for row in posts if in_date_range(row.get("date", ""), start_date, end_date)]
     latest_today_date = max((row.get("date", "") for row in today_rows), default="")
     latest_newhigh_date = max((row.get("date", "") for row in newhigh_rows), default="")
+    newhigh_raw_rows = list(newhigh_rows)
     newhigh_raw_count = len(newhigh_rows)
     newhigh_rows = merge_newhigh_rows(newhigh_rows)
     unique_newhigh_count = len(newhigh_rows)
     today_rows = sorted(today_rows, key=lambda row: (row.get("date", ""), int(row.get("rank") or 999)), reverse=True)
     newhigh_rows = sorted(newhigh_rows, key=lambda row: (row.get("date", ""), row.get("stock", "")), reverse=True)
+    all_dates = sorted({row.get("date", "") for row in [*today_rows, *newhigh_rows] if row.get("date")})
 
-    payload = {
+    payload: dict[str, object] = {
         "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
+        "scope": "all",
         "todaytop15": today_rows,
         "newhigh": newhigh_rows,
         "posts": posts[-20:],
         "leader_scores": build_leader_scores(today_rows, newhigh_rows),
         "market_snapshot": fetch_market_snapshot(),
         "summary": {
-            "range_start": start_date.isoformat() if start_date else "",
-            "range_end": end_date.isoformat() if end_date else "",
+            "scope": "all",
+            "range_start": all_dates[0] if all_dates else "",
+            "range_end": all_dates[-1] if all_dates else "",
+            "full_range_start": all_dates[0] if all_dates else "",
+            "full_range_end": all_dates[-1] if all_dates else "",
             "todaytop15_date": latest_today_date,
             "todaytop15_count": len(today_rows),
             "newhigh_date": latest_newhigh_date,
@@ -651,26 +712,25 @@ def write_dashboard_data(root: Path, start_date: date | None = None, end_date: d
             "post_count": len(posts),
         },
     }
+    full_json = json.dumps(payload, ensure_ascii=False, separators=(",", ":"))
+    write_text(root / "data" / "awakeplus_data.json", full_json + "\n")
+    # Keep the legacy script file for backward compatibility with older copies of the page.
     js = "window.awakeplusData = " + json.dumps(payload, ensure_ascii=False, indent=2) + ";\n"
     write_text(root / "data" / "awakeplus_data.js", js)
-    embed_dashboard_data(root, js)
+    recent_payload = build_recent_payload(payload, RECENT_DAYS, newhigh_raw_rows)
+    recent_json = json.dumps(recent_payload, ensure_ascii=False, separators=(",", ":"))
+    write_text(root / "data" / "awakeplus_recent.json", recent_json + "\n")
+    strip_dashboard_inline_data(root)
 
 
-def embed_dashboard_data(root: Path, js: str) -> None:
+def strip_dashboard_inline_data(root: Path) -> None:
     dashboard = root / "dashboard" / "dashboard.html"
     if not dashboard.exists():
         return
     html_text = dashboard.read_text(encoding="utf-8")
-    data_script = f"<script>\n{js}</script>"
-    external = '<script src="../data/awakeplus_data.js"></script>'
-    inline_pattern = re.compile(r"<script>\s*window\.awakeplusData\s*=\s*[\s\S]*?</script>")
-    if inline_pattern.search(html_text):
-        html_text = inline_pattern.sub(data_script, html_text, count=1)
-    elif external in html_text:
-        html_text = html_text.replace(external, data_script, 1)
-    else:
-        html_text = html_text.replace("<script>", data_script + "\n  <script>", 1)
-    dashboard.write_text(html_text, encoding="utf-8")
+    cleaned = INLINE_DATA_PATTERN.sub("", html_text, count=1)
+    if cleaned != html_text:
+        dashboard.write_text(cleaned, encoding="utf-8")
 
 
 def collect(root: Path, latest_count: int, start_date: date | None = None, end_date: date | None = None, board_pages: int = 1) -> None:
@@ -766,7 +826,9 @@ def collect(root: Path, latest_count: int, start_date: date | None = None, end_d
             {
                 "todaytop15": {"dates": target_dates, "rows": total_today_rows},
                 "posts": len(post_rows),
-                "dashboard_data": "data/awakeplus_data.js",
+                "dashboard_data": "data/awakeplus_data.json",
+                "recent_data": "data/awakeplus_recent.json",
+                "legacy_script": "data/awakeplus_data.js",
             },
             ensure_ascii=False,
         )

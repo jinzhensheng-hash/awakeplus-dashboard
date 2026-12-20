@@ -1,4 +1,6 @@
+import csv
 import importlib.util
+import json
 import sys
 import tempfile
 import unittest
@@ -43,6 +45,102 @@ class CollectorTests(unittest.TestCase):
                 with self.assertRaises(RuntimeError):
                     c.collect(Path(directory), 3)
                 publish.assert_not_called()
+
+
+    def test_csv_is_sorted_by_date_ascending_after_backfill(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / 'newhigh.csv'
+            c.append_unique_csv(path, [{'date': '2026-12-18', 'stock': 'B'}], ['date', 'stock', 'source'])
+            c.append_unique_csv(path, [{'date': '2026-12-16', 'stock': 'A'}], ['date', 'stock', 'source'])
+            c.append_unique_csv(path, [{'date': '2026-12-17', 'stock': 'C'}], ['date', 'stock', 'source'])
+            with path.open('r', encoding='utf-8-sig', newline='') as f:
+                dates = [row['date'] for row in csv.DictReader(f)]
+            self.assertEqual(dates, ['2026-12-16', '2026-12-17', '2026-12-18'])
+
+    def test_write_dashboard_data_writes_recent_and_full_json_without_inline_html(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            for folder in ['awakeplus/data', 'data', 'dashboard']:
+                (root / folder).mkdir(parents=True)
+            (root / 'dashboard' / 'dashboard.html').write_text(
+                '<!doctype html><script>\nwindow.awakeplusData = {"old": true};\n</script>\n<script>app()</script>',
+                encoding='utf-8',
+            )
+            today_fields = ['date', 'time', 'rank', 'stock', 'theme', 'change_pct', 'source']
+            newhigh_fields = ['date', 'time', 'stock', 'category', 'newhigh_type', 'change_pct', 'source', 'detail_url']
+            today_rows = [
+                {'date': '2026-06-01', 'time': '', 'rank': '1', 'stock': 'Old', 'theme': '반도체', 'change_pct': '5', 'source': 'todaytop15'},
+                {'date': '2026-12-18', 'time': '', 'rank': '1', 'stock': 'Recent', 'theme': '반도체', 'change_pct': '8', 'source': 'todaytop15'},
+            ]
+            newhigh_rows = [
+                {'date': '2026-06-01', 'time': '', 'stock': 'OldHigh', 'category': '조선', 'newhigh_type': '신규', 'change_pct': '9', 'source': 'sin', 'detail_url': 'u1'},
+                {'date': '2026-12-16', 'time': '', 'stock': 'MidHigh', 'category': '조선', 'newhigh_type': '', 'change_pct': '7', 'source': 'sin', 'detail_url': 'u2'},
+                {'date': '2026-12-18', 'time': '', 'stock': 'RecentHigh', 'category': '조선', 'newhigh_type': '신규', 'change_pct': '6', 'source': 'sin', 'detail_url': 'u3'},
+            ]
+            for name, rows, fields in [
+                ('todaytop15.csv', today_rows, today_fields),
+                ('newhigh.csv', newhigh_rows, newhigh_fields),
+                ('posts.csv', [{'source': 'sin', 'date': '2026-12-18', 'url': 'u3'}], ['source', 'date', 'url']),
+            ]:
+                with (root / 'awakeplus' / 'data' / name).open('w', encoding='utf-8-sig', newline='') as f:
+                    writer = csv.DictWriter(f, fieldnames=fields)
+                    writer.writeheader()
+                    writer.writerows(rows)
+            snapshot = {'generated_at': 'now', 'source': 'test', 'items': [{'name': 'KOSPI', 'symbol': '^KS11', 'value': 1}], 'errors': []}
+            with patch.object(c, 'fetch_market_snapshot', return_value=snapshot):
+                c.write_dashboard_data(root)
+
+            full = json.loads((root / 'data' / 'awakeplus_data.json').read_text(encoding='utf-8'))
+            recent = json.loads((root / 'data' / 'awakeplus_recent.json').read_text(encoding='utf-8'))
+            self.assertEqual(full['summary']['scope'], 'all')
+            self.assertEqual(len(full['todaytop15']), 2)
+            self.assertEqual(len(full['newhigh']), 3)
+            self.assertEqual(recent['summary']['scope'], 'recent')
+            self.assertEqual(recent['summary']['range_end'], '2026-12-18')
+            self.assertEqual(recent['summary']['range_start'], '2026-12-16')
+            self.assertEqual([row['date'] for row in recent['todaytop15']], ['2026-12-18'])
+            self.assertEqual([row['date'] for row in recent['newhigh']], ['2026-12-18', '2026-12-16'])
+            self.assertEqual(recent['market_snapshot'], snapshot)
+            self.assertIn('window.awakeplusData =', (root / 'data' / 'awakeplus_data.js').read_text(encoding='utf-8'))
+
+            html_text = (root / 'dashboard' / 'dashboard.html').read_text(encoding='utf-8')
+            self.assertNotIn('window.awakeplusData =', html_text)
+            self.assertIn('<script>app()</script>', html_text)
+
+    def test_recent_payload_keeps_only_recent_days(self):
+        payload = {
+            'generated_at': '2026-12-19 00:00:00',
+            'todaytop15': [
+                {'date': '2026-09-19', 'stock': 'Edge', 'rank': '1', 'change_pct': '1'},
+                {'date': '2026-09-21', 'stock': 'Inside', 'rank': '1', 'change_pct': '2'},
+                {'date': '2026-12-18', 'stock': 'Latest', 'rank': '1', 'change_pct': '3'},
+            ],
+            'newhigh': [
+                {'date': '2026-06-01', 'stock': 'Old', 'change_pct': '1', 'source': 'sin'},
+                {'date': '2026-12-18', 'stock': 'Recent', 'change_pct': '2', 'source': 'sin'},
+            ],
+            'posts': [{'date': '2026-06-01', 'url': 'a'}, {'date': '2026-12-18', 'url': 'b'}],
+            'market_snapshot': {'items': []},
+            'summary': {'todaytop15_count': 3, 'newhigh_count': 2},
+        }
+        recent = c.build_recent_payload(payload, 90)
+        self.assertEqual([row['stock'] for row in recent['todaytop15']], ['Inside', 'Latest'])
+        self.assertEqual([row['stock'] for row in recent['newhigh']], ['Recent'])
+        self.assertEqual([post['url'] for post in recent['posts']], ['b'])
+        self.assertEqual(recent['summary']['full_range_start'], '2026-06-01')
+        self.assertEqual(recent['summary']['full_range_end'], '2026-12-18')
+        self.assertEqual(recent['summary']['full_todaytop15_count'], 3)
+
+    def test_dashboard_html_loads_external_recent_json(self):
+        root = Path(__file__).parents[1]
+        dashboard = root / 'dashboard' / 'dashboard.html'
+        html_text = dashboard.read_text(encoding='utf-8')
+        self.assertLess(dashboard.stat().st_size, 400_000)
+        self.assertNotIn('window.awakeplusData = {', html_text)
+        self.assertIn('../data/awakeplus_recent.json', html_text)
+        self.assertIn('../data/awakeplus_data.json', html_text)
+        self.assertIn('id="loadFullPeriod"', html_text)
+        self.assertIn('fetch(', html_text)
 
 
 if __name__ == '__main__':
