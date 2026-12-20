@@ -2422,6 +2422,417 @@
     .data-status.ok { color: var(--green); }
     .data-status.loading { color: var(--amber); }
     .data-status.error { color: var(--red); }
+
+    /* ── 지속력 점수 A/B/C 등급 ── */
+    .persist-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 18px;
+      padding: 1px 7px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: #181b21;
+      color: var(--muted);
+      font-family: "JetBrains Mono", "SFMono-Regular", Consolas, monospace;
+      font-size: 10px;
+      font-weight: 800;
+      line-height: 1.3;
+      letter-spacing: 0;
+      white-space: nowrap;
+      vertical-align: middle;
+    }
+
+    .persist-badge.p-a {
+      border-color: rgba(244, 176, 0, 0.6);
+      background: rgba(244, 176, 0, 0.16);
+      color: #ffd45e;
+    }
+
+    .persist-badge.p-b {
+      border-color: rgba(62, 207, 142, 0.45);
+      background: rgba(62, 207, 142, 0.12);
+      color: var(--green);
+    }
+
+    .persist-badge.p-c {
+      border-color: rgba(154, 163, 175, 0.32);
+      background: rgba(154, 163, 175, 0.1);
+      color: #c3cad4;
+    }
+
+    .persist-badge[hidden] { display: none; }
+
+    .persist-badge.persist-lg {
+      min-height: 22px;
+      padding: 2px 10px;
+      font-size: 11px;
+    }
+
+    .name-with-badge {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 5px;
+      min-width: 0;
+    }
+
+    .company-title-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .persist-legend {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px 8px;
+      padding: 7px 10px;
+      border: 1px solid var(--line);
+      border-radius: 5px;
+      background: #0b0d10;
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .persist-legend-title {
+      margin-right: 2px;
+      color: var(--ink);
+      font-size: 11px;
+      font-weight: 750;
+    }
+
+    .persist-legend-note {
+      color: var(--muted);
+      font-size: 10.5px;
+      white-space: nowrap;
+    }
+
+    .persist-legend-note + .persist-badge { margin-left: 8px; }
+
+    .score-item {
+      grid-template-columns: minmax(84px, 0.72fr) 40px minmax(62px, auto) minmax(0, 1fr);
+    }
+
+    .score-item .persist-cell { display: inline-flex; }
+
+    .stock-cell-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .stock-cell-top .stock-link-btn { width: auto; }
+    .stock-cell .persist-badge { font-size: 9.5px; min-height: 16px; padding: 0 6px; }
+
+    /* ── 최근 4주 테마 자금 순환(섹터 로테이션) ── */
+    .rotation-panel {
+      display: grid;
+      gap: 9px;
+      margin: 0 0 10px;
+      padding: 10px 12px 12px;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      background: linear-gradient(180deg, rgba(23, 25, 29, 0.96), rgba(16, 17, 20, 0.98));
+      box-shadow: var(--shadow);
+    }
+
+    .rotation-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .rotation-head h2 {
+      margin: 0;
+      font-size: 14px;
+      font-weight: 760;
+    }
+
+    .rotation-sub {
+      margin-left: 6px;
+      color: var(--green);
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+    }
+
+    .rotation-desc {
+      margin: 3px 0 0;
+      color: var(--muted);
+      font-size: 11px;
+    }
+
+    .rotation-chips {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .rotation-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 10px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: #0c0e11;
+      color: var(--ink);
+      font-size: 11px;
+      white-space: nowrap;
+    }
+
+    .rotation-chip b { font-weight: 800; }
+    .rotation-chip span { color: var(--muted); font-size: 10px; }
+
+    .rotation-chip.inflow {
+      border-color: rgba(62, 207, 142, 0.5);
+      background: rgba(62, 207, 142, 0.1);
+      color: var(--green);
+    }
+
+    .rotation-chip.outflow {
+      border-color: rgba(255, 107, 107, 0.45);
+      background: rgba(255, 107, 107, 0.1);
+      color: var(--red);
+    }
+
+    .rotation-chip.inflow span,
+    .rotation-chip.outflow span { color: inherit; opacity: 0.82; }
+
+    .rotation-body {
+      display: grid;
+      grid-template-columns: minmax(0, 1.65fr) minmax(250px, 0.72fr);
+      gap: 12px;
+      align-items: start;
+      padding: 10px;
+      border: 1px solid var(--line);
+      border-radius: 5px;
+      background: #0b0d10;
+    }
+
+    .rotation-chart {
+      display: grid;
+      gap: 8px;
+      min-width: 0;
+    }
+
+    .rotation-row {
+      display: grid;
+      grid-template-columns: 92px minmax(0, 1fr);
+      gap: 8px;
+      align-items: center;
+    }
+
+    .rotation-week {
+      display: grid;
+      line-height: 1.2;
+    }
+
+    .rotation-week strong {
+      color: var(--ink);
+      font-family: "JetBrains Mono", "SFMono-Regular", Consolas, monospace;
+      font-size: 11px;
+    }
+
+    .rotation-week span {
+      color: var(--muted-2);
+      font-family: "JetBrains Mono", "SFMono-Regular", Consolas, monospace;
+      font-size: 10px;
+    }
+
+    .rotation-row.current .rotation-week strong { color: var(--green); }
+
+    .rotation-track {
+      display: flex;
+      height: 30px;
+      min-width: 0;
+      border: 1px solid var(--line);
+      border-radius: 4px;
+      background: #121419;
+      overflow: hidden;
+    }
+
+    .rotation-seg {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 2px;
+      height: 100%;
+      color: #07110d;
+      font-size: 10px;
+      font-weight: 800;
+      overflow: hidden;
+      white-space: nowrap;
+      transition: filter 0.15s ease;
+    }
+
+    .rotation-seg:hover { filter: brightness(1.16); }
+
+    .rotation-seg span {
+      padding: 0 4px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .rotation-seg.other span { color: #e2e8f0; }
+
+    .rotation-legend {
+      display: grid;
+      gap: 5px;
+      align-content: start;
+      min-width: 0;
+    }
+
+    .rotation-legend-head {
+      padding-bottom: 3px;
+      border-bottom: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 10px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .rotation-legend-item {
+      display: grid;
+      grid-template-columns: 10px minmax(0, 1fr) auto 52px;
+      gap: 6px;
+      align-items: center;
+      font-size: 11px;
+    }
+
+    .rotation-swatch {
+      width: 10px;
+      height: 10px;
+      border-radius: 3px;
+    }
+
+    .rotation-legend-name {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      color: var(--ink);
+    }
+
+    .rotation-legend-share {
+      color: var(--ink);
+      font-family: "JetBrains Mono", "SFMono-Regular", Consolas, monospace;
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    .rotation-legend-delta {
+      font-family: "JetBrains Mono", "SFMono-Regular", Consolas, monospace;
+      font-size: 10px;
+      text-align: right;
+    }
+
+    .rotation-legend-delta.up { color: var(--green); }
+    .rotation-legend-delta.down { color: var(--red); }
+    .rotation-legend-delta.flat { color: var(--muted-2); }
+
+    .rotation-empty {
+      padding: 16px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    /* ── AI 회의실용 브리프 복사 ── */
+    .company-head-tools {
+      display: grid;
+      gap: 7px;
+      align-content: center;
+    }
+
+    .brief-copy-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      min-height: 34px;
+      padding: 7px 10px;
+      border: 1px solid rgba(94, 106, 210, 0.6);
+      border-radius: 5px;
+      background: rgba(94, 106, 210, 0.16);
+      color: #e2e5ff;
+      font-size: 12px;
+      font-weight: 750;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background 0.15s ease, color 0.15s ease;
+    }
+
+    .brief-copy-btn:hover {
+      border-color: rgba(94, 106, 210, 0.95);
+      background: rgba(94, 106, 210, 0.3);
+    }
+
+    .brief-copy-btn.copied {
+      border-color: rgba(62, 207, 142, 0.65);
+      background: rgba(62, 207, 142, 0.18);
+      color: var(--green);
+    }
+
+    .brief-copy-btn:focus-visible {
+      outline: 2px solid rgba(94, 106, 210, 0.65);
+      outline-offset: 2px;
+    }
+
+    .brief-toast {
+      position: fixed;
+      left: 50%;
+      bottom: 26px;
+      z-index: 40;
+      transform: translate(-50%, 12px);
+      padding: 10px 16px;
+      border: 1px solid rgba(62, 207, 142, 0.55);
+      border-radius: 8px;
+      background: #0f1a15;
+      color: var(--green);
+      font-size: 13px;
+      font-weight: 750;
+      box-shadow: 0 16px 44px rgba(0, 0, 0, 0.5);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.18s ease, transform 0.18s ease;
+    }
+
+    .brief-toast.show {
+      opacity: 1;
+      transform: translate(-50%, 0);
+    }
+
+    .brief-toast.error {
+      border-color: rgba(255, 107, 107, 0.55);
+      color: var(--red);
+    }
+
+    @media (max-width: 1180px) {
+      .rotation-body {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 760px) {
+      .rotation-row {
+        grid-template-columns: 78px minmax(0, 1fr);
+      }
+
+      .score-item {
+        grid-template-columns: minmax(84px, 0.72fr) 40px minmax(0, 1fr);
+      }
+
+      .score-item .persist-cell {
+        grid-column: 1 / -1;
+        order: 4;
+      }
+    }
   </style>
 </head>
 <body>
@@ -2458,6 +2869,7 @@
         <option value="date_desc">최근 날짜 순</option>
         <option value="name_date_desc">종목별 날짜 순</option>
         <option value="change_desc">상승률 높은 순</option>
+        <option value="persistence_desc">지속력 점수 높은 순</option>
         <option value="cap_desc">시가총액 큰 순</option>
         <option value="name_asc">종목명 가나다순</option>
       </select>
@@ -2525,6 +2937,16 @@
           <ul class="briefing-list" id="marketBriefingPoints"></ul>
         </article>
       </div>
+      <div class="persist-legend" id="persistLegend" aria-label="지속력 등급 기준">
+        <span class="persist-legend-title">지속력 등급</span>
+        <span class="persist-badge p-a">A · 주도주</span>
+        <span class="persist-legend-note">68점↑ · 반복 등장 + TOP15·신고가 교차 검증</span>
+        <span class="persist-badge p-b">B · 관찰</span>
+        <span class="persist-legend-note">42점↑ · 재등장 또는 대형주 규모</span>
+        <span class="persist-badge p-c">C · 단발</span>
+        <span class="persist-legend-note">42점 미만 · 단일 관측 중심</span>
+        <span class="persist-legend-note">※ 기준일 포함 최근 10영업일 데이터로 자동 계산</span>
+      </div>
       <div class="awake-grid">
         <section class="compact-section">
           <div class="section-head">
@@ -2550,16 +2972,34 @@
       </div>
     </section>
 
+    <section class="rotation-panel" aria-label="최근 4주 테마 자금 순환">
+      <div class="rotation-head">
+        <div>
+          <h2>최근 4주 테마 자금 순환 <span class="rotation-sub">Sector Rotation</span></h2>
+          <p class="rotation-desc" id="rotationMeta">TOP15·신고가 상위 테마의 주간 비중 변화를 집계하고 있습니다.</p>
+        </div>
+        <div class="rotation-chips" id="rotationChips"></div>
+      </div>
+      <div class="rotation-body" id="rotationBody">
+        <div class="rotation-chart" id="rotationChart"></div>
+        <div class="rotation-legend" id="rotationLegend"></div>
+      </div>
+    </section>
+
     <section class="company-panel analysis-dock" aria-label="업체 현황">
       <div class="company-head">
         <div>
           <p class="eyebrow">Company Drilldown</p>
-          <h2 class="company-title" id="companyTitle">업체 현황</h2>
+          <div class="company-title-row">
+            <h2 class="company-title" id="companyTitle">업체 현황</h2>
+            <span class="persist-badge persist-lg" id="companyGrade" hidden></span>
+          </div>
           <p class="company-subtitle" id="companySubtitle">위 TOP15·신고가·주도주 후보에서 종목을 선택하면 최근 실적, 투자포인트, 차트, 관측 히스토리를 이어서 봅니다.</p>
         </div>
-        <div>
+        <div class="company-head-tools">
           <input class="control" id="companySearch" list="companyList" type="search" placeholder="업체 현황 종목 검색" />
           <datalist id="companyList"></datalist>
+          <button class="brief-copy-btn" type="button" id="copyBriefBtn">📋 AI 회의실용 브리프 복사</button>
         </div>
       </div>
       <div class="company-grid">
@@ -2701,6 +3141,8 @@
       AWAKEPLUS 원문: awakeplus/raw · 누적 데이터: awakeplus/data · GitHub Actions로 장 마감 후 자동 업데이트
     </footer>
   </main>
+
+  <div class="brief-toast" id="briefToast" role="status" aria-live="polite"></div>
 
   <div class="chart-modal" id="chartModal" aria-hidden="true">
     <div class="chart-modal-card" role="dialog" aria-modal="true" aria-labelledby="chartModalTitle">
@@ -3182,6 +3624,7 @@
       marketRows = mergeRows(rawRows);
       datesAsc = [...new Set(marketRows.map((row) => row.date))].sort();
       dates = [...datesAsc].reverse();
+      persistenceIndex = buildPersistenceIndex(marketRows);
     }
 
     let selectedCompany = "";
@@ -3201,6 +3644,11 @@
         return (!q || haystack.includes(q)) && (!theme || row.themes.includes(theme));
       });
       return rows.sort((a, b) => {
+        if (sortSelect.value === "persistence_desc") {
+          const aInfo = persistenceOf(a);
+          const bInfo = persistenceOf(b);
+          return (bInfo?.score || 0) - (aInfo?.score || 0) || b.date.localeCompare(a.date) || b.change - a.change || a.name.localeCompare(b.name, "ko");
+        }
         if (sortSelect.value === "change_desc") return b.change - a.change || a.rank - b.rank;
         if (sortSelect.value === "cap_desc") return String(b.cap).localeCompare(String(a.cap), "ko") || b.change - a.change;
         if (sortSelect.value === "name_date_desc") return a.name.localeCompare(b.name, "ko") || b.date.localeCompare(a.date) || a.rank - b.rank || b.change - a.change;
@@ -3261,12 +3709,99 @@
       return new Set([...groupByName().entries()].filter(([, rows]) => new Set(rows.map((row) => row.date)).size >= 2).map(([name]) => name));
     }
 
+    const PERSISTENCE_WINDOW = 10;
+    const PERSISTENCE_THRESHOLDS = { A: 68, B: 42 };
+    const ROTATION_COLORS = ["#3ecf8e", "#7c8cf8", "#f4b000", "#38bdf8", "#c084fc", "#fb7185"];
+    const ROTATION_OTHER_COLOR = "#64748b";
+    let persistenceIndex = new Map();
+
+    function parseKoreanAmount(value) {
+      const text = String(value || "").replace(/\s+/g, "");
+      const match = text.match(/^([0-9][0-9,]*(?:\.[0-9]+)?)(조|억)$/);
+      if (!match) return null;
+      const number = Number.parseFloat(match[1].replace(/,/g, ""));
+      if (!Number.isFinite(number)) return null;
+      return match[2] === "조" ? number * 10000 : number;
+    }
+
+    function persistenceGrade(score) {
+      if (score >= PERSISTENCE_THRESHOLDS.A) return { grade: "A", label: "A · 주도주", className: "p-a" };
+      if (score >= PERSISTENCE_THRESHOLDS.B) return { grade: "B", label: "B · 관찰", className: "p-b" };
+      return { grade: "C", label: "C · 단발", className: "p-c" };
+    }
+
+    function buildPersistenceIndex(rows) {
+      const index = new Map();
+      const dateIndex = new Map(datesAsc.map((date, i) => [date, i]));
+      groupByName(rows).forEach((items) => {
+        const sorted = [...items].sort((a, b) => a.date.localeCompare(b.date));
+        sorted.forEach((row) => {
+          const dateIdx = dateIndex.get(row.date);
+          if (dateIdx === undefined) return;
+          const windowDates = datesAsc.slice(Math.max(0, dateIdx - (PERSISTENCE_WINDOW - 1)), dateIdx + 1);
+          const windowSet = new Set(windowDates);
+          const windowRows = sorted.filter((item) => windowSet.has(item.date));
+          const appearanceDates = [...new Set(windowRows.map((item) => item.date))];
+          const appearances = appearanceDates.length;
+          const top15Days = new Set(windowRows.filter((item) => item.sourceKinds.includes("TOP15")).map((item) => item.date)).size;
+          const newhighDays = new Set(windowRows.filter((item) => item.sourceKinds.includes(K.high)).map((item) => item.date)).size;
+          const bothToday = windowRows.some((item) => item.sourceKinds.includes("TOP15") && item.sourceKinds.includes(K.high));
+          const recentDates = new Set(datesAsc.slice(Math.max(0, dateIdx - 2), dateIdx + 1));
+          const recentAppearances = appearanceDates.filter((date) => recentDates.has(date)).length;
+          const caps = windowRows.map((item) => parseKoreanAmount(item.cap)).filter((value) => value !== null);
+          const values = windowRows.map((item) => parseKoreanAmount(item.tradingValue)).filter((value) => value !== null);
+          const cap = caps.length ? Math.max(...caps) : null;
+          const tradingValue = values.length ? Math.max(...values) : null;
+          let score = Math.min(appearances, 6) * 7;
+          if (top15Days) score += 12;
+          if (newhighDays) score += 12;
+          if (bothToday) score += 10;
+          if (recentAppearances >= 1) score += 5;
+          if (recentAppearances >= 2) score += 6;
+          if (appearanceDates.includes(row.date)) score += 6;
+          if (cap !== null) score += cap >= 10000 ? 8 : cap >= 3000 ? 6 : cap >= 1000 ? 4 : 2;
+          if (tradingValue !== null) score += tradingValue >= 1000 ? 7 : tradingValue >= 300 ? 5 : tradingValue >= 100 ? 3 : 1;
+          score = Math.min(100, score);
+          const grade = persistenceGrade(score);
+          index.set(`${row.date}|${row.name}`, {
+            score,
+            grade: grade.grade,
+            label: grade.label,
+            className: grade.className,
+            appearances,
+            top15Days,
+            newhighDays,
+            bothToday,
+            recentAppearances,
+            windowDays: windowDates.length,
+            cap,
+            tradingValue
+          });
+        });
+      });
+      return index;
+    }
+
+    function persistenceOf(row) {
+      if (!row) return null;
+      if (row.persistence) return row.persistence;
+      return persistenceIndex.get(`${row.date}|${row.name}`) || null;
+    }
+
+    function persistBadge(row) {
+      const info = persistenceOf(row);
+      if (!info) return "";
+      const detail = `지속력 ${info.score}점 · 최근 ${info.windowDays}영업일 중 ${info.appearances}일 등장 · TOP15 ${info.top15Days}일 · ${K.high} ${info.newhighDays}일 · 최근 3영업일 ${info.recentAppearances}일`;
+      return `<span class="persist-badge ${info.className}" title="${escapeHtml(detail)}">${escapeHtml(info.label)}</span>`;
+    }
+
     function scoreRows(rows) {
       const allRepeats = repeatSet();
       return [...rows].map((row) => {
         const dateCount = new Set((groupByName().get(row.name) || []).map((item) => item.date)).size;
         const score = row.scoreBonus + Math.min(8, dateCount) + (row.change >= 29 ? 2 : 0) + (row.sourceKinds.length >= 2 ? 3 : 0);
-        return { ...row, score, dateCount, repeated: allRepeats.has(row.name) };
+        const persistence = persistenceOf(row);
+        return { ...row, score, dateCount, repeated: allRepeats.has(row.name), persistence, persistenceScore: persistence?.score || 0 };
       }).sort((a, b) => b.score - a.score || b.change - a.change || a.name.localeCompare(b.name, "ko"));
     }
 
@@ -3513,7 +4048,7 @@
       tapeModeButtons.forEach((button) => button.classList.toggle("active", button.dataset.tapeMode === tapeMode));
       const modeLabel = tapeMode === "top15" ? "TOP15" : tapeMode === "newhigh" ? K.high : "\uc804\uccb4";
       tableCount.textContent = `${modeLabel} ${tapeRows.length}${K.shown} \u00b7 TOP15 ${top15Count}${K.count} \u00b7 ${K.high} ${highCount}${K.count}`;
-      stockRows.innerHTML = tapeRows.length ? tapeRows.map((row) => `<tr><td class="stock-cell"><button class="stock-link-btn" type="button" data-stock="${escapeHtml(row.name)}">${escapeHtml(row.name)}</button><span>${escapeHtml(row.date)} \u00b7 ${escapeHtml(row.cap)}${row.tradingValue ? ` \u00b7 ${K.trading} ${escapeHtml(row.tradingValue)}` : ""}</span></td><td class="pct">${pct(row.change)}</td><td class="reason-cell"><div class="chips compact">${row.themes.map(themeChip).join("") || `<span class="chip">${K.noTheme}</span>`}</div><p>${escapeHtml(row.summary)}</p></td><td><div class="status-stack">${row.sourceKinds.map((kind) => `<span class="chip">${escapeHtml(kind)}</span>`).join("")}${repeated.has(row.name) ? `<span class="chip repeat">${K.repeat}</span>` : ""}${row.change >= 29 ? `<span class="chip report">${K.limit}</span>` : ""}${row.statusLabels.slice(0, 3).map((label) => `<span class="chip">${escapeHtml(label)}</span>`).join("")}</div></td></tr>`).join("") : `<tr><td colspan="4" class="muted">${modeLabel} 조건에 맞는 종목이 없습니다.</td></tr>`;
+      stockRows.innerHTML = tapeRows.length ? tapeRows.map((row) => `<tr><td class="stock-cell"><div class="stock-cell-top"><button class="stock-link-btn" type="button" data-stock="${escapeHtml(row.name)}">${escapeHtml(row.name)}</button>${persistBadge(row)}</div><span>${escapeHtml(row.date)} \u00b7 ${escapeHtml(row.cap)}${row.tradingValue ? ` \u00b7 ${K.trading} ${escapeHtml(row.tradingValue)}` : ""}</span></td><td class="pct">${pct(row.change)}</td><td class="reason-cell"><div class="chips compact">${row.themes.map(themeChip).join("") || `<span class="chip">${K.noTheme}</span>`}</div><p>${escapeHtml(row.summary)}</p></td><td><div class="status-stack">${row.sourceKinds.map((kind) => `<span class="chip">${escapeHtml(kind)}</span>`).join("")}${repeated.has(row.name) ? `<span class="chip repeat">${K.repeat}</span>` : ""}${row.change >= 29 ? `<span class="chip report">${K.limit}</span>` : ""}${row.statusLabels.slice(0, 3).map((label) => `<span class="chip">${escapeHtml(label)}</span>`).join("")}</div></td></tr>`).join("") : `<tr><td colspan="4" class="muted">${modeLabel} 조건에 맞는 종목이 없습니다.</td></tr>`;
       document.querySelectorAll(".stock-link-btn").forEach((button) => button.addEventListener("click", () => {
         selectedCompany = button.dataset.stock || "";
         companySearch.value = selectedCompany;
@@ -3579,14 +4114,14 @@
       document.querySelector("#dailyHighCount").textContent = `${signalDate || "-"} · ${highRows.length}${K.count}`;
       document.querySelector("#dailyTopList").innerHTML = topRows.slice(0, 15).map((row) => `
         <button type="button" class="dense-item pick-item" data-pick-stock="${escapeHtml(row.name)}">
-          <strong>${row.rank < 999 ? `${row.rank}. ` : ""}${escapeHtml(row.name)}</strong>
+          <strong class="name-with-badge"><span>${row.rank < 999 ? `${row.rank}. ` : ""}${escapeHtml(row.name)}</span>${persistBadge(row)}</strong>
           <p>${escapeHtml(row.themes.slice(0, 2).join(" \u00b7 ") || K.noTheme)} \u00b7 ${escapeHtml(row.summary)}</p>
           <span class="pct">${pct(row.change)}</span>
         </button>
       `).join("") || `<div class="dense-item"><p>${signalDate || "-"} TOP15 데이터가 없습니다.</p></div>`;
       document.querySelector("#dailyHighList").innerHTML = highRows.slice(0, 15).map((row) => `
         <button type="button" class="dense-item pick-item" data-pick-stock="${escapeHtml(row.name)}">
-          <strong>${escapeHtml(row.name)}</strong>
+          <strong class="name-with-badge"><span>${escapeHtml(row.name)}</span>${persistBadge(row)}</strong>
           <p>${escapeHtml(row.newhighType || K.high)} \u00b7 ${escapeHtml(row.themes[0] || K.noTheme)} \u00b7 ${escapeHtml(row.summary)}</p>
           <span class="pct">${pct(row.change)}</span>
         </button>
@@ -3614,9 +4149,9 @@
       });
       list.innerHTML = config.rows.slice(0, config.limit).map((row) => `
         <button type="button" class="dense-item pick-item" data-pick-stock="${escapeHtml(row.name)}">
-          <strong>${activeStatMode === "top15" && row.rank < 999 ? `${row.rank}. ` : ""}${escapeHtml(row.name)}</strong>
+          <strong class="name-with-badge"><span>${activeStatMode === "top15" && row.rank < 999 ? `${row.rank}. ` : ""}${escapeHtml(row.name)}</span>${persistBadge(row)}</strong>
           <p>${escapeHtml(row.date)} \u00b7 ${escapeHtml(row.sourceKind)} \u00b7 ${escapeHtml(row.themes.slice(0, 2).join(" \u00b7 ") || K.noTheme)} \u00b7 ${escapeHtml(row.summary)}</p>
-          <span class="pct">${activeStatMode === "candidate" ? `${K.score} ${row.score}` : pct(row.change)}</span>
+          <span class="pct">${activeStatMode === "candidate" ? `${K.score} ${row.score}${row.persistence ? ` \u00b7 지속력 ${row.persistence.score}` : ""}` : pct(row.change)}</span>
         </button>
       `).join("") || `<div class="dense-item"><p>${config.title} 데이터가 없습니다.</p></div>`;
       bindCompanyPickers(document.querySelector(".awake-stat-panel"));
@@ -3633,19 +4168,19 @@
       document.querySelector("#awakeSubtitle").textContent = data.generated_at ? `${K.update}: ${data.generated_at} \u00b7 \ud604\uc7ac \ud544\ud130 \uae30\uc900\uc73c\ub85c \ubaa8\ub4e0 \uc601\uc5ed\uc744 \uc7ac\uc9d1\uacc4\ud588\uc2b5\ub2c8\ub2e4.` : "\uc218\uc9d1 \ub370\uc774\ud130\uac00 \uc544\uc9c1 \uc5c6\uc2b5\ub2c8\ub2e4.";
       document.querySelector("#awakeScores").innerHTML = renderDateGroups(
         scored,
-        (row) => `<button type="button" class="score-item pick-item" data-pick-stock="${escapeHtml(row.name)}"><strong>${escapeHtml(row.name)}</strong><span class="score-badge">${row.score}</span><p>${escapeHtml(row.sourceKind)} \u00b7 ${row.themes.slice(0, 2).map(escapeHtml).join(" \u00b7 ") || K.noTheme} \u00b7 ${row.dateCount}${K.days} \ub4f1\uc7a5</p></button>`,
+        (row) => `<button type="button" class="score-item pick-item" data-pick-stock="${escapeHtml(row.name)}"><strong>${escapeHtml(row.name)}</strong><span class="score-badge" title="주도주 점수">${row.score}</span><span class="persist-cell">${persistBadge(row)}</span><p>${escapeHtml(row.sourceKind)} \u00b7 ${row.themes.slice(0, 2).map(escapeHtml).join(" \u00b7 ") || K.noTheme} \u00b7 ${row.dateCount}${K.days} \ub4f1\uc7a5${row.persistence ? ` \u00b7 \uc9c0\uc18d\ub825 ${row.persistence.score}\uc810` : ""}</p></button>`,
         `<div class="dense-item"><p>\ud6c4\ubcf4 \ub370\uc774\ud130\uac00 \uc5c6\uc2b5\ub2c8\ub2e4.</p></div>`,
         dateSelect.value === "all" ? 8 : 12
       );
       document.querySelector("#awakeTop15").innerHTML = renderDateGroups(
         topRows,
-        (row) => `<button type="button" class="dense-item pick-item" data-pick-stock="${escapeHtml(row.name)}"><strong>${row.rank < 999 ? `${row.rank}. ` : ""}${escapeHtml(row.name)}</strong><p>${row.themes.map(escapeHtml).join(" \u00b7 ") || K.noTheme} \u00b7 ${escapeHtml(row.summary)}</p><span class="pct">${pct(row.change)}</span></button>`,
+        (row) => `<button type="button" class="dense-item pick-item" data-pick-stock="${escapeHtml(row.name)}"><strong class="name-with-badge"><span>${row.rank < 999 ? `${row.rank}. ` : ""}${escapeHtml(row.name)}</span>${persistBadge(row)}</strong><p>${row.themes.map(escapeHtml).join(" \u00b7 ") || K.noTheme} \u00b7 ${escapeHtml(row.summary)}</p><span class="pct">${pct(row.change)}</span></button>`,
         `<div class="dense-item"><p>\uc120\ud0dd \uae30\uc900 TOP15 \ub370\uc774\ud130\uac00 \uc5c6\uc2b5\ub2c8\ub2e4.</p></div>`,
         15
       );
       document.querySelector("#awakeNewhigh").innerHTML = renderDateGroups(
         highRows,
-        (row) => `<button type="button" class="dense-item pick-item" data-pick-stock="${escapeHtml(row.name)}"><strong>${escapeHtml(row.name)}</strong><p>${escapeHtml(row.themes[0] || K.noTheme)} \u00b7 ${escapeHtml(row.newhighType || K.high)} \u00b7 ${escapeHtml(row.summary)}</p><span class="pct">${pct(row.change)}</span></button>`,
+        (row) => `<button type="button" class="dense-item pick-item" data-pick-stock="${escapeHtml(row.name)}"><strong class="name-with-badge"><span>${escapeHtml(row.name)}</span>${persistBadge(row)}</strong><p>${escapeHtml(row.themes[0] || K.noTheme)} \u00b7 ${escapeHtml(row.newhighType || K.high)} \u00b7 ${escapeHtml(row.summary)}</p><span class="pct">${pct(row.change)}</span></button>`,
         `<div class="dense-item"><p>\uc120\ud0dd \uae30\uc900 ${K.high} \ub370\uc774\ud130\uac00 \uc5c6\uc2b5\ub2c8\ub2e4.</p></div>`,
         15
       );
@@ -3765,9 +4300,22 @@
       const results = uniqueTexts(rows.map((row) => row.recentResults), 5);
       const top15Count = rows.filter((row) => row.sourceKinds.includes("TOP15")).length;
       const highCount = rows.filter((row) => row.sourceKinds.includes(K.high)).length;
-      const signalText = [`TOP15 ${top15Count}`, `${K.high} ${highCount}`, `${K.score} ${scored?.score || 0}`].join(" \u00b7 ");
+      const persistInfo = persistenceOf(latest);
+      const signalText = [`TOP15 ${top15Count}`, `${K.high} ${highCount}`, `${K.score} ${scored?.score || 0}`, persistInfo ? `\uc9c0\uc18d\ub825 ${persistInfo.grade} ${persistInfo.score}` : ""].filter(Boolean).join(" \u00b7 ");
 
       document.querySelector("#companyTitle").textContent = `${name} \uc5c5\uccb4 \ud604\ud669`;
+      const gradeBadge = document.querySelector("#companyGrade");
+      if (gradeBadge) {
+        if (persistInfo) {
+          gradeBadge.className = `persist-badge persist-lg ${persistInfo.className}`;
+          gradeBadge.textContent = `${persistInfo.label} \u00b7 ${persistInfo.score}\uc810`;
+          gradeBadge.title = `\uc9c0\uc18d\ub825 ${persistInfo.score}\uc810 \u00b7 \ucd5c\uadfc ${persistInfo.windowDays}\uc601\uc5c5\uc77c \uc911 ${persistInfo.appearances}\uc77c \ub4f1\uc7a5 \u00b7 TOP15 ${persistInfo.top15Days}\uc77c \u00b7 ${K.high} ${persistInfo.newhighDays}\uc77c`;
+          gradeBadge.hidden = false;
+        } else {
+          gradeBadge.textContent = "";
+          gradeBadge.hidden = true;
+        }
+      }
       document.querySelector("#companySubtitle").textContent = rows.length ? `${rows.length}${K.count} \uad00\uce21 \u00b7 \ucd5c\uadfc ${latest.date} \u00b7 ${latest.sourceKind}` : "\uc120\ud0dd\ud55c \uc885\ubaa9\uc758 \ub204\uc801 \uad00\uce21 \ub370\uc774\ud130\uac00 \uc5c6\uc2b5\ub2c8\ub2e4.";
       document.querySelector("#companyThemes").innerHTML = themes.slice(0, 8).map(themeChip).join("") || `<span class="chip">${K.noTheme}</span>`;
       document.querySelector("#companyLatest").textContent = latest ? latest.date : "-";
@@ -3780,6 +4328,227 @@
       document.querySelector("#companyPoints").innerHTML = points.length ? points.map((point) => `<li>${escapeHtml(point)}</li>`).join("") : `<li>\ud22c\uc790\ud3ec\uc778\ud2b8 \ub370\uc774\ud130\uac00 \uc544\uc9c1 \uc5c6\uc2b5\ub2c8\ub2e4.</li>`;
       document.querySelector("#companyResults").innerHTML = results.length ? results.map((item) => `<li>${escapeHtml(item)}</li>`).join("") : `<li>\ucd5c\uadfc \uc2e4\uc801 \ub370\uc774\ud130\uac00 \uc544\uc9c1 \uc5c6\uc2b5\ub2c8\ub2e4.</li>`;
       document.querySelector("#companyTimeline").innerHTML = rows.slice(0, 10).map((row) => `<li><strong>${escapeHtml(row.date)}</strong> \u00b7 ${escapeHtml(row.sourceKind)} \u00b7 <span class="pct">${pct(row.change)}</span><br>${escapeHtml(row.summary)}</li>`).join("") || `<li>${K.noData}</li>`;
+    }
+
+    function getRotationWeeks() {
+      const weeks = [];
+      for (let w = 0; w < 4; w += 1) {
+        const end = datesAsc.length - 5 * w;
+        const start = Math.max(0, end - 5);
+        if (end <= 0) break;
+        weeks.push(datesAsc.slice(start, end));
+      }
+      return weeks.reverse();
+    }
+
+    function computeThemeRotation() {
+      const weeks = getRotationWeeks();
+      if (weeks.length < 2) return null;
+      const weekStats = weeks.map((dateList) => {
+        const allowed = new Set(dateList);
+        const counts = new Map();
+        let total = 0;
+        marketRows.forEach((row) => {
+          if (!allowed.has(row.date)) return;
+          row.themes.forEach((theme) => {
+            counts.set(theme, (counts.get(theme) || 0) + 1);
+            total += 1;
+          });
+        });
+        return { dates: dateList, counts, total };
+      });
+      const totals = new Map();
+      weekStats.forEach(({ counts }) => counts.forEach((count, theme) => totals.set(theme, (totals.get(theme) || 0) + count)));
+      const topThemes = [...totals.entries()]
+        .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "ko"))
+        .slice(0, 6)
+        .map(([theme]) => theme);
+      const colors = new Map(topThemes.map((theme, index) => [theme, ROTATION_COLORS[index % ROTATION_COLORS.length]]));
+      colors.set("기타", ROTATION_OTHER_COLOR);
+      const weeksOut = weekStats.map(({ dates: dateList, counts, total }) => {
+        const shares = topThemes.map((theme) => (total ? ((counts.get(theme) || 0) / total) * 100 : 0));
+        const topSum = shares.reduce((sum, value) => sum + value, 0);
+        return {
+          dates: dateList,
+          total,
+          entries: [
+            ...topThemes.map((theme, index) => ({ theme, share: shares[index], count: counts.get(theme) || 0 })),
+            { theme: "기타", share: Math.max(0, 100 - topSum), count: Math.max(0, total - topThemes.reduce((sum, theme) => sum + (counts.get(theme) || 0), 0)) }
+          ]
+        };
+      });
+      const prevStat = weekStats[weekStats.length - 2];
+      const curStat = weekStats[weekStats.length - 1];
+      const themeSet = new Set([...prevStat.counts.keys(), ...curStat.counts.keys()]);
+      const deltas = [...themeSet].map((theme) => {
+        const prevShare = prevStat.total ? ((prevStat.counts.get(theme) || 0) / prevStat.total) * 100 : 0;
+        const curShare = curStat.total ? ((curStat.counts.get(theme) || 0) / curStat.total) * 100 : 0;
+        return { theme, delta: curShare - prevShare, prevShare, curShare };
+      }).sort((a, b) => b.delta - a.delta || a.theme.localeCompare(b.theme, "ko"));
+      return { weeks: weeksOut, topThemes, colors, deltas };
+    }
+
+    function renderRotation() {
+      const chart = document.querySelector("#rotationChart");
+      const legend = document.querySelector("#rotationLegend");
+      const chips = document.querySelector("#rotationChips");
+      const meta = document.querySelector("#rotationMeta");
+      if (!chart || !legend || !chips || !meta) return;
+      const rotation = computeThemeRotation();
+      if (!rotation) {
+        chart.innerHTML = `<div class="rotation-empty">최근 4주 테마 순환을 계산할 만큼의 거래일 데이터가 부족합니다.</div>`;
+        legend.innerHTML = "";
+        chips.innerHTML = "";
+        meta.textContent = "TOP15·신고가 데이터가 2주 이상 쌓이면 주간 테마 비중이 표시됩니다.";
+        return;
+      }
+      const { weeks, colors, deltas } = rotation;
+      const lastIndex = weeks.length - 1;
+      const firstDate = weeks[0].dates[0] || datesAsc[0] || "";
+      const lastDate = weeks[lastIndex].dates[weeks[lastIndex].dates.length - 1] || datesAsc[datesAsc.length - 1] || "";
+      meta.textContent = `기준일 ${lastDate} · 최근 ${weeks.length}주(영업일 5일 단위, ${firstDate} ~ ${lastDate}) · TOP15·신고가 테마 언급 비중`;
+      chart.innerHTML = weeks.map((week, weekIndex) => {
+        const label = `W-${lastIndex - weekIndex}`;
+        const start = week.dates[0] || "";
+        const end = week.dates[week.dates.length - 1] || "";
+        const range = start && end ? `${start.slice(5).replace("-", ".")}~${end.slice(5).replace("-", ".")}` : "-";
+        const segments = week.entries.filter((entry) => entry.share > 0).map((entry) => {
+          const color = colors.get(entry.theme) || ROTATION_OTHER_COLOR;
+          const shareText = `${entry.share.toFixed(1)}%`;
+          const title = `${label} ${range} · ${entry.theme} ${shareText} (${entry.count}건 / ${week.total}건)`;
+          const isOther = entry.theme === "기타";
+          const labelHtml = entry.share >= 7.5 ? `<span>${escapeHtml(entry.theme)} ${shareText}</span>` : "";
+          return `<div class="rotation-seg ${isOther ? "other" : ""}" style="width:${entry.share.toFixed(2)}%;background:${color}" title="${escapeHtml(title)}">${labelHtml}</div>`;
+        }).join("");
+        return `<div class="rotation-row${weekIndex === lastIndex ? " current" : ""}">
+          <div class="rotation-week"><strong>${label}</strong><span>${escapeHtml(range)}</span></div>
+          <div class="rotation-track" role="img" aria-label="${label} 테마 비중 ${range}">${segments}</div>
+        </div>`;
+      }).join("");
+      const currentWeek = weeks[lastIndex];
+      const prevWeek = weeks[lastIndex - 1];
+      legend.innerHTML = `<div class="rotation-legend-head">W0 비중 · W-1 대비</div>` + currentWeek.entries.map((entry) => {
+        const prevEntry = prevWeek.entries.find((item) => item.theme === entry.theme);
+        const prevShare = prevEntry ? prevEntry.share : 0;
+        const delta = entry.share - prevShare;
+        const deltaClass = delta > 0.05 ? "up" : delta < -0.05 ? "down" : "flat";
+        const deltaText = `${delta > 0 ? "+" : ""}${delta.toFixed(1)}%p`;
+        return `<div class="rotation-legend-item">
+          <span class="rotation-swatch" style="background:${colors.get(entry.theme) || ROTATION_OTHER_COLOR}"></span>
+          <span class="rotation-legend-name">${escapeHtml(entry.theme)}</span>
+          <span class="rotation-legend-share">${entry.share.toFixed(1)}%</span>
+          <span class="rotation-legend-delta ${deltaClass}">${deltaText}</span>
+        </div>`;
+      }).join("");
+      const inflow = deltas.find((item) => item.delta > 0.05);
+      const outflow = [...deltas].reverse().find((item) => item.delta < -0.05);
+      chips.innerHTML = [
+        inflow
+          ? `<span class="rotation-chip inflow" title="전주 대비 비중 증가 ${inflow.prevShare.toFixed(1)}% → ${inflow.curShare.toFixed(1)}%"><span>유입 테마</span><b>${escapeHtml(inflow.theme)}</b><span>${inflow.delta >= 0 ? "+" : ""}${inflow.delta.toFixed(1)}%p</span></span>`
+          : `<span class="rotation-chip"><span>유입 테마</span><b>없음</b></span>`,
+        outflow
+          ? `<span class="rotation-chip outflow" title="전주 대비 비중 감소 ${outflow.prevShare.toFixed(1)}% → ${outflow.curShare.toFixed(1)}%"><span>이탈 테마</span><b>${escapeHtml(outflow.theme)}</b><span>${outflow.delta.toFixed(1)}%p</span></span>`
+          : `<span class="rotation-chip"><span>이탈 테마</span><b>없음</b></span>`
+      ].join("");
+    }
+
+    function buildCompanyBrief(name) {
+      const rows = rowsForCompany(name);
+      const latest = rows[0];
+      if (!latest) return "";
+      const themes = [...new Set(rows.flatMap((row) => row.themes))];
+      const info = persistenceOf(latest);
+      const points = uniqueTexts(rows.map((row) => row.summary), 6);
+      const results = uniqueTexts(rows.map((row) => row.recentResults), 5);
+      const cap = latest.cap && latest.cap !== "-" ? latest.cap : "-";
+      const trading = latest.tradingValue || "-";
+      const gradeText = info ? `${info.label} (${info.score}점)` : "-";
+      const lines = [
+        `# ${name} 종목 브리프`,
+        "",
+        `- **종목명**: ${name}`,
+        `- **테마**: ${themes.join(", ") || K.noTheme}`,
+        `- **지속력 등급**: ${gradeText}`,
+        `- **최근 관측일**: ${latest.date} · 상승률 ${pct(latest.change)}`,
+        `- **시가총액**: ${cap} · **거래대금**: ${trading}`,
+        "",
+        "## 최근 실적",
+        ...(results.length ? results.map((item) => `- ${item}`) : ["- 데이터 없음"]),
+        "",
+        "## 투자포인트",
+        ...(points.length ? points.map((item) => `- ${item}`) : ["- 데이터 없음"]),
+        "",
+        "## 최근 관측 히스토리 (최근 5건)",
+        ...(rows.slice(0, 5).map((row, index) => `${index + 1}. ${row.date} · ${row.sourceKind} · ${pct(row.change)} — ${row.summary}`))
+      ];
+      return lines.join("\n");
+    }
+
+    async function copyTextToClipboard(text) {
+      if (navigator.clipboard && window.isSecureContext) {
+        try {
+          await navigator.clipboard.writeText(text);
+          return true;
+        } catch (error) {
+          // 권한 거부 등은 아래 textarea 폴백으로 이어서 시도한다.
+        }
+      }
+      const textarea = document.createElement("textarea");
+      textarea.value = text;
+      textarea.setAttribute("readonly", "");
+      textarea.style.position = "fixed";
+      textarea.style.top = "0";
+      textarea.style.left = "-9999px";
+      textarea.style.opacity = "0";
+      document.body.appendChild(textarea);
+      textarea.focus();
+      textarea.select();
+      let copied = false;
+      try {
+        copied = document.execCommand("copy");
+      } catch (error) {
+        copied = false;
+      }
+      textarea.remove();
+      return copied;
+    }
+
+    let briefToastTimer = 0;
+    let briefButtonTimer = 0;
+
+    function showBriefToast(message, tone = "") {
+      const toast = document.querySelector("#briefToast");
+      if (!toast) return;
+      toast.textContent = message;
+      toast.className = `brief-toast show ${tone}`.trim();
+      window.clearTimeout(briefToastTimer);
+      briefToastTimer = window.setTimeout(() => { toast.className = `brief-toast ${tone}`.trim(); }, 2600);
+    }
+
+    async function handleCopyBrief() {
+      const button = document.querySelector("#copyBriefBtn");
+      const name = selectedCompany || companySearch.value.trim();
+      const brief = name ? buildCompanyBrief(name) : "";
+      if (!brief) {
+        showBriefToast("복사할 종목 브리프가 없습니다.", "error");
+        return;
+      }
+      const copied = await copyTextToClipboard(brief);
+      if (copied) {
+        if (button) {
+          if (!button.dataset.idleLabel) button.dataset.idleLabel = button.textContent;
+          button.classList.add("copied");
+          button.textContent = "복사됨! AI 전략 회의실에 붙여넣으세요";
+          window.clearTimeout(briefButtonTimer);
+          briefButtonTimer = window.setTimeout(() => {
+            button.classList.remove("copied");
+            button.textContent = button.dataset.idleLabel || "📋 AI 회의실용 브리프 복사";
+          }, 2600);
+        }
+        showBriefToast(`${name} 브리프 복사됨! AI 전략 회의실에 붙여넣으세요`);
+      } else {
+        showBriefToast("클립보드 복사에 실패했습니다. 브라우저 권한을 확인해 주세요.", "error");
+      }
     }
 
     function renderAll() {
@@ -3802,6 +4571,7 @@
       renderAwakeplus(rows);
       renderDailySignal();
       renderMarketBriefing(rows);
+      renderRotation();
       renderCompany();
     }
 
@@ -3838,6 +4608,7 @@
         renderCompany();
       }
     });
+    document.querySelector("#copyBriefBtn")?.addEventListener("click", handleCopyBrief);
     document.querySelector("#chartModalClose")?.addEventListener("click", closeChartModal);
     document.querySelector("#chartModal")?.addEventListener("click", (event) => {
       if (event.target.id === "chartModal") closeChartModal();
