@@ -1017,6 +1017,53 @@
       font-size: 11px;
     }
 
+    .chart-fallback-wrap {
+      display: grid;
+      gap: 8px;
+    }
+
+    .chart-fallback {
+      display: grid;
+      gap: 6px;
+      padding: 10px;
+      border: 1px dashed var(--line-strong);
+      border-radius: 7px;
+      background: #0f1216;
+    }
+
+    .chart-fallback-title {
+      color: var(--ink);
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .chart-fallback-svg {
+      width: 100%;
+      height: auto;
+      min-height: 110px;
+      color: var(--green);
+    }
+
+    .chart-fallback-svg.down {
+      color: var(--red);
+    }
+
+    .chart-fallback-axis {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 4px 10px;
+      color: var(--muted);
+      font-family: "JetBrains Mono", "SFMono-Regular", Consolas, monospace;
+      font-size: 11px;
+    }
+
+    .chart-fallback-note {
+      color: var(--muted);
+      font-size: 11px;
+      line-height: 1.45;
+    }
+
     .chart-modal {
       position: fixed;
       inset: 0;
@@ -3150,7 +3197,7 @@
         <div class="chart-modal-title" id="chartModalTitle">차트 확대</div>
         <button class="chart-modal-close" type="button" id="chartModalClose" aria-label="차트 닫기">×</button>
       </div>
-      <img id="chartModalImage" alt="확대 차트" />
+      <img id="chartModalImage" alt="확대 차트" referrerpolicy="no-referrer" />
     </div>
   </div>
 <script>
@@ -3249,296 +3296,734 @@
     }
 
 
+    // 종목명 → 6자리 종목코드 (네이버 증권 종목 목록 기준 · 2026-12-20 갱신 · 상호변경 종목 별칭 포함)
+    // 수집 스크립트가 data/stock_codes.json과 awakeplus_data의 stock_codes로 최신 매핑을 함께 내려준다.
     const STOCK_CODE_MAP = {
-      "\uc0bc\uc131\uc804\uc790": "005930",
-      "SK\ud558\uc774\ub2c9\uc2a4": "000660",
-      "SK\uc2a4\ud018\uc5b4": "402340",
-      "SK": "034730",
-      "\uc0bc\uc131\ubb3c\uc0b0": "028260",
-      "\uc0bc\uc131\ubc14\uc774\uc624\ub85c\uc9c1\uc2a4": "207940",
-      "\uc0bc\uc131\ud654\uc7ac": "000810",
-      "\uc0bc\uc131SDI": "006400",
-      "\uc0bc\uc131\uc804\uae30": "009150",
-      "\uc2e0\ud55c\uc9c0\uc8fc": "055550",
-      "KB\uae08\uc735": "105560",
-      "\ubbf8\ub798\uc5d0\uc14b\uc0dd\uba85": "085620",
-      "\ud604\ub300\ubc31\ud654\uc810": "069960",
-      "\uc2e0\uc138\uacc4": "004170",
-      "\ub86f\ub370\uc1fc\ud551": "023530",
-      "\ub300\ud55c\ud56d\uacf5": "003490",
-      "KCC": "002380",
-      "\uae08\ud638\uac74\uc124": "002990",
-      "\ub0a8\ud654\ud1a0\uac74": "091590",
-      "\ub0a8\ud654\uc0b0\uc5c5": "111710",
-      "\ubcf4\ud574\uc591\uc870": "000890",
-      "\uad6d\uc21c\ub2f9": "043650",
-      "\uc54c\ud14c\uc624\uc820": "196170",
-      "\ud3a9\ud2b8\ub860": "087010",
-      "\uc140\ud2b8\ub9ac\uc628": "068270",
-      "\ub9ac\uac00\ucf10\ubc14\uc774\uc624": "141080",
-      "\ud55c\uc62c\ubc14\uc774\uc624\ud30c\ub9c8": "009420",
-      "\uc62c\ub9ad\uc2a4": "226950",
-      "\uc5d0\uc774\ud504\ub9b4\ubc14\uc774\uc624": "397030",
-      "\uc5d8\uc564\uc528\ubc14\uc774\uc624": "290650",
-      "\uae30\uac00\ube44\uc2a4": "420770",
-      "\uc2ec\ud14d": "222800",
-      "\ub300\ub355\uc804\uc790": "353200",
-      "\uc81c\uc8fc\ubc18\ub3c4\uccb4": "080220",
-      "\ud55c\ubbf8\ubc18\ub3c4\uccb4": "042700",
-      "\uc6d0\uc775IPS": "240810",
-      "\ud53c\uc5d0\uc2a4\ucf00\uc774": "319660",
-      "\uc720\uc9c4\ud14c\ud06c": "084370",
-      "\uc778\ud14d\ud50c\ub7ec\uc2a4": "064290",
-      "\ucf54\ub9ac\uc544\uc368\ud0a4\ud2b8": "007810",
-      "\ucf54\ubbf8\ucf54": "183300",
-      "\ud2f0\uc5d0\uc2a4\uc774": "131290",
-      "\ucf00\uc774\uc528\ud14d": "281820",
-      "\ud558\ub098\ub9c8\uc774\ud06c\ub860": "067310",
-      "\uc5d0\uc774\ud329\ud2b8": "200470",
-      "\uc544\uc2a4\ud50c\ub85c": "159010",
-      "\ud14c\uc2a4": "095610",
-      "\ud55c\ucf10": "457370",
-      "\ub85c\ubcf4\uc2a4\ud0c0": "090360",
-      "\uacc4\uc591\uc804\uae30": "012200",
-      "\ub85c\ud0b7\ud5ec\uc2a4\ucf00\uc5b4": "376900",
-      "\uc0bc\ucc9c\ub2f9\uc81c\uc57d": "000250",
-      "\ub808\ubaac\ud5ec\uc2a4\ucf00\uc5b4": "294140",
-      "\ud55c\uc6b8\ubc18\ub3c4\uccb4": "320000",
-      "\ud604\ub300\ud798\uc2a4": "460930",
-      "\ud765\uad6c\uc11d\uc720": "024060",
-      "\ud55c\uc77c\uc0ac\ub8cc": "005860",
-      "\uace0\ub824\uc0b0\uc5c5": "002140",
-      "\uae30\uac00\ub808\uc778": "049080",
-      "\uac00\ube44\uc544": "079940",
-      "\ubbf8\ub798\uc0dd\uba85\uc790\uc6d0": "218150",
-      "\uc190\uc624\uacf5": "066910",
-      "\uc0bc\uc775\uc81c\uc57d": "014950",
-      "\uc0d8\uc528\uc5d4\uc5d0\uc2a4": "252990",
-      "\uc790\uc774\uc5d0\uc2a4\uc564\ub514": "317400",
-      "\ucf00\uc774\uc544\uc774\uc5d4\uc5d1\uc2a4": "093320",
-      "\ube14\ub8e8\ucf64": "033560",
-      "\uc528\ud53c\uc2dc\uc2a4\ud15c": "413630",
-      "\uc5d1\uc2a4\uac8c\uc774\ud2b8": "356680",
-      "\uc640\uc774\uc81c\uc774\ub9c1\ud06c": "209640",
-      "\ub300\uba85\uc5d0\ub108\uc9c0": "389260",
-      "SK\uc774\ud130\ub2c9\uc2a4": "475150",
-      "SK\uc624\uc158\ud50c\ub79c\ud2b8": "100090",
-      "SK\ub124\ud2b8\uc6cd\uc2a4": "001740",
-      "SK\uc774\ub178\ubca0\uc774\uc158": "096770",
-      "HLB": "028300",
-      "HD\ud604\ub300\uc911\uacf5\uc5c5": "329180",
-      "\uad11\uc8fc\uc2e0\uc138\uacc4": "037710",
-      "\uace8\ud504\uc874\ud640\ub529\uc2a4": "121440",
-      "JW\uc2e0\uc57d": "067290",
-      "\ubaa8\ub098\ubbf8": "005360",
-      "\ub86f\ub370\ub80c\ud0c8": "089860",
-      "\ub3d9\ud654\uc57d\ud488": "000020",
-      "\uc194\ubcf8": "035610",
-      "가온전선": "000500",
-      "두산": "000150",
-      "레인보우로보틱스": "277810",
-      "로보티즈": "108490",
-      "브이엠": "089970",
-      "삼현": "437730",
-      "슈피겐코리아": "192440",
-      "에스피지": "058610",
-      "현대모비스": "012330",
-      "현대오토에버": "307950",
-      "현대차": "005380",
-      "화신정공": "126640",
+      "AK홀딩스": "006840",
+      "AP위성": "211270",
+      "BGF리테일": "282330",
+      "CJ ENM": "035760",
+      "DB": "012030",
+      "DB손해보험": "005830",
+      "DB하이텍": "000990",
+      "DN오토모티브": "007340",
+      "DSC인베스트먼트": "241520",
+      "DSR": "155660",
+      "DSR제강": "069730",
+      "F&F": "383220",
+      "GC메디아이": "032620",
       "GS": "078930",
       "GS건설": "006360",
-      "LG전자": "066570",
-      "SK텔레콤": "017670",
-      "삼성E&A": "028050",
-      "아이비김영": "339950",
-      "지엔씨에너지": "119850",
-      "한국타이어앤테크놀로지": "161390",
-      "DSR제강": "069730",
-      "HD현대에너지솔루션": "322000",
-      "LS ELECTRIC": "010120",
-      "OCI홀딩스": "010060",
-      "DSR": "155660",
-      "F&F": "383220",
+      "GS리테일": "007070",
+      "HD건설기계": "267270",
       "HD한국조선해양": "009540",
+      "HD현대": "267250",
+      "HD현대마린솔루션": "443060",
+      "HD현대에너지솔루션": "322000",
+      "HD현대일렉트릭": "267260",
+      "HD현대중공업": "329180",
+      "HLB": "028300",
+      "HLB글로벌": "003580",
+      "HLB바이오스텝": "278650",
+      "HLB생명과학": "067630",
+      "HLB이노베이션": "024850",
+      "HLB제약": "047920",
       "HL만도": "204320",
+      "HMM": "011200",
       "HPSP": "403870",
+      "HT로보틱스": "396300",
+      "IPARK현대산업개발": "294870",
+      "ISC": "095340",
+      "JW신약": "067290",
+      "JW홀딩스": "096760",
+      "JYP Ent.": "035900",
+      "KBI동양철관": "008970",
+      "KBI메탈": "024840",
+      "KB금융": "105560",
       "KB발해인프라": "415640",
+      "KCC": "002380",
+      "KH바텍": "060720",
       "KISCO홀딩스": "001940",
+      "KPX케미칼": "025000",
+      "KPX홀딩스": "092230",
       "KT&G": "033780",
       "LG": "003550",
       "LG생활건강": "051900",
       "LG씨엔에스": "064400",
+      "LG에너지솔루션": "373220",
       "LG유플러스": "032640",
       "LG이노텍": "011070",
+      "LG전자": "066570",
       "LG헬로비전": "037560",
+      "LG화학": "051910",
       "LIG디펜스앤에어로스페이스": "079550",
+      "LK삼양": "225190",
+      "LS": "006260",
+      "LS ELECTRIC": "010120",
+      "LS에코에너지": "229640",
+      "M83": "476080",
       "NAVER": "035420",
       "NC": "036570",
       "NHN": "181710",
+      "NHN KCP": "060250",
+      "NICE평가정보": "030190",
+      "OCI홀딩스": "010060",
+      "POSCO홀딩스": "005490",
       "PS일렉트로닉스": "332570",
+      "RFHIC": "218410",
+      "RF머트리얼즈": "327260",
+      "S-Oil": "010950",
+      "S-Oil우": "010955",
+      "SAMG엔터": "419530",
+      "SFA반도체": "036540",
+      "SGC에너지": "005090",
+      "SK": "034730",
+      "SKAI": "357880",
+      "SKC": "011790",
+      "SK네트웍스": "001740",
+      "SK디스커버리": "006120",
+      "SK스퀘어": "402340",
+      "SK아이이테크놀로지": "361610",
+      "SK오션플랜트": "100090",
+      "SK이노베이션": "096770",
+      "SK이터닉스": "475150",
+      "SK증권": "001510",
+      "SK텔레콤": "017670",
+      "SK하이닉스": "000660",
       "SM C&C": "048550",
+      "SV인베스트먼트": "289080",
+      "TCC스틸": "002710",
+      "TS트릴리온": "317240",
+      "가비아": "079940",
+      "가온전선": "000500",
+      "가온칩스": "399720",
       "강동씨앤엘": "198440",
+      "강원에너지": "114190",
+      "갤럭시아머니트리": "094480",
+      "계룡건설": "013580",
+      "계양전기": "012200",
+      "고려산업": "002140",
+      "고려신용정보": "049720",
+      "고려아연": "010130",
+      "고려제강": "002240",
+      "고스트스튜디오": "950190",
+      "골프존홀딩스": "121440",
+      "광전자": "017900",
+      "광주신세계": "037710",
+      "국보디자인": "066620",
+      "국순당": "043650",
+      "국제약품": "002720",
+      "그린리소스": "402490",
+      "글로벌테크놀로지": "486510",
+      "글로벌텍스프리": "204620",
+      "금강철강": "053260",
+      "금양그린파워": "282720",
+      "금호건설": "002990",
       "금호전기": "001210",
       "금호타이어": "073240",
+      "기가레인": "049080",
+      "기가비스": "420770",
       "기아": "000270",
       "까뮤이앤씨": "013700",
       "깨끗한나라": "004540",
+      "나노팀": "417010",
+      "나라스페이스테크놀로지": "478340",
       "나래나노텍": "137080",
+      "나무가": "190510",
+      "나우로보틱스": "459510",
+      "나이스디앤비": "130580",
+      "나이스정보통신": "036800",
+      "나인테크": "267320",
       "남광토건": "001260",
+      "남화산업": "111710",
+      "남화토건": "091590",
+      "네오사피엔스": "0161M0",
+      "네오셈": "253590",
+      "네오오토": "212560",
       "네오티스": "085910",
+      "네오팜": "092730",
       "네패스": "033640",
       "네패스아크": "330860",
+      "넥사다이내믹스": "351320",
+      "넥스아이": "493410",
+      "노랑풍선": "104620",
+      "노타": "486990",
+      "녹십자엠에스": "142280",
+      "녹십자웰빙": "234690",
+      "뉴로핏": "380550",
+      "뉴엔AI": "463020",
+      "뉴인텍": "012340",
+      "뉴파워프라즈마": "144960",
+      "뉴프렉스": "085670",
+      "다날": "064260",
+      "다비오": "0012G0",
       "다스코": "058730",
+      "다올투자증권": "030210",
+      "다우데이타": "032190",
       "달바글로벌": "483650",
+      "대덕전자": "353200",
+      "대륙제관": "004780",
+      "대림제지": "017650",
+      "대명에너지": "389260",
+      "대성산업": "128820",
       "대우건설": "047040",
       "대원": "007680",
       "대원강업": "000430",
+      "대원미디어": "048910",
+      "대원전선": "006340",
       "대정화금": "120240",
       "대주전자재료": "078600",
+      "대한전선": "001440",
+      "대한제강": "084010",
+      "대한항공": "003490",
+      "대화제약": "067080",
+      "더본코리아": "475560",
       "더블유게임즈": "192080",
+      "더즌": "462860",
+      "덕산넵코어스": "266690",
+      "덕성": "004830",
       "데이타솔루션": "263800",
+      "도화엔지니어링": "002150",
+      "동국산업": "005160",
+      "동국생명과학": "303810",
+      "동국제약": "086450",
+      "동아지질": "028100",
+      "동양고속": "084670",
       "동양파일": "228340",
       "동우팜투테이블": "088910",
       "동원개발": "013120",
+      "동일스틸럭스": "023790",
+      "동화기업": "025900",
+      "동화약품": "000020",
+      "두산": "000150",
       "두산로보틱스": "454910",
       "두산에너빌리티": "034020",
+      "두산테스나": "131970",
+      "두산퓨얼셀": "336260",
+      "듀켐바이오": "176750",
+      "드림시큐리티": "203650",
+      "드림텍": "192650",
+      "디씨엠": "024090",
+      "디아이": "003160",
       "디앤디파마텍": "347850",
+      "디지털대성": "068930",
+      "디케이락": "105740",
+      "디케이티": "290550",
+      "디티에스": "0015M0",
+      "라온시큐어": "042510",
       "라이콤": "388790",
+      "래블업": "0147B0",
+      "레메디": "387690",
+      "레몬헬스케어": "365660",
+      "레이언스": "228850",
+      "레인보우로보틱스": "277810",
+      "로보스타": "090360",
+      "로보티즈": "108490",
       "로스웰": "900260",
+      "로킷헬스케어": "376900",
+      "롯데렌탈": "089860",
+      "롯데쇼핑": "023530",
+      "롯데에너지머티리얼즈": "020150",
+      "롯데웰푸드": "280360",
+      "롯데케미칼": "011170",
+      "루닛": "328130",
+      "리가켐바이오": "141080",
+      "리노공업": "058470",
+      "리메드": "302550",
+      "리브스메드": "491000",
+      "마녀공장": "439090",
+      "마음AI": "377480",
+      "마이크로컨텍솔": "098120",
+      "마키나락스": "477850",
+      "매드업": "0039P0",
+      "매커스": "093520",
+      "맵스리얼티": "094800",
+      "머큐리": "100590",
       "메가스터디": "072870",
+      "메가터치": "446540",
+      "메드팩토": "235980",
+      "메리츠금융지주": "138040",
       "메카로": "241770",
+      "멜콘": "179880",
+      "명신산업": "009900",
       "모나리자": "012690",
+      "모나미": "005360",
       "미래산업": "025560",
+      "미래생명자원": "218150",
+      "미래에셋벤처투자": "100790",
+      "미래에셋생명": "085620",
+      "미래에셋증권": "006800",
+      "미코": "059090",
+      "미투온": "201490",
+      "바이브컴퍼니": "301300",
+      "바이오니아": "064550",
+      "바이오비쥬": "489460",
+      "박셀바이오": "323990",
+      "범한퓨얼셀": "382900",
+      "베뉴지": "019010",
+      "벡트": "457600",
+      "벡트로보틱스": "457600",
+      "보로노이": "310210",
+      "보원케미칼": "0010F0",
+      "보해양조": "000890",
+      "본느": "226340",
       "부국철강": "026940",
+      "뷰노": "338220",
+      "브릴스": "468670",
+      "브이엠": "089970",
+      "블루콤": "033560",
+      "비나텍": "126340",
+      "비보존 제약": "082800",
+      "비아트론": "141000",
+      "비에이치": "090460",
+      "비에이치아이": "083650",
       "비엠티": "086670",
+      "비츠로셀": "082920",
+      "비츠로테크": "042370",
       "빅솔론": "093190",
+      "빅웨이브로보틱스": "0035S0",
+      "빅텍": "065450",
+      "빙그레": "005180",
+      "빛과전자": "069540",
+      "빛샘전자": "072950",
+      "삐아": "451250",
+      "사람인": "143240",
       "사조씨푸드": "014710",
+      "산일전기": "062040",
       "삼기": "122350",
       "삼기에너지솔루션즈": "419050",
+      "삼미금속": "012210",
+      "삼성E&A": "028050",
+      "삼성SDI": "006400",
       "삼성공조": "006660",
+      "삼성물산": "028260",
+      "삼성바이오로직스": "207940",
       "삼성생명": "032830",
       "삼성에스디에스": "018260",
+      "삼성에피스홀딩스": "0126Z0",
+      "삼성전기": "009150",
+      "삼성전자": "005930",
+      "삼성전자우": "005935",
+      "삼성중공업": "010140",
+      "삼성화재": "000810",
+      "삼아알미늄": "006110",
+      "삼양바이오팜": "0120G0",
+      "삼양식품": "003230",
+      "삼영무역": "002810",
       "삼영전자": "005680",
+      "삼익제약": "014950",
+      "삼천당제약": "000250",
+      "삼천리": "004690",
+      "삼표시멘트": "038500",
+      "삼현": "437730",
       "삼현철강": "017480",
       "삼호개발": "010960",
       "삼화콘덴서": "001820",
+      "상상인": "038540",
+      "상지건설": "042940",
+      "샌즈랩": "411080",
+      "샘씨엔에스": "252990",
+      "샘표": "007540",
+      "샘표식품": "248170",
       "서산": "079650",
+      "서연이화": "200880",
+      "서울반도체": "046890",
+      "서진시스템": "178320",
+      "선도전기": "007610",
       "성호전자": "043260",
+      "세미파이브": "490470",
       "세보엠이씨": "011560",
+      "세아메카닉스": "396300",
+      "세코닉스": "053450",
+      "셀리드": "299660",
       "셀바스AI": "108860",
+      "셀트리온": "068270",
+      "소마젠": "950200",
+      "손오공": "066910",
+      "솔본": "035610",
+      "솔트룩스": "304100",
+      "수산아이앤티": "050960",
+      "슈프리마": "236200",
       "슈프리마에이치큐": "094840",
+      "슈피겐코리아": "192440",
       "스모트로닉": "066590",
+      "스카이랩스": "386380",
+      "스톰테크": "352090",
+      "스튜디오드래곤": "253450",
+      "스페코": "013810",
+      "스피어": "347700",
+      "시선AI": "340810",
+      "신라젠": "215600",
+      "신성델타테크": "065350",
+      "신성에스티": "416180",
+      "신세계": "004170",
+      "신스틸": "162300",
+      "신일제약": "012790",
+      "신풍제약": "019170",
+      "신한지주": "055550",
+      "신흥": "004080",
+      "실리콘투": "257720",
+      "심텍": "222800",
+      "심텍홀딩스": "036710",
       "싸이맥스": "160980",
+      "써니전자": "004770",
+      "쓰리빌리언": "394800",
+      "씨메스로보틱스": "475400",
+      "씨싸이트": "109670",
+      "씨어스": "458870",
       "씨이랩": "189330",
+      "씨젠": "096530",
+      "씨피시스템": "413630",
+      "아가방컴퍼니": "013990",
+      "아난티": "025980",
+      "아남전자": "008700",
+      "아로마티카": "0015N0",
+      "아리바이오랩": "261780",
+      "아모레퍼시픽": "090430",
       "아모텍": "052710",
       "아바텍": "149950",
       "아비코전자": "036010",
+      "아스플로": "159010",
+      "아시아나IDT": "267850",
+      "아시아나항공": "020560",
       "아이디피": "332370",
       "아이로보틱스": "066430",
+      "아이마켓코리아": "122900",
+      "아이비김영": "339950",
+      "아이씨에이치": "368600",
+      "아이씨티케이": "456010",
+      "아이앤씨": "052860",
       "아이크래프트": "052460",
+      "아이티센글로벌": "124500",
+      "아이티센엔텍": "010280",
+      "아이패밀리에스씨": "114840",
+      "아주IB투자": "027360",
+      "아진엑스텍": "059120",
+      "아톤": "158430",
       "안국약품": "001540",
+      "안랩": "053800",
+      "알멕": "354320",
+      "알지노믹스": "476830",
+      "알테오젠": "196170",
+      "알트": "459550",
+      "액스비스": "0011A0",
+      "앤로보틱스": "138360",
+      "양지사": "030960",
+      "에브리봇": "270660",
       "에스에이엠티": "031330",
       "에스엘": "005850",
+      "에스엠": "041510",
+      "에스엠벡셀": "010580",
+      "에스와이": "109610",
+      "에스원": "012750",
+      "에스텍": "069510",
+      "에스투더블유": "488280",
+      "에스티팜": "237690",
+      "에스팀": "458350",
+      "에스피소프트": "443670",
+      "에스피지": "058610",
+      "에어부산": "298690",
+      "에이디테크놀로지": "200710",
+      "에이비엘바이오": "298380",
+      "에이엘로봇": "471800",
+      "에이치브이엠": "295310",
+      "에이텀": "355690",
       "에이티넘인베스트": "021080",
+      "에이팩트": "200470",
+      "에이프릴바이오": "397030",
+      "에이플러스에셋": "244920",
+      "에이피알": "278470",
+      "에코앤드림": "101360",
+      "에코캡": "128540",
+      "에코프로": "086520",
+      "에코프로비엠": "247540",
+      "엑스게이트": "356680",
+      "엑시콘": "092870",
+      "엔에프씨": "265740",
+      "엔젠바이오": "354200",
+      "엔젤로보틱스": "455900",
+      "엔키화이트햇": "0091L0",
+      "엘리스": "0158S0",
+      "엘앤씨바이오": "290650",
+      "엘앤에프": "066970",
       "엘엠에스": "073110",
       "엘티씨": "170920",
+      "엠씨넥스": "097520",
+      "엠앤씨솔루션": "484870",
+      "엠에스바이오": "0013Y0",
+      "영광": "359410",
+      "영광와이케이엠씨": "345290",
+      "영풍": "000670",
       "예스티": "122640",
+      "오르비텍": "046120",
       "오리온홀딩스": "001800",
+      "오리콤": "010470",
+      "오브젠": "417860",
+      "오킨스전자": "080580",
+      "오파스넷": "173130",
       "온코닉테라퓨틱스": "476060",
+      "온타이드": "005320",
+      "올릭스": "226950",
+      "옵토닉스": "493260",
+      "와이씨": "232140",
+      "와이제이링크": "209640",
+      "와이즈버즈": "273060",
+      "와이즈플래닛컴퍼니": "0010S0",
       "와이지-원": "019210",
+      "우리금융지주": "316140",
+      "우리기술": "032820",
+      "우리기술투자": "041190",
+      "우리넷": "115440",
+      "우리로": "046970",
+      "워트": "396470",
+      "원익": "032940",
+      "원익IPS": "240810",
       "원익QnC": "074600",
       "원익홀딩스": "030530",
+      "원풍": "008370",
+      "웹케시": "053580",
+      "위닉스": "044340",
+      "위메이드맥스": "101730",
+      "윈스테크넷": "136540",
+      "윈팩": "097800",
+      "유니퀘스트": "077500",
+      "유니테크노": "241690",
+      "유수홀딩스": "000700",
+      "유신": "054930",
+      "유진테크": "084370",
+      "유한양행": "000100",
+      "이글루": "067920",
+      "이랜시스": "264850",
+      "이뮨온시아": "424870",
+      "이수스페셜티케미컬": "457190",
+      "이수페타시스": "007660",
       "이수화학": "005950",
+      "이엘씨": "041520",
       "이오테크닉스": "039030",
+      "인디에프": "014990",
       "인바디": "041830",
+      "인스피언": "465480",
+      "인제니아테라퓨틱스": "950260",
+      "인제니아테라퓨틱스(Reg.S)": "950260",
+      "인텍플러스": "064290",
+      "인텔리빅스": "420610",
       "인피니트헬스케어": "071200",
+      "일승": "333430",
+      "일진전기": "103590",
+      "자이에스앤디": "317400",
+      "자화전자": "033240",
+      "저스템": "417840",
+      "전진건설로봇": "079900",
+      "제너셈": "217190",
+      "제닉": "123330",
+      "제이브이엠": "054950",
+      "제이앤티씨": "204270",
+      "제이투케이바이오": "420570",
+      "제주반도체": "080220",
+      "제주항공": "089590",
+      "져스텍": "153890",
+      "조비": "001550",
+      "좋은사람들": "033340",
       "주성엔지니어링": "036930",
+      "지니언스": "263860",
+      "지슨": "446840",
+      "지씨지놈": "340450",
+      "지어소프트": "051160",
+      "지엔씨에너지": "119850",
       "지오엘리먼트": "311320",
+      "지투지바이오": "456160",
+      "지투파워": "388050",
+      "진양산업": "003780",
+      "진양폴리": "010640",
+      "진양홀딩스": "100250",
+      "진양화학": "051630",
+      "진에어": "272450",
+      "천일고속": "000650",
+      "카카오게임즈": "293490",
+      "카티스": "140430",
+      "카페24": "042000",
+      "컨텍": "451760",
       "컴퍼니케이": "307930",
       "케이뱅크": "279570",
+      "케이씨": "029460",
+      "케이씨텍": "281820",
+      "케이아이엔엑스": "093320",
+      "케이앤에스아이앤씨": "487400",
+      "케이엔알시스템": "199430",
       "케이엠더블유": "032500",
+      "코나아이": "052400",
+      "코난테크놀로지": "402030",
+      "코데즈컴바인": "047770",
+      "코리아써키트": "007810",
+      "코리안리": "003690",
+      "코메론": "049430",
+      "코미코": "183300",
+      "코미팜": "041960",
+      "코세스": "089890",
+      "코스리거글로벌": "043710",
+      "코스맥스": "192820",
+      "코스맥스비티아이": "044820",
       "코스맥스엔비티": "222040",
+      "코스메카코리아": "241710",
       "코스모로보틱스": "439960",
+      "코오롱티슈진": "950160",
+      "코웨이": "021240",
+      "코칩": "126730",
+      "쿠콘": "294570",
+      "큐로셀": "372320",
+      "큐리옥스바이오시스템즈": "445680",
+      "큐에스아이": "066310",
       "크라운제과": "264900",
+      "크래프톤": "259960",
       "크레오에스지": "040350",
+      "클래시스": "214150",
+      "클로봇": "466100",
+      "키다리스튜디오": "020120",
       "키스트론": "475430",
       "타이거일렉": "219130",
+      "탑코미디어": "134580",
       "태성": "323280",
+      "태양금속": "004100",
+      "테라뷰": "950250",
+      "테스": "095610",
       "테크윙": "089030",
+      "토마토시스템": "393210",
+      "토비스": "051360",
+      "티앤엘": "340570",
+      "티앤이코리아": "0053F0",
+      "티에스이": "131290",
+      "티에프이": "425420",
       "티엑스알로보틱스": "484810",
+      "티엘비": "356860",
+      "티엠씨": "217590",
+      "티이엠씨": "425040",
+      "파두": "440110",
       "파마리서치": "214450",
-      "파크시스템스": "140860",
-      "팸텍": "271830",
-      "피에스케이홀딩스": "031980",
-      "하나금융지주": "086790",
-      "한국공항": "005430",
-      "한국알콜": "017890",
-      "한국콜마": "161890",
-      "한성기업": "003680",
-      "한성크린텍": "066980",
-      "한솔테크닉스": "004710",
-      "한양이엔지": "045100",
-      "한온시스템": "018880",
-      "한일철강": "002220",
-      "한화에어로스페이스": "012450",
-      "한화오션": "042660",
-      "현대그린푸드": "453340",
-      "현대약품": "004310",
-      "현대해상": "001450",
-      "화신": "010690",
-      "효성화학": "298000",
-      "후성": "093370",
-      "HLB제약": "047920",
-      "LG에너지솔루션": "373220",
-      "가온칩스": "399720",
-      "고려신용정보": "049720",
-      "나우로보틱스": "459510",
-      "뉴엔AI": "463020",
-      "다날": "064260",
-      "대륙제관": "004780",
-      "마음AI": "377480",
-      "매드업": "0039P0",
-      "메드팩토": "235980",
-      "메리츠금융지주": "138040",
-      "삼성중공업": "010140",
-      "삼양식품": "003230",
-      "삼영무역": "002810",
-      "세아메카닉스": "396300",
-      "셀리드": "299660",
-      "아모레퍼시픽": "090430",
-      "아이씨에이치": "368600",
-      "엔젤로보틱스": "455900",
-      "오브젠": "417860",
-      "우리금융지주": "316140",
-      "위닉스": "044340",
-      "유한양행": "000100",
-      "일승": "333430",
-      "케이엔알시스템": "199430",
-      "코오롱티슈진": "950160",
       "파세코": "037070",
+      "파수AI": "150900",
+      "파워로직스": "047310",
+      "파이오링크": "170790",
       "파이온엑스": "900100",
+      "파인엠텍": "441270",
+      "파크시스템스": "140860",
+      "팬오션": "028670",
+      "팸텍": "271830",
+      "펌텍코리아": "251970",
+      "페니트리움바이오": "187660",
+      "페스카로": "0015S0",
+      "펩트론": "087010",
       "포스코퓨처엠": "003670",
       "포톤": "208710",
       "폴라리스AI": "039980",
+      "프로티나": "468530",
+      "프리엠스": "053160",
+      "플리토": "300080",
+      "피노": "033790",
+      "피앤에스로보틱스": "460940",
+      "피에스케이": "319660",
+      "피에스케이홀딩스": "031980",
+      "필옵틱스": "161580",
+      "하나금융지주": "086790",
+      "하나마이크론": "067310",
+      "하나에어로": "271160",
+      "하나투어": "039130",
+      "하이브": "352820",
+      "하이젠알앤엠": "160190",
+      "한국공항": "005430",
+      "한국비엔씨": "256840",
+      "한국알콜": "017890",
+      "한국전력": "015760",
+      "한국전자인증": "041460",
+      "한국정보인증": "053300",
+      "한국정보통신": "025770",
+      "한국철강": "104700",
+      "한국첨단소재": "062970",
+      "한국콜마": "161890",
+      "한국타이어앤테크놀로지": "161390",
+      "한국피아이엠": "448900",
+      "한국항공우주": "047810",
+      "한국화장품제조": "003350",
+      "한라캐스트": "125490",
+      "한미반도체": "042700",
+      "한미사이언스": "008930",
+      "한미약품": "128940",
+      "한선엔지니어링": "452280",
+      "한성기업": "003680",
+      "한성크린텍": "066980",
+      "한솔테크닉스": "004710",
+      "한싹": "430690",
+      "한양디지텍": "078350",
+      "한양이엔지": "045100",
+      "한온시스템": "018880",
+      "한올바이오파마": "009420",
+      "한울반도체": "320000",
+      "한울소재과학": "091440",
+      "한일사료": "005860",
+      "한일철강": "002220",
+      "한전기술": "052690",
+      "한진": "002320",
+      "한진칼": "180640",
+      "한컴위드": "054920",
+      "한켐": "457370",
+      "한화": "000880",
+      "한화머시너리앤서비스홀딩스": "0220W0",
+      "한화비전": "489790",
+      "한화솔루션": "009830",
+      "한화시스템": "272210",
+      "한화에어로스페이스": "012450",
+      "한화엔진": "082740",
+      "한화오션": "042660",
+      "해성디에스": "195870",
+      "해치텍": "0155E0",
+      "현대건설": "000720",
+      "현대그린푸드": "453340",
+      "현대글로비스": "086280",
+      "현대모비스": "012330",
       "현대무벡스": "319400",
+      "현대바이오랜드": "052260",
+      "현대백화점": "069960",
+      "현대약품": "004310",
+      "현대오토에버": "307950",
+      "현대차": "005380",
+      "현대해상": "001450",
+      "현대힘스": "460930",
+      "형지I&C": "011080",
+      "혜인": "003010",
+      "화신": "010690",
+      "화신정공": "126640",
       "효성중공업": "298040",
-      "휴림에이텍": "078590"
-};
+      "효성화학": "298000",
+      "후성": "093370",
+      "휴림로봇": "090710",
+      "휴림에이텍": "078590",
+      "흥구석유": "024060",
+      "흥아해운": "003280"
+    };
+
+    let payloadStockCodes = {};
 
     function normalizeStockName(name) {
       return String(name || "").replace(/\s+/g, "").trim();
     }
 
-    function resolveStockCode(name) {
-      if (STOCK_CODE_MAP[name]) return STOCK_CODE_MAP[name];
+    function lookupStockCode(name, map) {
+      if (!map) return "";
+      if (map[name]) return map[name];
       const target = normalizeStockName(name);
-      const matched = Object.keys(STOCK_CODE_MAP).find((key) => normalizeStockName(key) === target);
-      return matched ? STOCK_CODE_MAP[matched] : "";
+      const matched = Object.keys(map).find((key) => normalizeStockName(key) === target);
+      return matched ? map[matched] : "";
+    }
+
+    function resolveStockCode(name) {
+      return lookupStockCode(name, payloadStockCodes) || lookupStockCode(name, STOCK_CODE_MAP) || "";
     }
 
     function naverChartImage(code, period = "day") {
       return `https://ssl.pstatic.net/imgfinance/chart/item/candle/${period}/${code}.png?sidcode=${Date.now()}`;
+    }
+
+    function naverChartFallbackImage(code, period = "day") {
+      return `https://ssl.pstatic.net/imgfinance/chart/item/candle/${period}/${code}.png`;
     }
 
     function chartPeriodLabel(period) {
@@ -3620,6 +4105,7 @@
       data = payload || {};
       summary = data.summary || {};
       marketSnapshot = data.market_snapshot || {};
+      payloadStockCodes = data.stock_codes || {};
       rawRows = buildRawRows(data);
       marketRows = mergeRows(rawRows);
       datesAsc = [...new Set(marketRows.map((row) => row.date))].sort();
@@ -4211,6 +4697,7 @@
       const image = document.querySelector("#chartModalImage");
       const heading = document.querySelector("#chartModalTitle");
       if (!modal || !image || !heading) return;
+      image.onerror = () => { heading.textContent = `${title} · 차트를 불러오지 못했습니다`; };
       image.src = src;
       image.alt = title;
       heading.textContent = title;
@@ -4227,6 +4714,73 @@
       image.removeAttribute("src");
     }
 
+    function observationSeries(name) {
+      const byDate = new Map();
+      rowsForCompany(name).forEach((row) => {
+        if (!byDate.has(row.date)) byDate.set(row.date, row);
+      });
+      const ordered = [...byDate.values()].sort((a, b) => a.date.localeCompare(b.date));
+      let index = 100;
+      return ordered.map((row) => {
+        index *= 1 + (Number(row.change) || 0) / 100;
+        return { date: row.date, value: index, change: Number(row.change) || 0 };
+      });
+    }
+
+    function observationTrendHtml(name) {
+      const series = observationSeries(name);
+      const safeName = escapeHtml(name);
+      if (series.length < 2) {
+        return `
+          <div class="chart-fallback">
+            <div class="chart-fallback-title">${safeName} · 관측 추이</div>
+            <div class="chart-fallback-note">수집된 관측 데이터가 ${series.length}건뿐이라 추이 차트를 그릴 수 없습니다.</div>
+          </div>`;
+      }
+      const width = 640;
+      const height = 150;
+      const padX = 14;
+      const padY = 16;
+      const values = series.map((point) => point.value);
+      const min = Math.min(...values);
+      const max = Math.max(...values);
+      const span = max - min || Math.max(Math.abs(max), 1);
+      const xFor = (index) => padX + (index / (series.length - 1)) * (width - padX * 2);
+      const yFor = (value) => height - padY - ((value - min) / span) * (height - padY * 2);
+      const points = series.map((point, index) => `${xFor(index).toFixed(1)},${yFor(point.value).toFixed(1)}`).join(" ");
+      const first = series[0];
+      const last = series[series.length - 1];
+      const total = last.value - 100;
+      const tone = total >= 0 ? "up" : "down";
+      return `
+        <div class="chart-fallback">
+          <div class="chart-fallback-title">${safeName} · 관측일 상승률 누적 추이 <span class="muted">(실제 주가 아님 · 관측 ${series.length}일)</span></div>
+          <svg class="chart-fallback-svg ${tone}" viewBox="0 0 ${width} ${height}" role="img" aria-label="${safeName} 관측일 누적 추이 차트">
+            <line x1="${padX}" x2="${width - padX}" y1="${(height / 2).toFixed(1)}" y2="${(height / 2).toFixed(1)}" stroke="rgba(148,163,184,.22)" stroke-dasharray="4 4" />
+            <polyline points="${points}" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+            <circle cx="${xFor(series.length - 1).toFixed(1)}" cy="${yFor(last.value).toFixed(1)}" r="4" fill="currentColor" />
+          </svg>
+          <div class="chart-fallback-axis">
+            <span>${escapeHtml(first.date)} · 100</span>
+            <span>최고 ${max.toFixed(1)}</span>
+            <span>최저 ${min.toFixed(1)}</span>
+            <span>${escapeHtml(last.date)} · ${last.value.toFixed(1)} (${total >= 0 ? "+" : ""}${total.toFixed(1)}%)</span>
+          </div>
+        </div>`;
+    }
+
+    function chartFallbackBlock(name, code) {
+      const searchUrl = chartUrl(name);
+      const detailUrl = code ? `https://finance.naver.com/item/main.naver?code=${encodeURIComponent(code)}` : searchUrl;
+      return `
+        ${observationTrendHtml(name)}
+        <div class="chart-fallback-note">네이버 차트 이미지를 불러오지 못했습니다${code ? ` (${escapeHtml(code)})` : ""}. 아래 링크에서 최신 차트를 확인해 주세요.</div>
+        <div class="chart-links">
+          <a href="${detailUrl}" target="_blank" rel="noreferrer">${code ? "네이버 상세" : "네이버에서 종목코드 찾기"}</a>
+          <a href="${searchUrl}" target="_blank" rel="noreferrer">네이버 종목 검색</a>
+        </div>`;
+    }
+
     function renderNaverChart(name, code = "", period = "day", expand = false) {
       const resolved = code || resolveStockCode(name);
       const box = document.querySelector("#companyChartBox");
@@ -4234,14 +4788,15 @@
       if (!resolved) {
         box.innerHTML = `
           <div class="chart-state">${escapeHtml(name)} · 종목코드 확인 필요</div>
-          <div class="muted">아직 코드맵에 없는 종목입니다. 6자리 종목코드를 입력하면 이 자리에서 바로 일봉/주봉/월봉 차트를 볼 수 있습니다.</div>
+          <div class="muted">아직 코드맵에 없는 종목입니다. 6자리 종목코드를 입력하면 이 자리에서 바로 일봉/주봉/월봉 차트를 볼 수 있습니다. 아래에는 AWAKEPLUS 관측 데이터 기준 추이를 대신 표시합니다.</div>
+          ${observationTrendHtml(name)}
           <div class="chart-tools">
-            <input id="manualStockCode" inputmode="numeric" maxlength="6" placeholder="6\uc790\ub9ac \uc885\ubaa9\ucf54\ub4dc" />
-            <button type="button" id="manualChartButton">\ucc28\ud2b8 \ud45c\uc2dc</button>
+            <input id="manualStockCode" inputmode="numeric" maxlength="6" placeholder="6자리 종목코드" />
+            <button type="button" id="manualChartButton">차트 표시</button>
           </div>
-          <div class="muted" id="manualChartMessage">\uc608: \uc0bc\uc131\uc804\uc790 005930, SK\ud558\uc774\ub2c9\uc2a4 000660</div>
+          <div class="muted" id="manualChartMessage">예: 삼성전자 005930, SK하이닉스 000660</div>
           <div class="chart-links">
-            <a href="${chartUrl(name)}" target="_blank" rel="noreferrer">\ub124\uc774\ubc84\uc5d0\uc11c \uc885\ubaa9\ucf54\ub4dc \ucc3e\uae30</a>
+            <a href="${chartUrl(name)}" target="_blank" rel="noreferrer">네이버에서 종목코드 찾기</a>
           </div>
         `;
         document.querySelector("#manualChartButton")?.addEventListener("click", () => {
@@ -4249,41 +4804,58 @@
           if (/^[0-9A-Z]{6}$/i.test(manual)) renderNaverChart(name, manual.toUpperCase(), period, true);
           else {
             const message = document.querySelector("#manualChartMessage");
-            if (message) message.textContent = "\ucc28\ud2b8\ub97c \ubcf4\ub824\uba74 6\uc790\ub9ac \uc885\ubaa9\ucf54\ub4dc\ub97c \uc785\ub825\ud574 \uc8fc\uc138\uc694.";
+            if (message) message.textContent = "차트를 보려면 6자리 종목코드를 입력해 주세요.";
           }
         });
         return;
       }
       const chartSrc = naverChartImage(resolved, period);
-      const chartTitle = `${name} \u00b7 ${resolved} \u00b7 ${chartPeriodLabel(period)}`;
+      const fallbackSrc = naverChartFallbackImage(resolved, period);
+      const chartTitle = `${name} · ${resolved} · ${chartPeriodLabel(period)}`;
       box.innerHTML = `
-        <div class="chart-state">${escapeHtml(name)} \u00b7 ${escapeHtml(resolved)} \u00b7 ${chartPeriodLabel(period)}</div>
+        <div class="chart-state">${escapeHtml(name)} · ${escapeHtml(resolved)} · ${chartPeriodLabel(period)}</div>
         <div class="chart-tools">
           <input id="manualStockCode" inputmode="numeric" maxlength="6" value="${escapeHtml(resolved)}" />
-          <button type="button" id="manualChartButton">\ucf54\ub4dc \uc801\uc6a9</button>
+          <button type="button" id="manualChartButton">코드 적용</button>
         </div>
-        <img class="naver-chart-image" src="${chartSrc}" alt="${escapeHtml(name)} \ub124\uc774\ubc84 \ucc28\ud2b8" data-chart-src="${chartSrc}" data-chart-title="${escapeHtml(chartTitle)}" onerror="this.replaceWith(Object.assign(document.createElement('div'), {className:'muted', textContent:'네이버 차트 이미지를 불러오지 못했습니다. 아래 네이버 상세 링크에서 확인해 주세요.'}))" />
-        <div class="chart-expand-hint">\ucc28\ud2b8\ub97c \ud074\ub9ad\ud558\uba74 \ud06c\uac8c \ubcfc \uc218 \uc788\uc2b5\ub2c8\ub2e4.</div>
+        <img class="naver-chart-image" src="${chartSrc}" alt="${escapeHtml(name)} 네이버 차트" data-chart-src="${chartSrc}" data-fallback-src="${fallbackSrc}" data-chart-title="${escapeHtml(chartTitle)}" referrerpolicy="no-referrer" />
+        <div class="chart-expand-hint">차트를 클릭하면 크게 볼 수 있습니다.</div>
         <div class="chart-links">
-          <button type="button" data-chart-period="day" class="${period === "day" ? "active" : ""}">\uc77c\ubd09</button>
-          <button type="button" data-chart-period="week" class="${period === "week" ? "active" : ""}">\uc8fc\ubd09</button>
-          <button type="button" data-chart-period="month" class="${period === "month" ? "active" : ""}">\uc6d4\ubd09</button>
-          <button type="button" id="expandNaverChart">\ud06c\uac8c \ubcf4\uae30</button>
-          <a href="https://finance.naver.com/item/main.naver?code=${resolved}" target="_blank" rel="noreferrer">\ub124\uc774\ubc84 \uc0c1\uc138</a>
+          <button type="button" data-chart-period="day" class="${period === "day" ? "active" : ""}">일봉</button>
+          <button type="button" data-chart-period="week" class="${period === "week" ? "active" : ""}">주봉</button>
+          <button type="button" data-chart-period="month" class="${period === "month" ? "active" : ""}">월봉</button>
+          <button type="button" id="expandNaverChart">크게 보기</button>
+          <a href="https://finance.naver.com/item/main.naver?code=${resolved}" target="_blank" rel="noreferrer">네이버 상세</a>
         </div>
       `;
       document.querySelector("#manualChartButton")?.addEventListener("click", () => {
         const manual = document.querySelector("#manualStockCode")?.value.trim() || "";
         if (/^[0-9A-Z]{6}$/i.test(manual)) renderNaverChart(name, manual.toUpperCase(), period, true);
-        else box.querySelector(".chart-state").textContent = "\uc885\ubaa9\ucf54\ub4dc\ub294 6\uc790\ub9ac \uc22b\uc790\ub85c \uc785\ub825\ud574 \uc8fc\uc138\uc694.";
+        else box.querySelector(".chart-state").textContent = "종목코드는 6자리 숫자로 입력해 주세요.";
       });
       document.querySelectorAll("[data-chart-period]").forEach((button) => {
         button.addEventListener("click", () => renderNaverChart(name, resolved, button.dataset.chartPeriod || "day", true));
       });
       document.querySelector("#expandNaverChart")?.addEventListener("click", () => openChartModal(chartSrc, chartTitle));
-      box.querySelector(".naver-chart-image")?.addEventListener("click", (event) => {
+      const chartImg = box.querySelector(".naver-chart-image");
+      chartImg?.addEventListener("error", () => {
+        if (chartImg.dataset.fallbackTried !== "1" && chartImg.dataset.fallbackSrc && chartImg.src !== chartImg.dataset.fallbackSrc) {
+          chartImg.dataset.fallbackTried = "1";
+          chartImg.src = chartImg.dataset.fallbackSrc;
+          return;
+        }
+        const fallback = document.createElement("div");
+        fallback.className = "chart-fallback-wrap";
+        fallback.innerHTML = chartFallbackBlock(name, resolved);
+        chartImg.replaceWith(fallback);
+        const expandButton = box.querySelector("#expandNaverChart");
+        if (expandButton) expandButton.hidden = true;
+        const hint = box.querySelector(".chart-expand-hint");
+        if (hint) hint.hidden = true;
+      });
+      chartImg?.addEventListener("click", (event) => {
         const img = event.currentTarget;
-        openChartModal(img.dataset.chartSrc || img.src, img.dataset.chartTitle || img.alt || "\ucc28\ud2b8 \ud655\ub300");
+        openChartModal(img.dataset.chartSrc || img.src, img.dataset.chartTitle || img.alt || "차트 확대");
       });
       if (expand) openChartModal(chartSrc, chartTitle);
     }
@@ -4597,14 +5169,33 @@
         renderAwakeplus(visibleRows());
       });
     });
+    function findCompanyMatch(query) {
+      const trimmed = String(query || "").trim();
+      if (!trimmed) return "";
+      const names = [...new Set(marketRows.map((row) => row.name))];
+      if (names.includes(trimmed)) return trimmed;
+      const lower = trimmed.toLowerCase();
+      const loose = names.find((name) => name.toLowerCase() === lower);
+      if (loose) return loose;
+      const partial = names.filter((name) => name.toLowerCase().includes(lower));
+      return partial.length === 1 ? partial[0] : "";
+    }
     companySearch.addEventListener("change", () => {
-      selectedCompany = companySearch.value.trim();
-      renderCompany();
+      const matched = findCompanyMatch(companySearch.value);
+      if (matched) {
+        selectedCompany = matched;
+        companySearch.value = matched;
+        renderCompany();
+        return;
+      }
+      const typed = companySearch.value.trim();
+      companySearch.value = selectedCompany;
+      if (typed) showBriefToast(`'${typed}'와 일치하는 종목이 없습니다. 목록에서 선택해 주세요.`, "error");
     });
     companySearch.addEventListener("input", () => {
-      const exact = marketRows.some((row) => row.name === companySearch.value.trim());
-      if (exact) {
-        selectedCompany = companySearch.value.trim();
+      const matched = findCompanyMatch(companySearch.value);
+      if (matched) {
+        selectedCompany = matched;
         renderCompany();
       }
     });

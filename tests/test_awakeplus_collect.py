@@ -1,6 +1,7 @@
 import csv
 import importlib.util
 import json
+import re
 import sys
 import tempfile
 import unittest
@@ -87,7 +88,8 @@ class CollectorTests(unittest.TestCase):
                     writer.writeheader()
                     writer.writerows(rows)
             snapshot = {'generated_at': 'now', 'source': 'test', 'items': [{'name': 'KOSPI', 'symbol': '^KS11', 'value': 1}], 'errors': []}
-            with patch.object(c, 'fetch_market_snapshot', return_value=snapshot):
+            naver_codes = {'Old': '111111', 'Recent': '222222', 'OldHigh': '333333', 'MidHigh': '444444', 'RecentHigh': '555555'}
+            with patch.object(c, 'fetch_market_snapshot', return_value=snapshot), patch.object(c, 'fetch_naver_stock_codes', return_value=naver_codes):
                 c.write_dashboard_data(root)
 
             full = json.loads((root / 'data' / 'awakeplus_data.json').read_text(encoding='utf-8'))
@@ -95,6 +97,8 @@ class CollectorTests(unittest.TestCase):
             self.assertEqual(full['summary']['scope'], 'all')
             self.assertEqual(len(full['todaytop15']), 2)
             self.assertEqual(len(full['newhigh']), 3)
+            self.assertEqual(full['stock_codes'], naver_codes)
+            self.assertEqual(recent['stock_codes'], {'MidHigh': '444444', 'Recent': '222222', 'RecentHigh': '555555'})
             self.assertEqual(recent['summary']['scope'], 'recent')
             self.assertEqual(recent['summary']['range_end'], '2026-12-18')
             self.assertEqual(recent['summary']['range_start'], '2026-12-16')
@@ -102,6 +106,8 @@ class CollectorTests(unittest.TestCase):
             self.assertEqual([row['date'] for row in recent['newhigh']], ['2026-12-18', '2026-12-16'])
             self.assertEqual(recent['market_snapshot'], snapshot)
             self.assertIn('window.awakeplusData =', (root / 'data' / 'awakeplus_data.js').read_text(encoding='utf-8'))
+            cache = json.loads((root / 'data' / 'stock_codes.json').read_text(encoding='utf-8'))
+            self.assertEqual(cache['Recent'], '222222')
 
             html_text = (root / 'dashboard' / 'dashboard.html').read_text(encoding='utf-8')
             self.assertNotIn('window.awakeplusData =', html_text)
@@ -141,6 +147,62 @@ class CollectorTests(unittest.TestCase):
         self.assertIn('../data/awakeplus_data.json', html_text)
         self.assertIn('id="loadFullPeriod"', html_text)
         self.assertIn('fetch(', html_text)
+        self.assertIn('referrerpolicy="no-referrer"', html_text)
+        self.assertIn('payloadStockCodes', html_text)
+        self.assertIn('chartFallbackBlock', html_text)
+
+    def test_bundled_stock_code_map_covers_all_data_stocks(self):
+        root = Path(__file__).parents[1]
+        html_text = (root / 'dashboard' / 'dashboard.html').read_text(encoding='utf-8')
+        start = html_text.index('const STOCK_CODE_MAP = {')
+        end = html_text.index('};', start)
+        block = html_text[start:end]
+        code_map = {}
+        for match in re.finditer(r'"((?:[^"\\]|\\.)*)"\s*:\s*"([0-9A-Z]{6})"', block):
+            key = match.group(1)
+            if '\\u' in key:
+                key = json.loads('"' + key + '"')
+            code_map[key] = match.group(2)
+        data = json.loads((root / 'data' / 'awakeplus_data.json').read_text(encoding='utf-8'))
+        names = {row['stock'] for row in [*data['todaytop15'], *data['newhigh']] if row.get('stock')}
+        missing = sorted(name for name in names if name not in code_map)
+        self.assertEqual(missing, [])
+        self.assertEqual(code_map['안랩'], '053800')
+        self.assertEqual(code_map['오르비텍'], '046120')
+        self.assertEqual(code_map['삼성E&A'], '028050')
+        self.assertEqual(code_map['레몬헬스케어'], '365660')
+
+    def test_fetch_naver_stock_codes_reads_all_pages(self):
+        def fake_fetch(url, timeout=25, extra_headers=None):
+            if url.endswith('/KOSPI?page=1&pageSize=100'):
+                return json.dumps({'totalCount': 101, 'stocks': [{'stockName': f'K{i}', 'itemCode': f'{i:06d}'} for i in range(100)]})
+            if url.endswith('/KOSPI?page=2&pageSize=100'):
+                return json.dumps({'totalCount': 101, 'stocks': [{'stockName': 'K100', 'itemCode': '000100'}]})
+            if url.endswith('/KOSDAQ?page=1&pageSize=100'):
+                return json.dumps({'totalCount': 1, 'stocks': [{'stockName': '안랩', 'itemCode': '053800'}]})
+            raise AssertionError(url)
+        with patch.object(c, 'fetch', side_effect=fake_fetch), patch.object(c.time, 'sleep'):
+            codes = c.fetch_naver_stock_codes()
+        self.assertEqual(len(codes), 102)
+        self.assertEqual(codes['K100'], '000100')
+        self.assertEqual(codes['안랩'], '053800')
+
+    def test_resolve_stock_codes_uses_cache_overrides_and_fallback(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / 'data').mkdir()
+            (root / 'data' / 'stock_codes.json').write_text(
+                json.dumps({'안랩': '053800', '벡트': '999999', '예전종목': '123456'}, ensure_ascii=False), encoding='utf-8'
+            )
+            with patch.object(c, 'fetch_naver_stock_codes', return_value={'안랩': '053800', '오르비텍': '045340', '새종목': '654321'}):
+                codes = c.resolve_stock_codes(root, ['안랩', '오르비텍', '벡트', '새종목', '없는종목'])
+            self.assertEqual(codes, {'벡트': '457600', '새종목': '654321', '안랩': '053800', '오르비텍': '045340'})
+            cache = json.loads((root / 'data' / 'stock_codes.json').read_text(encoding='utf-8'))
+            self.assertEqual(cache['오르비텍'], '045340')
+            self.assertEqual(cache['예전종목'], '123456')
+            with patch.object(c, 'fetch_naver_stock_codes', side_effect=RuntimeError('blocked')):
+                offline = c.resolve_stock_codes(root, ['안랩', '오르비텍', '탑코미디어'])
+            self.assertEqual(offline, {'안랩': '053800', '오르비텍': '045340', '탑코미디어': '134580'})
 
 
     def test_select_links_with_backfill_adds_missed_recent_post(self):

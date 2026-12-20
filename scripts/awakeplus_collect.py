@@ -40,6 +40,20 @@ MARKET_SYMBOLS = [
     {"group": "환율", "name": "CNY/KRW", "symbol": "CNYKRW=X", "kind": "fx"},
 ]
 
+NAVER_STOCK_LIST_URL = "https://m.stock.naver.com/api/stocks/marketValue/{market}?page={page}&pageSize=100"
+NAVER_STOCK_MARKETS = ("KOSPI", "KOSDAQ")
+NAVER_PAGE_SIZE = 100
+STOCK_CODE_CACHE = "stock_codes.json"
+STOCK_CODE_PATTERN = re.compile(r"^[0-9A-Z]{6}$")
+# 상호변경으로 현재 네이버 목록에서 이름이 다른 종목의 종목코드 별칭.
+STOCK_CODE_OVERRIDES = {
+    "벡트": "457600",  # 벡트로보틱스로 상호변경
+    "탑코미디어": "134580",  # 엔키AX로 상호변경
+    "세아메카닉스": "396300",  # HT로보틱스로 상호변경
+    "인제니아테라퓨틱스": "950260",  # 네이버 표기: 인제니아테라퓨틱스(Reg.S)
+    "레몬헬스케어": "365660",
+}
+
 
 @dataclass
 class Link:
@@ -101,11 +115,13 @@ def normalize_ws(value: str) -> str:
     return re.sub(r"\s+", " ", value or "").strip()
 
 
-def fetch(url: str, timeout: int = 25) -> str:
+def fetch(url: str, timeout: int = 25, extra_headers: dict[str, str] | None = None) -> str:
     headers = {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AWAKEPLUS-Dashboard/1.0",
         "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
     }
+    if extra_headers:
+        headers.update(extra_headers)
     cookie = os.environ.get("AWAKEPLUS_COOKIE", "").strip() if urllib.parse.urlparse(url).hostname == "www.awakeplus.co.kr" else ""
     if cookie:
         headers["Cookie"] = cookie
@@ -116,6 +132,76 @@ def fetch(url: str, timeout: int = 25) -> str:
     with urllib.request.urlopen(request, timeout=timeout) as response:
         charset = response.headers.get_content_charset() or "utf-8"
         return response.read().decode(charset, errors="replace")
+
+
+def fetch_naver_stock_codes(timeout: int = 20) -> dict[str, str]:
+    """네이버 증권 목록 API로 종목명 → 6자리 종목코드 매핑을 만든다."""
+    codes: dict[str, str] = {}
+    for market in NAVER_STOCK_MARKETS:
+        page = 1
+        while True:
+            url = NAVER_STOCK_LIST_URL.format(market=market, page=page)
+            payload = json.loads(fetch(url, timeout=timeout, extra_headers={"Accept": "application/json"}))
+            stocks = payload.get("stocks") or []
+            for item in stocks:
+                name = normalize_ws(str(item.get("stockName", "")))
+                code = str(item.get("itemCode", "")).strip().upper()
+                if name and STOCK_CODE_PATTERN.match(code):
+                    codes.setdefault(name, code)
+            total = int(payload.get("totalCount") or 0)
+            if len(stocks) < NAVER_PAGE_SIZE or page * NAVER_PAGE_SIZE >= total:
+                break
+            page += 1
+            time.sleep(0.15)
+    if not codes:
+        raise RuntimeError("Naver stock list is empty")
+    return codes
+
+
+def load_stock_code_cache(root: Path) -> dict[str, str]:
+    path = root / "data" / STOCK_CODE_CACHE
+    if not path.exists():
+        return {}
+    try:
+        payload = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return {}
+    if not isinstance(payload, dict):
+        return {}
+    return {
+        str(name): str(code).strip().upper()
+        for name, code in payload.items()
+        if isinstance(code, str) and STOCK_CODE_PATTERN.match(str(code).strip().upper())
+    }
+
+
+def resolve_stock_codes(root: Path, names: list[str]) -> dict[str, str]:
+    """저장된 캐시와 새 네이버 목록으로 종목명을 종목코드로 변환한다."""
+    cached = load_stock_code_cache(root)
+    try:
+        fresh = fetch_naver_stock_codes()
+    except Exception:  # noqa: BLE001 - listing lookup must never break the daily collection
+        fresh = {}
+    merged: dict[str, str] = {}
+    merged.update(cached)
+    merged.update(fresh)
+    merged.update(STOCK_CODE_OVERRIDES)
+    normalized = {normalize_ws(key): code for key, code in merged.items()}
+    resolved: dict[str, str] = {}
+    for name in names:
+        if not name:
+            continue
+        code = merged.get(name) or normalized.get(normalize_ws(name)) or ""
+        if code:
+            resolved[name] = code
+    if resolved and resolved != {name: cached.get(name, "") for name in resolved}:
+        catalog = dict(cached)
+        catalog.update(resolved)
+        write_text(
+            root / "data" / STOCK_CODE_CACHE,
+            json.dumps(dict(sorted(catalog.items())), ensure_ascii=False, separators=(",", ":")) + "\n",
+        )
+    return dict(sorted(resolved.items()))
 
 
 def parse_html(content: str) -> TextAndLinksParser:
@@ -684,6 +770,9 @@ def build_recent_payload(
     else:
         raw_recent_count = len([row for row in raw_newhigh_rows if not cutoff or row.get("date", "") >= cutoff])
     recent_posts = [row for row in (payload.get("posts", []) or []) if not cutoff or row.get("date", "") >= cutoff]
+    all_codes = payload.get("stock_codes") or {}
+    recent_names = sorted({row.get("stock", "") for row in [*recent_today, *recent_newhigh] if row.get("stock")})
+    recent_codes = {name: all_codes[name] for name in recent_names if name in all_codes}
     summary = dict(payload.get("summary", {}) or {})
     summary.update(
         {
@@ -709,6 +798,7 @@ def build_recent_payload(
         "posts": recent_posts[-20:],
         "leader_scores": build_leader_scores(recent_today, recent_newhigh),
         "market_snapshot": payload.get("market_snapshot", {}),
+        "stock_codes": recent_codes,
         "summary": summary,
     }
 
@@ -730,6 +820,8 @@ def write_dashboard_data(root: Path, start_date: date | None = None, end_date: d
     today_rows = sorted(today_rows, key=lambda row: (row.get("date", ""), int(row.get("rank") or 999)), reverse=True)
     newhigh_rows = sorted(newhigh_rows, key=lambda row: (row.get("date", ""), row.get("stock", "")), reverse=True)
     all_dates = sorted({row.get("date", "") for row in [*today_rows, *newhigh_rows] if row.get("date")})
+    stock_names = sorted({row.get("stock", "") for row in [*today_rows, *newhigh_rows] if row.get("stock")})
+    stock_codes = resolve_stock_codes(root, stock_names)
 
     payload: dict[str, object] = {
         "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
@@ -739,6 +831,7 @@ def write_dashboard_data(root: Path, start_date: date | None = None, end_date: d
         "posts": posts[-20:],
         "leader_scores": build_leader_scores(today_rows, newhigh_rows),
         "market_snapshot": fetch_market_snapshot(),
+        "stock_codes": stock_codes,
         "summary": {
             "scope": "all",
             "range_start": all_dates[0] if all_dates else "",
