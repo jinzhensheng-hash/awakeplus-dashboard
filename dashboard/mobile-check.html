@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mobile layout check</title>
+<style>
+  body { margin: 0; font-family: monospace; font-size: 12px; }
+  #out { white-space: pre-wrap; padding: 8px; background: #fff; color: #000; }
+  iframe { display: block; border: 2px solid red; width: 390px; height: 844px; }
+</style>
+</head>
+<body>
+<iframe id="frame" src="./dashboard.html"></iframe>
+<pre id="out">loading...</pre>
+<script>
+const frame = document.getElementById('frame');
+frame.addEventListener('load', () => {
+  setTimeout(() => {
+    try {
+      const doc = frame.contentDocument;
+      const win = frame.contentWindow;
+      const vw = doc.documentElement.clientWidth;
+      const overflowEls = [];
+      doc.querySelectorAll('*').forEach((el) => {
+        const r = el.getBoundingClientRect();
+        if (r.width === 0 || r.height === 0) return;
+        if (r.right > vw + 1 || r.left < -1) {
+          let p = el.parentElement;
+          let scrollable = false;
+          while (p && p !== doc.body) {
+            const st = win.getComputedStyle(p);
+            if (/(auto|scroll|hidden)/.test(st.overflowX)) { scrollable = true; break; }
+            p = p.parentElement;
+          }
+          if (!scrollable) overflowEls.push({ tag: el.tagName, cls: String(el.className || '').slice(0, 40), id: el.id, left: Math.round(r.left), right: Math.round(r.right) });
+        }
+      });
+      const scrollableContainers = [...doc.querySelectorAll('*')]
+        .filter((el) => el.scrollWidth > el.clientWidth + 1 && /(auto|scroll)/.test(win.getComputedStyle(el).overflowX))
+        .map((el) => ({ tag: el.tagName, cls: String(el.className || '').slice(0, 40), id: el.id, sw: el.scrollWidth, cw: el.clientWidth }));
+      const chartImg = doc.querySelector('.naver-chart-image');
+      document.getElementById('out').textContent = JSON.stringify({
+        viewport: vw,
+        docScrollWidth: doc.documentElement.scrollWidth,
+        bodyScrollWidth: doc.body.scrollWidth,
+        horizontalOverflow: doc.documentElement.scrollWidth > vw + 1,
+        overflowCount: overflowEls.length,
+        overflowEls: overflowEls.slice(0, 25),
+        scrollableContainers: scrollableContainers.slice(0, 15),
+        chartState: doc.querySelector('#companyChartBox .chart-state')?.textContent,
+        chartImg: chartImg ? { nw: chartImg.naturalWidth, nh: chartImg.naturalHeight } : null,
+        title: doc.querySelector('#companyTitle')?.textContent,
+        status: doc.querySelector('#dataStatus')?.textContent
+      }, null, 1);
+    } catch (e) {
+      document.getElementById('out').textContent = 'ERR ' + e;
+    }
+  }, 3000);
+});
+</script>
+</body>
+</html>
