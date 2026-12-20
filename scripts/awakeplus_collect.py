@@ -18,6 +18,8 @@ from pathlib import Path
 
 
 BASE_URL = "https://www.awakeplus.co.kr"
+BACKFILL_WINDOW_DAYS = 14
+BACKFILL_MAX_POSTS = 8
 SOURCES = {
     "todaytop15": f"{BASE_URL}/home/todaytop15",
     "sin": f"{BASE_URL}/board/sin",
@@ -354,6 +356,45 @@ def latest_post_links(
         if limit and len(links) >= limit:
             break
     return links
+
+
+def post_link_sort_key(link: Link) -> tuple[str, int]:
+    try:
+        post_id = int(link.href.rstrip("/").rsplit("/", 1)[-1])
+    except ValueError:
+        post_id = 0
+    return extract_date_from_text(link.text), post_id
+
+
+def select_links_with_backfill(
+    links: list[Link],
+    latest_count: int,
+    known_dates: set[str],
+    backfill_days: int = BACKFILL_WINDOW_DAYS,
+    backfill_max: int = BACKFILL_MAX_POSTS,
+) -> list[Link]:
+    """Pick the latest posts plus any recent dated post that has not been collected yet."""
+    ordered = sorted(links, key=post_link_sort_key, reverse=True)
+    selected = ordered[:latest_count]
+    if not latest_count or not ordered:
+        return selected
+    anchor_dates = [extract_date_from_text(link.text) for link in ordered if extract_date_from_text(link.text)]
+    if not anchor_dates:
+        return selected
+    latest_date = datetime.strptime(anchor_dates[0], "%Y-%m-%d").date()
+    cutoff = (latest_date - timedelta(days=max(1, backfill_days) - 1)).isoformat()
+    selected_hrefs = {link.href for link in selected}
+    backfill: list[Link] = []
+    for link in ordered[latest_count:]:
+        link_date = extract_date_from_text(link.text)
+        if not link_date or link_date < cutoff:
+            break
+        if link.href in selected_hrefs or link_date in known_dates:
+            continue
+        backfill.append(link)
+        if len(backfill) >= backfill_max:
+            break
+    return selected + backfill
 
 
 def parse_newhigh_detail(content: str, source: str, url: str, collected_at: str) -> tuple[list[dict[str, str]], dict[str, str]]:
@@ -769,6 +810,7 @@ def collect(root: Path, latest_count: int, start_date: date | None = None, end_d
         time.sleep(0.35)
 
     post_rows: list[dict[str, str]] = []
+    existing_posts = read_csv_rows(root / "awakeplus" / "data" / "posts.csv")
     for source in ["sin", "allnewhigh"]:
         links: list[Link] = []
         for page in range(1, max(1, board_pages) + 1):
@@ -784,8 +826,12 @@ def collect(root: Path, latest_count: int, start_date: date | None = None, end_d
             if link.href not in seen_links:
                 seen_links.add(link.href)
                 deduped_links.append(link)
-        deduped_links.sort(key=lambda link: (extract_date_from_text(link.text), int(link.href.rstrip('/').rsplit('/', 1)[-1])), reverse=True)
-        links = deduped_links[:latest_count] if latest_count and not (start_date or end_date) else deduped_links
+        deduped_links.sort(key=post_link_sort_key, reverse=True)
+        if latest_count and not (start_date or end_date):
+            known_dates = {row.get("date", "") for row in existing_posts if row.get("source") == source}
+            links = select_links_with_backfill(deduped_links, latest_count, known_dates)
+        else:
+            links = deduped_links
         if not links:
             raise RuntimeError(f"{source}: no matching posts found; check board access and markup")
         for link in links:

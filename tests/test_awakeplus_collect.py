@@ -143,5 +143,20 @@ class CollectorTests(unittest.TestCase):
         self.assertIn('fetch(', html_text)
 
 
+    def test_select_links_with_backfill_adds_missed_recent_post(self):
+        links = [
+            c.Link('https://www.awakeplus.co.kr/board/sin/662', '2026-12-18 15:47:18 신고가 종목 정리(2026년 12월 18일)'),
+            c.Link('https://www.awakeplus.co.kr/board/sin/661', '2026-12-17 15:47:20 신고가 종목 정리(2026년 12월 17일)'),
+            c.Link('https://www.awakeplus.co.kr/board/sin/660', '2026-12-16 15:46:44 신고가 종목 정리(2026년 12월 16일)'),
+            c.Link('https://www.awakeplus.co.kr/board/sin/659', '2026-12-15 15:48:32 신고가 종목 정리(2026년 12월 15일)'),
+            c.Link('https://www.awakeplus.co.kr/board/sin/600', '2026-11-01 15:48:32 신고가 종목 정리(2026년 11월 1일)'),
+        ]
+        selected = c.select_links_with_backfill(links, 2, {'2026-12-15', '2026-12-17', '2026-12-18'})
+        self.assertEqual([link.href.rsplit('/', 1)[-1] for link in selected], ['662', '661', '660'])
+        # Already collected dates stay out of the backfill set.
+        selected_known = c.select_links_with_backfill(links, 2, {'2026-12-15', '2026-12-16', '2026-12-17', '2026-12-18'})
+        self.assertEqual([link.href.rsplit('/', 1)[-1] for link in selected_known], ['662', '661'])
+
+
 if __name__ == '__main__':
     unittest.main()
