@@ -113,6 +113,23 @@ class CollectorTests(unittest.TestCase):
             self.assertNotIn('window.awakeplusData =', html_text)
             self.assertIn('<script>app()</script>', html_text)
 
+    def test_sync_bundled_stock_code_map_adds_missing_names_sorted(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / 'dashboard').mkdir()
+            dashboard = root / 'dashboard' / 'dashboard.html'
+            dashboard.write_text(
+                '<script>\n    const STOCK_CODE_MAP = {\n      "가나": "111111",\n      "다라": "222222"\n    };\n</script>',
+                encoding='utf-8',
+            )
+            c.sync_bundled_stock_code_map(root, {'가나': '111111', '다라': '222222', '나다': '333333'})
+            html_text = dashboard.read_text(encoding='utf-8')
+            keys = re.findall(r'"([^"]+)": "[0-9A-Z]{6}"', html_text)
+            self.assertEqual(keys, ['가나', '나다', '다라'])
+            self.assertIn('"나다": "333333"', html_text)
+            c.sync_bundled_stock_code_map(root, {'가나': '111111', '다라': '222222', '나다': '333333'})
+            self.assertEqual(dashboard.read_text(encoding='utf-8'), html_text)
+
     def test_recent_payload_keeps_only_recent_days(self):
         payload = {
             'generated_at': '2026-12-19 00:00:00',

@@ -855,6 +855,7 @@ def write_dashboard_data(root: Path, start_date: date | None = None, end_date: d
     recent_json = json.dumps(recent_payload, ensure_ascii=False, separators=(",", ":"))
     write_text(root / "data" / "awakeplus_recent.json", recent_json + "\n")
     strip_dashboard_inline_data(root)
+    sync_bundled_stock_code_map(root, stock_codes)
 
 
 def strip_dashboard_inline_data(root: Path) -> None:
@@ -865,6 +866,40 @@ def strip_dashboard_inline_data(root: Path) -> None:
     cleaned = INLINE_DATA_PATTERN.sub("", html_text, count=1)
     if cleaned != html_text:
         dashboard.write_text(cleaned, encoding="utf-8")
+
+
+def sync_bundled_stock_code_map(root: Path, codes: dict[str, str]) -> None:
+    """Add newly collected stock names to dashboard.html's bundled STOCK_CODE_MAP."""
+    dashboard = root / "dashboard" / "dashboard.html"
+    if not dashboard.exists():
+        return
+    html_text = dashboard.read_text(encoding="utf-8")
+    start = html_text.find("const STOCK_CODE_MAP = {")
+    if start == -1:
+        return
+    end = html_text.find("};", start)
+    if end == -1:
+        return
+    block = html_text[start:end]
+    entries: dict[str, str] = {}
+    for match in re.finditer(r'"((?:[^"\\]|\\.)*)"\s*:\s*"([0-9A-Z]{6})"', block):
+        key = match.group(1)
+        if "\\u" in key:
+            key = json.loads('"' + key + '"')
+        entries[key] = match.group(2)
+    missing = {
+        name: code
+        for name, code in codes.items()
+        if name not in entries and re.fullmatch(r"[0-9A-Z]{6}", code or "")
+    }
+    if not missing:
+        return
+    entries.update(missing)
+    body = ",\n".join(
+        f'      {json.dumps(name, ensure_ascii=False)}: "{entries[name]}"' for name in sorted(entries)
+    )
+    updated = html_text[:start] + "const STOCK_CODE_MAP = {\n" + body + "\n    " + html_text[end:]
+    dashboard.write_text(updated, encoding="utf-8")
 
 
 def collect(root: Path, latest_count: int, start_date: date | None = None, end_date: date | None = None, board_pages: int = 1) -> None:
